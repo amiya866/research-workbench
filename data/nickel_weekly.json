@@ -28,11 +28,9 @@
       "value": "1,050 元/镍点（2026-11-27）"
     }
   ],
-  "built_at": "2026-11-29T12:28:45+08:00",
+  "built_at": "2026-11-29T21:10:53+08:00",
   "local_url": "nickel-weekly/#sumsec",
   "source_url": "https://amiya866.github.io/nickel-panel/",
-  "warnings": [
-    "缓存兜底 ID00408151: zhiji ID00408151 无有效数据 {'error': '触发限流: 超过 30 次/分', 'rate_limited': True}"
-  ],
+  "warnings": [],
   "sync_status": "ok"
 }
