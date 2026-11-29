@@ -1,38 +1,34 @@
 {
-  "title": "锡研究周报 · 2026-W47",
-  "asof": "2026-11-20",
-  "headline": "本周定调：偏空思路延续。盘面冲高崩落、现货坚挺背离 —— Mysteel 云锡品牌价 11/20 收 328,000 元/吨，周跌 9.6%；沪锡主力结算 319,000 元/吨，周跌 8.8%，11/18 单日 -3.8%。但现货极强：云锡升水升至 12,000 元/吨、11/19 连一－连二 Back 冲至 +12,000；Mysteel 社库降至 5,140 吨（-672）、仓单 1,590 吨（-232）；全周总成交 2,304 吨，周增 184%，放量下跌中低位承接明显。周度策略：偏空思路延续但谨慎追空，周内有反弹再空，反弹第一压力位 32 万。已有空单建议保留部分底仓（急跌后机动止盈、不全部平仓）；产业端紧盯下游采购持续性、海外逼仓演化与上游恐慌点价。",
+  "title": "锡研究周报 · 2026-W48",
+  "asof": "2026-11-27",
+  "headline": "锡价大幅下探后回升，周度仍涨约0.7%，收于31.19万元附近。交易所与社会库存同步下降及低价采购提供托底，但海外升水退潮、现货成交缩量，加上国内供应恢复与净进口延续，令反弹持续性受限，短期维持中性偏谨慎，中期仍偏空。",
   "metrics": [
     {
-      "name": "SMM社会库存",
-      "value": "最新 5,673（11/13）｜环比 +502（+9.71%）｜同比 -1,770（-23.78%）"
+      "name": "本周价格",
+      "value": "沪锡周内低点277410元、高点328820元，周五收311880元，周涨约0.7%；低库存与补库支撑价格，高利率及AI叙事波动压制风险偏好。"
     },
     {
-      "name": "钢联社会库存",
-      "value": "最新 5,140（11/20）｜环比 -672（-11.6%）"
+      "name": "库存与结构",
+      "value": "11月27日LME库存3680吨、SHFE仓单1222吨、社库4786吨；主连-连二+2950元，westmetall口径LME 0-3 back约75美元/吨，但升贴水边际回落。"
     },
     {
-      "name": "SHFE仓单(日)",
-      "value": "最新 1,590（11/19）｜环比 -178（-10.1%）"
+      "name": "需求与成交",
+      "value": "下游日均成交161吨，低于上周335吨，周五仅66吨；低价补库已体现弹性但承接不足，光伏承压。SOX周涨约9.3%，锡与SPX/SOX相关性仅+0.29/+0.27。"
     },
     {
-      "name": "沪锡主力结算价",
-      "value": "最新 349,930（11/13）｜环比 +90（+0.0%）"
-    },
-    {
-      "name": "现货升贴水",
-      "value": "最新 12,000（11/20）｜环比 +2,000（+20.0%）"
-    },
-    {
-      "name": "沪锡结构：连一 - 连二",
-      "value": "最新 12,000（11/19）｜环比 +7,820（+187.1%）"
+      "name": "本周策略",
+      "value": "等待反弹后逐步建立空单，不在低仓单支撑下追空；月差正套降低仓位，做好换月与止盈。若社库和仓单持续去化、LME back重新走强且成交回升，空头逻辑失效，应减仓或退出。"
     }
   ],
   "source_url": "https://gsy1005.github.io/tin-research/weekly_full.html#sumsec",
   "local_url": "tin-weekly/#sumsec",
   "source_sha256": "0c4e69eadb1a45ef870aa338180f5892a0e5b032bded800022269852c7a786a2",
   "asset_count": 543,
-  "synced_at": "2026-11-27T09:25:11+08:00",
-  "sync_status": "stale",
-  "last_error": "rc=35 curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n；rc=7 curl: (7) Failed to connect to raw.githubusercontent.com:443 after 2977 ms: Could not connect to server\r\n；rc=7 curl: (7) Failed to connect to gsy1005.github.io:443 after 3091 ms: Could not connect to server\r\n"
+  "synced_at": "2026-11-29T11:46:35+08:00",
+  "sync_status": "ok",
+  "last_error": "",
+  "narrative_mode": "ai-generated",
+  "narrative_model": "kimi-code-cli",
+  "local_summary_source": "D:\\拷贝文件\\E\\永安\\周报数据更新\\图表格式(1)\\锡周报20260709_试跑\\周报更新图\\锡周报20261129.pptx",
+  "local_summary_sha256": "020287c2364cfbb8d7ce03e5a1c55e2c31fff96decde56c73421cc23446e96f0"
 }
