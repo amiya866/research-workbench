@@ -1,7 +1,7 @@
 {
-  "last_check": "2026-11-27T09:25:23+08:00",
+  "last_check": "2026-11-29T11:37:45+08:00",
   "last_success": "2026-11-27T09:25:11+08:00",
   "source_sha256": "0c4e69eadb1a45ef870aa338180f5892a0e5b032bded800022269852c7a786a2",
   "asset_count": 543,
-  "last_error": "锡周报结构化构建失败：Traceback (most recent call last):\n  File \"D:\\Kimi\\整合研究站_中哲复制\\site\\scripts\\build_tin_weekly.py\", line 276, in <module>\n    main()\n    ~~~~^^\n  File \"D:\\Kimi\\整合研究站_中哲复制\\site\\scripts\\build_tin_weekly.py\", line 270, in main\n    update_local_summary()\n    ~~~~~~~~~~~~~~~~~~~~^^\n  File \"D:\\Kimi\\整合研究站_中哲复制\\site\\scripts\\update_tin_weekly_local.py\", line 38, in main\n    raise RuntimeError('未找到本地锡周报 PPT')\nRuntimeError: 未找到本地锡周报 PPT\n"
+  "last_error": "rc=35 curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n；rc=7 curl: (7) Failed to connect to raw.githubusercontent.com:443 after 2977 ms: Could not connect to server\r\n；rc=7 curl: (7) Failed to connect to gsy1005.github.io:443 after 3091 ms: Could not connect to server\r\n"
 }
