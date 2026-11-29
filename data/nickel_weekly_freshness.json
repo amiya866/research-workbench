@@ -1,6 +1,6 @@
 {
   "asof": "2026-11-29",
-  "built_at": "2026-11-29T11:48:57+08:00",
+  "built_at": "2026-11-29T12:28:45+08:00",
   "thresholds": {
     "日度": [
       7,
@@ -32,8 +32,8 @@
     ]
   },
   "summary": {
-    "fresh": 40,
-    "watch": 13,
+    "fresh": 42,
+    "watch": 11,
     "stale": 7,
     "missing": 1,
     "review": 4,
@@ -276,36 +276,6 @@
       "latest_value": "12.91",
       "latest_iso": "2026-10-01",
       "age_days": 59,
-      "status": "watch",
-      "status_label": "关注",
-      "action": "接近滞后期，保留使用并加强观察。"
-    },
-    {
-      "key": "overview_lme",
-      "name": "LME镍3M",
-      "module": "价格与结构",
-      "source": "zhiji FU00014810（失败刷新保留自 2026-11-27T13:26:59）",
-      "frequency": "日度",
-      "unit": "美元/吨",
-      "latest": "2026-11-20",
-      "latest_value": "15,490",
-      "latest_iso": "2026-11-20",
-      "age_days": 9,
-      "status": "watch",
-      "status_label": "关注",
-      "action": "接近滞后期，保留使用并加强观察。"
-    },
-    {
-      "key": "premium_russia",
-      "name": "俄镍升贴水",
-      "module": "价格与结构",
-      "source": "zhiji ID00302596（失败刷新保留自 2026-11-27T13:26:59）",
-      "frequency": "日度",
-      "unit": "元/吨",
-      "latest": "2026-11-20",
-      "latest_value": "150.0",
-      "latest_iso": "2026-11-20",
-      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -581,6 +551,21 @@
       "action": "按源口径使用，随自动链更新。"
     },
     {
+      "key": "overview_lme",
+      "name": "LME镍3M",
+      "module": "价格与结构",
+      "source": "zhiji FU00014810",
+      "frequency": "日度",
+      "unit": "美元/吨",
+      "latest": "2026-11-26",
+      "latest_value": "15,770",
+      "latest_iso": "2026-11-26",
+      "age_days": 3,
+      "status": "fresh",
+      "status_label": "正常",
+      "action": "按源口径使用，随自动链更新。"
+    },
+    {
       "key": "overview_shfe",
       "name": "沪镍主连",
       "module": "价格与结构",
@@ -679,6 +664,21 @@
       "unit": "元/吨",
       "latest": "2026-11-27",
       "latest_value": "2,200",
+      "latest_iso": "2026-11-27",
+      "age_days": 2,
+      "status": "fresh",
+      "status_label": "正常",
+      "action": "按源口径使用，随自动链更新。"
+    },
+    {
+      "key": "premium_russia",
+      "name": "俄镍升贴水",
+      "module": "价格与结构",
+      "source": "zhiji ID00302596",
+      "frequency": "日度",
+      "unit": "元/吨",
+      "latest": "2026-11-27",
+      "latest_value": "150.0",
       "latest_iso": "2026-11-27",
       "age_days": 2,
       "status": "fresh",
