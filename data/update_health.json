@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-11-29T21:15:35+08:00",
+  "built_at": "2026-11-30T09:10:14+08:00",
   "overall": "有需要检查项",
   "rows": [
     {
@@ -10,56 +10,56 @@
     },
     {
       "label": "快讯消息",
-      "value": "2026-11-29 20:55",
+      "value": "2026-11-30 09:05",
       "status": "ok",
       "note": "金十/CS/东财/新浪/LME；内嵌兜底同步刷新"
     },
     {
       "label": "宏观序列与图表",
-      "value": "2026-11-29 20:48 北京",
+      "value": "2026-11-30 08:45 北京",
       "status": "ok",
       "note": "RwBenchDaily 全链"
     },
     {
       "label": "美元流动性",
-      "value": "2026-11-29 20:43",
+      "value": "2026-11-30 08:36",
       "status": "ok",
       "note": "FRED/央行公开数据，按各自发布频率"
     },
     {
       "label": "FedWatch",
-      "value": "2026-11-28 05:55 BJT",
-      "status": "warn",
+      "value": "2026-11-30 09:01 BJT",
+      "status": "ok",
       "note": "CME官方条件概率表"
     },
     {
       "label": "经济日历",
-      "value": "2026-11-29",
+      "value": "2026-11-30",
       "status": "ok",
       "note": "公开日历与发布计划"
     },
     {
       "label": "共识日历",
-      "value": "2026-11-29 20:51 BJT",
+      "value": "2026-11-30 09:00 BJT",
       "status": "ok",
       "note": "投行/机构一致预期"
     },
     {
       "label": "CFTC持仓",
-      "value": "2026-11-29 20:44 北京",
+      "value": "2026-11-30 08:36 北京",
       "status": "ok",
       "note": "周度持仓，抓取时间不等于报告期"
     },
     {
       "label": "新出数据",
-      "value": "2026-11-29 20:56",
+      "value": "2026-11-30 09:06",
       "status": "ok",
       "note": "快讯中识别的官方发布"
     },
     {
       "label": "知识星球雷达",
-      "value": "2026-11-29T20:50:23+08:00",
-      "status": "ok",
+      "value": "2026-11-29T21:50:30+08:00",
+      "status": "warn",
       "note": "方向/研报/观点快照"
     },
     {
@@ -84,7 +84,7 @@
       "label": "官方发布分项",
       "value": "nfp=2026-10；cpi=2026-10；ppi=2026-10；gdp=2026Q3；pce_price=2026M10；pce_real=2026M10；fomc=2026-09-17",
       "status": "bad",
-      "note": "旧值块：nfp,cpi,cpi_hist,cpi_detail,ppi,ppi_hist,ppi_detail"
+      "note": "旧值块：nfp,cpi,cpi_hist,cpi_detail,ppi,ppi_hist,ppi_detail,gdp,pce_price,pce_real"
     },
     {
       "label": "锡研究周报",
@@ -133,8 +133,8 @@
     {
       "name": "RwBenchDaily",
       "state": "Running",
-      "last": "2026-11-29 20:40:01",
-      "next": "2026-11-30 07:40:00",
+      "last": "2026-11-30 08:34:13",
+      "next": "2026-11-30 20:40:00",
       "result": 267009
     },
     {
