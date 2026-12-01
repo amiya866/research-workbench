@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 03:02",
+ "updated": "2026-12-01 12:08",
  "asof": "2026-12-01",
  "regime": {
   "stage": 2,
@@ -7,7 +7,7 @@
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 74.0,
+  "value": 73.9,
   "n_comp": 9,
   "components": [
    {
@@ -38,7 +38,7 @@
    {
     "id": "MOVE_X",
     "name": "MOVE(债市波动)",
-    "pct": 50.1
+    "pct": 48.9
    },
    {
     "id": "NETLIQ",
@@ -90,8 +90,8 @@
    {
     "id": "MOVE_X",
     "name": "MOVE",
-    "z": 1.51,
-    "chg63": 25.86,
+    "z": 1.43,
+    "chg63": 24.507,
     "triggered": false
    }
   ],
@@ -225,11 +225,11 @@
   {
    "id": "move",
    "name": "MOVE美债波动率(债市)",
-   "val": 95.3,
+   "val": 94.37,
    "unit": "点",
-   "date": "2026-11-27",
-   "chg": -2.24,
-   "pct": 50.1,
+   "date": "2026-11-30",
+   "chg": -0.93,
+   "pct": 48.9,
    "key": "MOVE_X"
   },
   {
