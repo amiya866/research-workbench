@@ -1,24 +1,24 @@
 {
- "updated": "2026-11-30 09:41",
- "asof": "2026-11-30",
+ "updated": "2026-12-01 03:02",
+ "asof": "2026-12-01",
  "regime": {
   "stage": 2,
-  "onrrp_bn": 0.35,
+  "onrrp_bn": 0.242,
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 70.0,
+  "value": 74.0,
   "n_comp": 9,
   "components": [
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB利差",
-    "pct": 96.2
+    "pct": 97.6
    },
    {
     "id": "SPR_SOFR99",
     "name": "SOFR尾部99分位差",
-    "pct": 7.7
+    "pct": 48.9
    },
    {
     "id": "SPR_CP_SOFR",
@@ -28,12 +28,12 @@
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "pct": 96.4
+    "pct": 95.2
    },
    {
     "id": "VIXCLS",
     "name": "VIX(股市波动)",
-    "pct": 86.6
+    "pct": 78.7
    },
    {
     "id": "MOVE_X",
@@ -48,12 +48,12 @@
    {
     "id": "DTWEXBGS",
     "name": "美元指数63日Δ",
-    "pct": 93.3
+    "pct": 93.6
    },
    {
     "id": "DFII10",
     "name": "10Y实际利率63日Δ",
-    "pct": 82.8
+    "pct": 85.1
    }
   ]
  },
@@ -62,29 +62,29 @@
    {
     "id": "DTWEXBGS",
     "name": "美元指数",
-    "z": 1.97,
-    "chg63": 5.343,
-    "triggered": false
+    "z": 2.01,
+    "chg63": 5.542,
+    "triggered": true
    },
    {
     "id": "DFII10",
     "name": "10Y实际利率",
-    "z": 1.2,
-    "chg63": 0.41,
+    "z": 1.33,
+    "chg63": 0.45,
     "triggered": false
    },
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "z": 2.55,
-    "chg63": 1.14,
+    "z": 2.3,
+    "chg63": 1.03,
     "triggered": true
    },
    {
     "id": "VIXCLS",
     "name": "VIX",
-    "z": 1.85,
-    "chg63": 11.88,
+    "z": 1.14,
+    "chg63": 7.47,
     "triggered": false
    },
    {
@@ -99,15 +99,15 @@
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB",
-    "z": -0.06,
-    "chg20": 0.0,
+    "z": 0.64,
+    "chg20": 4.0,
     "triggered": false
    },
    {
     "id": "SPR_SOFR99",
     "name": "SOFR尾部",
-    "z": -0.28,
-    "chg20": -1.0,
+    "z": 0.63,
+    "chg20": 2.0,
     "triggered": false
    },
    {
@@ -125,31 +125,31 @@
   {
    "id": "sofr_iorb",
    "name": "SOFR-IORB利差",
-   "val": 5.0,
+   "val": 8.0,
    "unit": "bp",
-   "date": "2026-11-25",
-   "chg": 1.0,
-   "pct": 96.2,
+   "date": "2026-11-27",
+   "chg": 3.0,
+   "pct": 97.6,
    "key": "SPR_SOFR_IORB"
   },
   {
    "id": "sofr_tail",
    "name": "SOFR尾部(99分位-中位)",
-   "val": 8.0,
+   "val": 10.0,
    "unit": "bp",
-   "date": "2026-11-25",
-   "chg": 0.0,
-   "pct": 7.7,
+   "date": "2026-11-27",
+   "chg": 2.0,
+   "pct": 48.9,
    "key": "SPR_SOFR99"
   },
   {
    "id": "sofr_onrrp",
    "name": "SOFR-ONRRP利差",
-   "val": 20.0,
+   "val": 23.0,
    "unit": "bp",
-   "date": "2026-11-25",
-   "chg": 1.0,
-   "pct": 93.9,
+   "date": "2026-11-27",
+   "chg": 3.0,
+   "pct": 96.6,
    "key": "SPR_SOFR_ONRRP"
   },
   {
@@ -165,11 +165,11 @@
   {
    "id": "onrrp",
    "name": "ON RRP余额",
-   "val": 0.35,
+   "val": 0.24,
    "unit": "十亿$",
-   "date": "2026-11-27",
-   "chg": 0.05,
-   "pct": 14.0,
+   "date": "2026-11-30",
+   "chg": -0.11,
+   "pct": 12.5,
    "key": "RRPONTSYD"
   },
   {
@@ -197,7 +197,7 @@
    "name": "净流动性(总资产-TGA-RRP)",
    "val": 5.83,
    "unit": "万亿$",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "chg": 0.0,
    "pct": 38.1,
    "key": "NETLIQ"
@@ -205,21 +205,21 @@
   {
    "id": "srf",
    "name": "SRF常备回购用量",
-   "val": 23.15,
+   "val": 41.67,
    "unit": "十亿$",
-   "date": "2026-11-27",
-   "chg": 23.15,
-   "pct": 97.7,
+   "date": "2026-11-30",
+   "chg": 18.52,
+   "pct": 99.2,
    "key": "LIQ_SRF"
   },
   {
    "id": "hy",
    "name": "高收益债OAS",
-   "val": 3.77,
+   "val": 3.68,
    "unit": "%",
-   "date": "2026-11-26",
-   "chg": 0.0,
-   "pct": 96.4,
+   "date": "2026-11-27",
+   "chg": -0.09,
+   "pct": 95.2,
    "key": "BAMLH0A0HYM2"
   },
   {
@@ -235,31 +235,31 @@
   {
    "id": "vix",
    "name": "VIX(股市)",
-   "val": 26.8,
+   "val": 23.81,
    "unit": "点",
-   "date": "2026-11-26",
-   "chg": -1.49,
-   "pct": 86.6,
+   "date": "2026-11-27",
+   "chg": -2.99,
+   "pct": 78.7,
    "key": "VIXCLS"
   },
   {
    "id": "real10y",
    "name": "10Y实际利率",
-   "val": 2.73,
+   "val": 2.79,
    "unit": "%",
-   "date": "2026-11-25",
-   "chg": -0.06,
-   "pct": 98.4,
+   "date": "2026-11-27",
+   "chg": 0.06,
+   "pct": 98.8,
    "key": "DFII10"
   },
   {
    "id": "dxy",
    "name": "广义美元指数",
-   "val": 123.6,
+   "val": 123.99,
    "unit": "点",
-   "date": "2026-11-20",
-   "chg": 0.07,
-   "pct": 88.1,
+   "date": "2026-11-27",
+   "chg": -0.12,
+   "pct": 90.1,
    "key": "DTWEXBGS"
   },
   {
