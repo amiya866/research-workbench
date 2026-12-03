@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 22:37",
+ "updated": "2026-12-03 15:16",
  "asof": "2026-12-03",
  "regime": {
   "stage": 2,
@@ -7,18 +7,18 @@
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 65.6,
+  "value": 65.3,
   "n_comp": 9,
   "components": [
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB利差",
-    "pct": 98.9
+    "pct": 98.0
    },
    {
     "id": "SPR_SOFR99",
     "name": "SOFR尾部99分位差",
-    "pct": 2.6
+    "pct": 7.8
    },
    {
     "id": "SPR_CP_SOFR",
@@ -33,7 +33,7 @@
    {
     "id": "VIXCLS",
     "name": "VIX(股市波动)",
-    "pct": 58.8
+    "pct": 52.3
    },
    {
     "id": "MOVE_X",
@@ -83,8 +83,8 @@
    {
     "id": "VIXCLS",
     "name": "VIX",
-    "z": 0.74,
-    "chg63": 4.94,
+    "z": 0.56,
+    "chg63": 3.85,
     "triggered": false
    },
    {
@@ -99,15 +99,15 @@
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB",
-    "z": 1.16,
-    "chg20": 7.0,
+    "z": 0.63,
+    "chg20": 4.0,
     "triggered": false
    },
    {
     "id": "SPR_SOFR99",
     "name": "SOFR尾部",
-    "z": -0.28,
-    "chg20": -1.0,
+    "z": 0.03,
+    "chg20": 0.0,
     "triggered": false
    },
    {
@@ -125,31 +125,31 @@
   {
    "id": "sofr_iorb",
    "name": "SOFR-IORB利差",
-   "val": 12.0,
+   "val": 9.0,
    "unit": "bp",
-   "date": "2026-12-01",
-   "chg": -1.0,
-   "pct": 98.9,
+   "date": "2026-12-02",
+   "chg": -3.0,
+   "pct": 98.0,
    "key": "SPR_SOFR_IORB"
   },
   {
    "id": "sofr_tail",
    "name": "SOFR尾部(99分位-中位)",
-   "val": 7.0,
+   "val": 8.0,
    "unit": "bp",
-   "date": "2026-12-01",
-   "chg": 0.0,
-   "pct": 2.6,
+   "date": "2026-12-02",
+   "chg": 1.0,
+   "pct": 7.8,
    "key": "SPR_SOFR99"
   },
   {
    "id": "sofr_onrrp",
    "name": "SOFR-ONRRP利差",
-   "val": 27.0,
+   "val": 24.0,
    "unit": "bp",
-   "date": "2026-12-01",
-   "chg": -1.0,
-   "pct": 98.2,
+   "date": "2026-12-02",
+   "chg": -3.0,
+   "pct": 96.9,
    "key": "SPR_SOFR_ONRRP"
   },
   {
@@ -205,11 +205,11 @@
   {
    "id": "srf",
    "name": "SRF常备回购用量",
-   "val": 2.6,
+   "val": 1.0,
    "unit": "十亿$",
-   "date": "2026-12-02",
-   "chg": -31.41,
-   "pct": 92.7,
+   "date": "2026-12-03",
+   "chg": -1.6,
+   "pct": 91.9,
    "key": "LIQ_SRF"
   },
   {
@@ -235,11 +235,11 @@
   {
    "id": "vix",
    "name": "VIX(股市)",
-   "val": 19.26,
+   "val": 18.38,
    "unit": "点",
-   "date": "2026-12-01",
-   "chg": -2.7,
-   "pct": 58.8,
+   "date": "2026-12-02",
+   "chg": -0.88,
+   "pct": 52.3,
    "key": "VIXCLS"
   },
   {
