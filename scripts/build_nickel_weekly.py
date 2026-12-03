@@ -6,6 +6,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parents[1]
@@ -70,24 +71,25 @@ NAMES = {
 KPI = [('shfe', '沪镍主连', '元/吨'), ('ss', '不锈钢主连', '元/吨'), ('lme', 'LME镍3M', '美元/吨'),
        ('global_stock', '全球显性库存', '吨'), ('social_stock', '镍社会库存', '吨'), ('npi_price', '镍铁价格', '元/镍点')]
 BALANCE_CONFIG = {
-    'title': '年度平衡与2027策略：过剩重新扩大，空配等待近端扰动落地',
+    'title': '年度平衡与2027配额情景：2.4亿吨下接近平衡，方向取决于兑现',
     'rows': [
-        ('2025实际', '供应过剩', '需求扩张', '+28.3', '高库存起点'),
-        ('2026E', '387万吨', '385万吨', '+1.9', '接近平衡，近端扰动仍可反弹'),
-        ('2027E', '407万吨（+5.2%）', '400万吨（+3.9%）', '+7.0', '过剩扩大，中期空配'),
+        ('2025A', '388万吨', '352万吨', '+36.0', '高库存起点'),
+        ('2026E', '381万吨', '364万吨', '+17.0', '过剩收窄，近端扰动仍可反弹'),
+        ('2027E基准', '388万吨', '368万吨', '+20.0', '矿端基本满足冶炼需求'),
+        ('2027E·2.4亿吨情景', '367.46万吨', '368万吨', '-0.54', '静态满传导，接近平衡而非确定短缺'),
     ],
-    'regional': '印尼供给决定边际。2026仅小幅过剩，干旱、RKAB与HPAL扰动能制造阶段紧张；2027新增NPI/HPAL/精炼镍兑现后，供应增速再次超过需求。',
-    'source': '来源：INSG 2026-10-13预测（2025过剩为INSG历史口径）；Nickel Industries项目进度用于滚动验证。预测值不是实际值。',
+    'regional': '印尼矿石兑现决定边际。2.4亿湿吨配额加0.225亿湿吨菲律宾进口矿，相对2.86亿湿吨矿耗仍有0.235亿湿吨缺口；按三类产品矿耗占比分配并满传导，镍产品减量约20.54万吨。进口矿在0.20—0.25亿湿吨变化时，全球平衡约为-2.73至+1.64万吨。',
+    'source': '来源：国泰君安期货2027年报基准表；CRU、中信期货预测仅作独立口径对照。2.4亿吨为用户指定情景，未计配额修订、库存释放、品位变化、项目检修及需求反馈，不是实际产量预测。',
     'strategy': [
-        '方向：中期仍以2027远月反弹空为主，但不把2026小过剩当作随时可空；近端干旱、配额或库存连续下降时先等待。',
-        '入场：远月反弹且LME Contango不再收窄、国内社库止降、印尼产量恢复时分批空；避免在消息驱动的急涨首日追空。',
-        '风控：若RKAB进一步削减实际产量、干旱令RKEF长期低于铭牌、或国内外库存连续两个月同降，停止加空并降低仓位。',
-        '止盈/失效：远月回落5%—10%分批兑现；若2027过剩预测被下修至平衡或短缺，年度空配退出。每月复核印尼项目与INSG平衡。',
+        '方向：2.4亿吨情景把2027年从过剩20万吨推至接近平衡，不再机械沿用“过剩扩大、中期空配”；以配额兑现和库存方向决定交易偏向。',
+        '入场：配额低兑现、矿石升水走强且国内外连续去库时，回调关注多头；配额上修或进口矿补足、库存回升时，才恢复反弹偏空思路。',
+        '风控：静态满传导对实际产量可能高估减量，不能把-0.54万吨当作确定短缺；若库存释放、品位或开工率明显缓冲矿端缺口，应下调多头权重。',
+        '验证：逐月核对RKAB实际批复与开采、菲律宾对印尼出口、印尼NPI/MHP/冰镍产量及全球库存；若平衡重回明显过剩，退出配额紧张交易。',
     ],
     'drivers': [
-        '增量：ENC HPAL 7.2万吨/年、HNC高负荷、印尼NPI与精炼镍新线；2027首个完整年贡献更明显。',
-        '扰动：2026-10干旱使RKEF约75%负荷，Weda Bay 9月恢复采矿，方向相反，不能只看项目名义产能。',
-        '需求：300系不锈钢是底座，三元受磷酸铁锂挤压；若不锈钢排产强于预期，过剩下修。',
+        '矿端：2027矿耗假设2.86亿湿吨，其中NPI 1.60、MHP 0.89、冰镍0.36；单耗分别为103、149、103湿吨/镍吨。',
+        '弹性：菲律宾进口矿每增加0.01亿湿吨，静态平衡改善约0.87万镍吨；配额修订和矿石库存是额外缓冲。',
+        '需求：2027需求368万吨，其中中国/印尼/其他不锈钢合计244万吨、三元47万吨、合金57万吨、电镀及其他20万吨。',
     ],
 }
 
@@ -520,14 +522,18 @@ def chart_group(charts, keys):
 
 def sync_china_balance():
     source = Path(r'D:/Kimi/nickel-panel')
+    subprocess.run(['python', str(source / 'scripts' / 'build_global_balance.py')], check=True,
+                   creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
     destination = OUT / 'balance'
     assets = destination / 'assets'
     data_dir = destination / 'data'
     assets.mkdir(parents=True, exist_ok=True)
     data_dir.mkdir(parents=True, exist_ok=True)
-    for name in ('china-balance.js', 'chart.umd.min.js', 'ni-insight.ico'):
+    for name in ('china-balance.js', 'chart.umd.min.js', 'ni-insight.ico',
+                 'global_nickel_balance.png', 'china_ternary_battery.png'):
         shutil.copyfile(source / 'assets' / name, assets / name)
-    shutil.copyfile(source / 'data' / 'china_balance.json', data_dir / 'china_balance.json')
+    for name in ('china_balance.json', 'global_balance.json'):
+        shutil.copyfile(source / 'data' / name, data_dir / name)
     page = (source / 'china-balance.html').read_text(encoding='utf-8')
     if 'const CHINA_BALANCE={};' in page:
         raise RuntimeError('中国平衡尚未构建，请先运行 nickel-panel/scripts/build_china_balance.py')
@@ -631,9 +637,9 @@ def main():
     marginal_html = marginal_block(marginal_items)
     weekly_html = weekly_outlook_html(
         '沪镍近5个交易日%s，%s；全球显性库存20日%s、国内社库20日%s。近端仍以库存和升贴水确认反弹持续性，不把单日上涨当反转。' % (pct(shfe_chg), structure_desc, pct(global20), pct(social20)),
-        '2027年基准格局仍是印尼NPI、MHP、高冰镍与精炼镍多线供给具备增长潜力，不锈钢和三元需求能否吸收增量是平衡关键；高库存与Contango未根本改变前，中期估值上方受约束。',
-        '近端不追反弹，优先等去库、现货升水和Contango收窄共振；中期以反弹后的风险对冲/偏空观察为主。若印尼政策或减产兑现并带来连续去库，再转为回调做多，而非提前押注。',
-        '上修：印尼实际产量/出口下降＋国内外连续去库＋300系排产稳定。下修：印尼增量兑现＋社库与仓单上升＋不锈钢或三元需求走弱。')
+        '2027年2.4亿湿吨配额静态情景下，全球镍元素由原基准过剩20万吨转为短缺约0.54万吨，进口矿敏感性区间为过剩1.64至短缺2.73万吨；核心不再是名义产能，而是配额、进口矿与库存能否填补矿耗缺口。',
+        '近端不追反弹，优先等去库、现货升水和Contango收窄共振；2027年不再机械空配，配额低兑现且连续去库时关注回调多头，配额上修或进口矿补足且库存回升时再转向偏空。',
+        '上修：配额兑现偏低＋矿石升水走强＋国内外连续去库。下修：配额修订或矿石库存释放＋菲律宾进口补足＋印尼产量和全球库存回升。')
     meta = {'title': '研究周报 · 镍与不锈钢', 'asof': asof, 'headline': headline, 'metrics': metrics,
             'built_at': datetime.datetime.now().astimezone().isoformat(timespec='seconds'),
             'local_url': 'nickel-weekly/#sumsec', 'source_url': 'https://amiya866.github.io/nickel-panel/',
@@ -703,7 +709,7 @@ def main():
                 ('国内库存', '镍社会库存 %s 吨（%s）' % (fmt(social[1]), social[0]), social_conclusion, social_status, social_cls),
                 ('供应·印尼', 'NPI %s 万金属吨（标签%s，近20日 %s）' % (fmt(npi[1]) if npi else '—', npi[0] if npi else '—', pct(npi_chg)), marginal_items[3][2], '偏多' if score_map['供应'] > 0 else ('偏空' if score_map['供应'] < 0 else '跟踪'), _cls(score_map['供应'])),
                 ('需求·不锈钢', '中国300系 %s 万吨（标签%s，近20日 %s）' % (fmt(ss300[1]) if ss300 else '—', ss300[0] if ss300 else '—', pct(ss_chg)), marginal_items[4][2], '偏多' if score_map['需求'] > 0 else ('偏空' if score_map['需求'] < 0 else '跟踪'), _cls(score_map['需求'])),
-                ('策略观察', '周度方向与执行', '周度%s；不追反弹，连续去库且Contango收窄后再上调，中期仍以反弹偏空为主。' % view['label'], view['label'], _cls(-1 if '空' in view['label'] else (1 if '多' in view['label'] else 0))),
+                ('策略观察', '周度方向与执行', '周度%s；不追反弹，连续去库且Contango收窄后再上调；2027以配额兑现和库存方向定偏向，不机械空配。' % view['label'], view['label'], _cls(-1 if '空' in view['label'] else (1 if '多' in view['label'] else 0))),
             ]
             for label, datum, conclusion, status, cls in rows:
                 parts.append('<tr><td class="c">%s</td><td>%s</td><td>%s</td><td><span class="dir %s">%s</span></td></tr>' % (

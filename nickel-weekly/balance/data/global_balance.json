@@ -1,0 +1,326 @@
+{
+  "meta": {
+    "title": "全球镍元素平衡表：2027年印尼2.4亿湿吨配额情景",
+    "unit": "万镍吨",
+    "updated": "2026-12-02",
+    "base_source": "国泰君安期货2027年年报基准表（用户提供截图）；CRU、中信期货为各自原始预测。",
+    "scenario_warning": "2.4亿湿吨为用户指定配额情景。静态满传导测算，不是实际产量预测；未计后续配额修订、矿石库存释放、品位变化、项目检修及需求反馈。"
+  },
+  "years": [
+    "2024",
+    "2025",
+    "2026E",
+    "2027E基准",
+    "2027E·2.4亿吨情景"
+  ],
+  "supply": [
+    {
+      "name": "印尼镍铁",
+      "values": [
+        155,
+        174,
+        165,
+        167,
+        154.24
+      ],
+      "key": "npi"
+    },
+    {
+      "name": "印尼冰镍（RKEF+富氧）",
+      "values": [
+        39,
+        34,
+        38,
+        19,
+        16.13
+      ],
+      "key": "matte"
+    },
+    {
+      "name": "印尼MHP",
+      "values": [
+        33,
+        46,
+        39,
+        66,
+        61.09
+      ],
+      "key": "mhp"
+    },
+    {
+      "name": "印尼合计",
+      "values": [
+        227,
+        254,
+        242,
+        252,
+        231.46
+      ],
+      "key": "indonesia"
+    },
+    {
+      "name": "菲律宾（印尼以外）",
+      "values": [
+        32,
+        35,
+        38,
+        37,
+        37
+      ],
+      "key": null
+    },
+    {
+      "name": "亚洲（菲律宾、印尼以外）",
+      "values": [
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "key": null
+    },
+    {
+      "name": "北美洲",
+      "values": [
+        14,
+        14,
+        15,
+        15,
+        15
+      ],
+      "key": null
+    },
+    {
+      "name": "南美洲",
+      "values": [
+        15,
+        17,
+        15,
+        16,
+        16
+      ],
+      "key": null
+    },
+    {
+      "name": "欧洲",
+      "values": [
+        26,
+        24,
+        24,
+        22,
+        22
+      ],
+      "key": null
+    },
+    {
+      "name": "大洋洲",
+      "values": [
+        25,
+        21,
+        21,
+        20,
+        20
+      ],
+      "key": null
+    },
+    {
+      "name": "非洲",
+      "values": [
+        11,
+        11,
+        12,
+        13,
+        13
+      ],
+      "key": null
+    }
+  ],
+  "global_supply": [
+    362,
+    388,
+    381,
+    388,
+    367.46
+  ],
+  "global_demand": [
+    343,
+    352,
+    364,
+    368,
+    368
+  ],
+  "balance": [
+    18,
+    36,
+    17,
+    20,
+    -0.54
+  ],
+  "demand_2027": [
+    [
+      "中国不锈钢",
+      163
+    ],
+    [
+      "印尼不锈钢",
+      43
+    ],
+    [
+      "其他不锈钢",
+      38
+    ],
+    [
+      "三元正极",
+      47
+    ],
+    [
+      "合金",
+      57
+    ],
+    [
+      "电镀及其他",
+      20
+    ]
+  ],
+  "parameters": {
+    "quota_wet_ton_100m": 2.4,
+    "ore_need_wet_ton_100m": 2.86,
+    "import_wet_ton_100m": 0.225,
+    "import_range_wet_ton_100m": [
+      0.2,
+      0.25
+    ],
+    "ore_need_split_100m": {
+      "npi": 1.6,
+      "mhp": 0.89,
+      "matte": 0.36
+    },
+    "wet_ton_per_nickel_ton": {
+      "npi": 103,
+      "mhp": 149,
+      "matte": 103
+    },
+    "pass_through": 1.0
+  },
+  "scenario": {
+    "import_wet_ton_100m": 0.225,
+    "remaining_gap_wet_ton_100m": 0.23499999999999996,
+    "reduction_10k_nickel_ton": {
+      "npi": 12.763935094032181,
+      "mhp": 4.908011451635613,
+      "matte": 2.8718853961572406
+    },
+    "total_reduction_10k_nickel_ton": 20.543831941825033,
+    "indonesia_supply_10k_nickel_ton": 231.45616805817497,
+    "global_supply_10k_nickel_ton": 367.45616805817497,
+    "global_demand_10k_nickel_ton": 368,
+    "balance_10k_nickel_ton": -0.543831941825033
+  },
+  "sensitivity": [
+    {
+      "import_wet_ton_100m": 0.2,
+      "remaining_gap_wet_ton_100m": 0.25999999999999995,
+      "reduction_10k_nickel_ton": {
+        "npi": 14.121800529567519,
+        "mhp": 5.430140329469189,
+        "matte": 3.1774051191526915
+      },
+      "total_reduction_10k_nickel_ton": 22.7293459781894,
+      "indonesia_supply_10k_nickel_ton": 229.2706540218106,
+      "global_supply_10k_nickel_ton": 365.2706540218106,
+      "global_demand_10k_nickel_ton": 368,
+      "balance_10k_nickel_ton": -2.7293459781894
+    },
+    {
+      "import_wet_ton_100m": 0.25,
+      "remaining_gap_wet_ton_100m": 0.20999999999999996,
+      "reduction_10k_nickel_ton": {
+        "npi": 11.406069658496842,
+        "mhp": 4.385882573802037,
+        "matte": 2.5663656731617897
+      },
+      "total_reduction_10k_nickel_ton": 18.358317905460666,
+      "indonesia_supply_10k_nickel_ton": 233.64168209453933,
+      "global_supply_10k_nickel_ton": 369.6416820945393,
+      "global_demand_10k_nickel_ton": 368,
+      "balance_10k_nickel_ton": 1.641682094539334
+    }
+  ],
+  "institutions": [
+    {
+      "name": "CRU",
+      "supply": 414.3,
+      "demand": 404.4,
+      "balance": 9.9,
+      "note": "机构原始预测，口径不可与本表直接拼接"
+    },
+    {
+      "name": "中信期货",
+      "supply": 373.5,
+      "demand": 371.6,
+      "balance": 1.9,
+      "note": "机构原始预测，接近平衡"
+    },
+    {
+      "name": "国泰君安期货",
+      "supply": 388.0,
+      "demand": 368.0,
+      "balance": 20.0,
+      "note": "本表2024—2027基准及需求拆分来源"
+    }
+  ],
+  "ternary": {
+    "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "installation_gwh": [
+      40,
+      38,
+      74,
+      110,
+      126,
+      139,
+      145,
+      140
+    ],
+    "export_gwh": [
+      null,
+      null,
+      null,
+      null,
+      87,
+      86,
+      108,
+      134
+    ],
+    "installation_yoy_pct": [
+      null,
+      -5,
+      100,
+      70,
+      25,
+      10,
+      0,
+      -5
+    ],
+    "export_yoy_pct": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      25,
+      23
+    ],
+    "source": "按用户提供原图读数重绘，数值为图像近似读数，非原始数据库精确值。"
+  }
+}
