@@ -76,8 +76,12 @@ def continue_rebase(paths):
     for path in paths:
         if path in REMOTE_DATA:
             side = '--ours'
-        elif (path.startswith('reports/') or path.startswith('arbitrage-weekly/')
-              or path.startswith('scripts/templates/arbitrage-weekly/')
+        elif (path.startswith(('reports/', 'arbitrage-weekly/', 'scripts/templates/arbitrage-weekly/',
+                               'tin-weekly/', 'nickel-weekly/', 'zinc-weekly/', 'aluminum-weekly/',
+                               'copper-weekly/', 'lead-weekly/'))
+              or path.startswith(('data/tin_weekly', 'data/nickel_weekly', 'data/zinc_weekly',
+                                  'data/aluminum_weekly', 'data/copper_weekly', 'data/lead_weekly',
+                                  'data/tin_meeting', 'data/aluminum_meeting', 'data/arbitrage_weekly'))
               or path in ('data/news_latest.json', 'data/news_fallback.js',
                           'scripts/build_arbitrage_weekly.py', 'scripts/build_update_health.py',
                           'scripts/refresh_arbitrage_weekly.py', 'scripts/register_arbitrage_weekly.ps1')):
