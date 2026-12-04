@@ -1,36 +1,61 @@
 {
   "title": "研究周报 · 镍与不锈钢",
-  "asof": "2026-11-27",
-  "headline": "本周定调：周度震荡偏多；高库存约束反弹，不追反弹，连续去库再上调。沪镍近5个交易日+1.9%，LME镍库存近5个交易日+0.2%；镍社库 119,105 吨（2026-11-27）；结构：LME镍0-3 -129.4 美元/吨（2026-11-27），金川镍升贴水升水 2,200 元/吨（2026-11-27）。",
+  "asof": "2026-12-04",
+  "headline": "本周定调：周度震荡偏空；高库存约束反弹，不追反弹，连续去库再上调。沪镍近5个交易日-0.0%，LME镍库存近5个交易日-0.8%；镍社库 115,983 吨（2026-W33）；结构：LME镍0-3 -129.4 美元/吨（2026-11-27），金川镍升贴水升水 2,200 元/吨（2026-11-27）。",
   "metrics": [
     {
       "name": "沪镍主连",
-      "value": "119,550 元/吨（2026-11-27）"
+      "value": "119,530 元/吨（2026-12-04）"
     },
     {
       "name": "不锈钢主连",
-      "value": "13,835 元/吨（2026-11-27）"
+      "value": "13,935 元/吨（2026-12-04）"
     },
     {
       "name": "LME镍3M",
-      "value": "15,770 美元/吨（2026-11-26）"
+      "value": "15,850 美元/吨（2026-12-02）"
     },
     {
       "name": "全球显性库存",
-      "value": "479,080 吨（2026-11-27）"
+      "value": "479,793 吨（2026-12-02）"
     },
     {
       "name": "镍社会库存",
-      "value": "119,105 吨（2026-11-27）"
+      "value": "115,983 吨（2026-W33）"
     },
     {
       "name": "镍铁价格",
-      "value": "1,050 元/镍点（2026-11-27）"
+      "value": "1,050 元/镍点（2026-12-03）"
     }
   ],
-  "built_at": "2026-12-03T08:45:37+08:00",
+  "built_at": "2026-12-04T09:07:24+08:00",
   "local_url": "nickel-weekly/#sumsec",
   "source_url": "https://amiya866.github.io/nickel-panel/",
-  "warnings": [],
+  "warnings": [
+    "直连 premium_jinchuan: zhiji s20019092 无有效数据 {'id': 's20019092', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "直连 inventory_lme: zhiji a10018390 无有效数据 {'id': 'a10018390', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "NPI利润直连: zhiji a10018694 无有效数据 {'id': 'a10018694', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "LME分洲库存直连: zhiji a10018417 无有效数据 {'id': 'a10018417', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10125274: zhiji a10125274 无有效数据 {'id': 'a10125274', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182854: zhiji j00182854 无有效数据 {'id': 'j00182854', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182480: zhiji j00182480 无有效数据 {'id': 'j00182480', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10019149: zhiji a10019149 无有效数据 {'id': 'a10019149', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 s20019052: zhiji s20019052 无有效数据 {'id': 's20019052', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182508: zhiji j00182508 无有效数据 {'id': 'j00182508', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182854: zhiji j00182854 无有效数据 {'id': 'j00182854', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182870: zhiji j00182870 无有效数据 {'id': 'j00182870', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182462: zhiji j00182462 无有效数据 {'id': 'j00182462', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182480: zhiji j00182480 无有效数据 {'id': 'j00182480', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182950: zhiji j00182950 无有效数据 {'id': 'j00182950', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a12750051: zhiji a12750051 无有效数据 {'id': 'a12750051', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10019130: zhiji a10019130 无有效数据 {'id': 'a10019130', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10019149: zhiji a10019149 无有效数据 {'id': 'a10019149', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 s20018962: zhiji s20018962 无有效数据 {'id': 's20018962', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10018357: zhiji a10018357 无有效数据 {'id': 'a10018357', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j02797786: zhiji j02797786 无有效数据 {'id': 'j02797786', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j02797787: zhiji j02797787 无有效数据 {'id': 'j02797787', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "进出口与库存补充: zhiji a10018953 无有效数据 {'id': 'a10018953', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "源端本次空值，保留上一成功版本：premium_jinchuan"
+  ],
   "sync_status": "ok"
 }
