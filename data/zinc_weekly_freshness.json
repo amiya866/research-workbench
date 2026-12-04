@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-04",
-  "built_at": "2026-12-04T09:07:27+08:00",
+  "built_at": "2026-12-04T15:27:12+08:00",
   "thresholds": {
     "日度": [
       7,
@@ -107,10 +107,10 @@
       "source": "衍生计算：新浪外盘+本地缓存",
       "frequency": "日度",
       "unit": "美元/吨",
-      "latest": "2026-12-03",
-      "latest_value": "3,566",
-      "latest_iso": "2026-12-03",
-      "age_days": 1,
+      "latest": "2026-12-04",
+      "latest_value": "3,501",
+      "latest_iso": "2026-12-04",
+      "age_days": 0,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -137,10 +137,10 @@
       "source": "衍生计算：guan+本地日K",
       "frequency": "日度",
       "unit": "元/吨",
-      "latest": "2026-12-03",
-      "latest_value": "24,060",
-      "latest_iso": "2026-12-03",
-      "age_days": 1,
+      "latest": "2026-12-04",
+      "latest_value": "23,770",
+      "latest_iso": "2026-12-04",
+      "age_days": 0,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
