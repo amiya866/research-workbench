@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-05",
-  "built_at": "2026-12-05T21:07:59+08:00",
+  "built_at": "2026-12-05T23:13:08+08:00",
   "thresholds": {
     "日度": [
       7,
@@ -449,7 +449,7 @@
       "key": "premium_jinchuan",
       "name": "金川镍升贴水",
       "module": "价格与结构",
-      "source": "zhiji s20019092（失败刷新保留自 2026-12-04T15:24:52）",
+      "source": "zhiji s20019092（失败刷新保留自 2026-12-05T21:42:49）",
       "frequency": "日度",
       "unit": "元/吨",
       "latest": "2026-11-27",
@@ -809,7 +809,7 @@
       "key": "premium_russia",
       "name": "俄镍升贴水",
       "module": "价格与结构",
-      "source": "zhiji ID00302596（失败刷新保留自 2026-12-04T15:24:52）",
+      "source": "zhiji ID00302596",
       "frequency": "日度",
       "unit": "元/吨",
       "latest": "2026-12-04",
@@ -944,7 +944,7 @@
       "key": "cost_chrome",
       "name": "铬矿价格",
       "module": "成本与利润",
-      "source": "zhiji ID00258454（失败刷新保留自 2026-12-04T15:24:52）",
+      "source": "zhiji ID00258454",
       "frequency": "日度",
       "unit": "元/干吨度",
       "latest": "2026-12-04",
