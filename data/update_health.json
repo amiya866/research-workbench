@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-04T09:09:54+08:00",
+  "built_at": "2026-12-05T20:54:52+08:00",
   "overall": "有需要检查项",
   "rows": [
     {
@@ -10,56 +10,56 @@
     },
     {
       "label": "快讯消息",
-      "value": "2026-12-04 08:38",
-      "status": "ok",
+      "value": "2026-12-04 15:18",
+      "status": "warn",
       "note": "金十/CS/东财/新浪/LME；内嵌兜底同步刷新"
     },
     {
       "label": "宏观序列与图表",
       "value": "2026-12-04 08:30 北京",
-      "status": "ok",
+      "status": "warn",
       "note": "RwBenchDaily 全链"
     },
     {
       "label": "美元流动性",
       "value": "2026-12-04 08:25",
-      "status": "ok",
+      "status": "warn",
       "note": "FRED/央行公开数据，按各自发布频率"
     },
     {
       "label": "FedWatch",
       "value": "2026-12-04 08:35 BJT",
-      "status": "ok",
+      "status": "warn",
       "note": "CME官方条件概率表"
     },
     {
       "label": "经济日历",
       "value": "2026-12-04",
-      "status": "ok",
+      "status": "warn",
       "note": "公开日历与发布计划"
     },
     {
       "label": "共识日历",
       "value": "2026-12-04 08:33 BJT",
-      "status": "ok",
+      "status": "warn",
       "note": "投行/机构一致预期"
     },
     {
       "label": "CFTC持仓",
       "value": "2026-12-04 08:25 北京",
-      "status": "ok",
+      "status": "warn",
       "note": "周度持仓，抓取时间不等于报告期"
     },
     {
       "label": "新出数据",
-      "value": "2026-12-04 08:38",
-      "status": "ok",
+      "value": "2026-12-04 15:18",
+      "status": "warn",
       "note": "快讯中识别的官方发布"
     },
     {
       "label": "知识星球雷达",
-      "value": "2026-12-04T08:30:36+08:00",
-      "status": "ok",
+      "value": "2026-12-04T14:50:09+08:00",
+      "status": "warn",
       "note": "方向/研报/观点快照"
     },
     {
@@ -89,7 +89,7 @@
     {
       "label": "锡研究周报",
       "value": "2026-11-27",
-      "status": "ok",
+      "status": "warn",
       "note": "周五/六/日检查；季度展望仅季度最后一周刷新"
     },
     {
@@ -100,31 +100,31 @@
     },
     {
       "label": "锌研究周报",
-      "value": "2026-12-03",
+      "value": "2026-12-04",
       "status": "ok",
       "note": "周五/六/日检查；季度展望仅季度最后一周刷新"
     },
     {
       "label": "铝研究周报",
-      "value": "2026-12-03",
+      "value": "2026-12-04",
       "status": "ok",
       "note": "周五/六/日检查；季度展望仅季度最后一周刷新"
     },
     {
       "label": "铜研究周报",
-      "value": "2026-12-03",
+      "value": "2026-12-04",
       "status": "ok",
       "note": "周五/六/日检查；季度展望仅季度最后一周刷新"
     },
     {
       "label": "铅研究周报",
-      "value": "2026-12-03",
+      "value": "2026-12-04",
       "status": "ok",
       "note": "周五/六/日检查；季度展望仅季度最后一周刷新"
     },
     {
       "label": "有色套利周报",
-      "value": "2026-11-27｜构建 2026-11-29T11:50:03",
+      "value": "2026-12-04｜构建 2026-12-05T20:54:35",
       "status": "ok",
       "note": "每周六10:27更新；五年季节性、海关货流与LME/国内升贴水"
     }
@@ -133,30 +133,30 @@
     {
       "name": "RwBenchDaily",
       "state": "Ready",
-      "last": "2026-12-04 08:23:43",
-      "next": "2026-12-04 20:40:00",
+      "last": "2026-12-05 20:51:29",
+      "next": "2026-12-06 07:40:00",
       "result": 1
     },
     {
       "name": "RwBenchQuick",
       "state": "Ready",
-      "last": "2026-12-04 01:57:14",
-      "next": "2026-12-04 09:12:00",
-      "result": 267014
+      "last": "2026-12-05 20:51:28",
+      "next": "2026-12-07 09:12:00",
+      "result": 1
     },
     {
       "name": "RWXsAlignDaily",
       "state": "Ready",
-      "last": "2026-12-03 15:52:00",
-      "next": "2026-12-04 15:52:00",
+      "last": "2026-12-04 16:22:47",
+      "next": "2026-12-07 15:52:00",
       "result": 1
     },
     {
       "name": "ResearchWeeklySync",
-      "state": "Ready",
-      "last": "2026-11-29 11:36:11",
-      "next": "2026-12-04 09:23:00",
-      "result": 1
+      "state": "Running",
+      "last": "2026-12-05 20:51:28",
+      "next": "2026-12-06 09:23:00",
+      "result": 267009
     },
     {
       "name": "ResearchQuarterlyOutlook",
@@ -167,10 +167,10 @@
     },
     {
       "name": "ArbitrageWeeklySync",
-      "state": "Ready",
-      "last": "2026-11-29 11:36:11",
-      "next": "2026-12-05 10:27:00",
-      "result": 1
+      "state": "Running",
+      "last": "2026-12-05 20:51:28",
+      "next": "2026-12-12 10:27:00",
+      "result": 267009
     }
   ]
 }
