@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-05T23:16:38+08:00",
+  "built_at": "2026-12-05T23:38:07+08:00",
   "overall": "有需要检查项",
   "rows": [
     {
@@ -16,44 +16,44 @@
     },
     {
       "label": "宏观序列与图表",
-      "value": "2026-12-04 08:30 北京",
-      "status": "warn",
+      "value": "2026-12-05 16:56 北京",
+      "status": "ok",
       "note": "RwBenchDaily 全链"
     },
     {
       "label": "美元流动性",
-      "value": "2026-12-04 08:25",
-      "status": "warn",
+      "value": "2026-12-05 08:57",
+      "status": "ok",
       "note": "FRED/央行公开数据，按各自发布频率"
     },
     {
       "label": "FedWatch",
-      "value": "2026-12-04 08:35 BJT",
-      "status": "warn",
+      "value": "2026-12-05 06:27 BJT",
+      "status": "ok",
       "note": "CME官方条件概率表"
     },
     {
       "label": "经济日历",
-      "value": "2026-12-04",
-      "status": "warn",
+      "value": "2026-12-05",
+      "status": "ok",
       "note": "公开日历与发布计划"
     },
     {
       "label": "共识日历",
-      "value": "2026-12-04 08:33 BJT",
-      "status": "warn",
+      "value": "2026-12-05 12:46 BJT",
+      "status": "ok",
       "note": "投行/机构一致预期"
     },
     {
       "label": "CFTC持仓",
-      "value": "2026-12-04 08:25 北京",
-      "status": "warn",
+      "value": "2026-12-05 16:57 北京",
+      "status": "ok",
       "note": "周度持仓，抓取时间不等于报告期"
     },
     {
       "label": "新出数据",
-      "value": "2026-12-04 15:18",
-      "status": "warn",
+      "value": "2026-12-05 21:50",
+      "status": "ok",
       "note": "快讯中识别的官方发布"
     },
     {
@@ -64,8 +64,8 @@
     },
     {
       "label": "预测市场",
-      "value": "2026-12-01T03:02:32.961638Z",
-      "status": "warn",
+      "value": "2026-12-05T08:54:11.374098Z",
+      "status": "ok",
       "note": "Polymarket公开行情"
     },
     {
@@ -82,9 +82,9 @@
     },
     {
       "label": "官方发布分项",
-      "value": "nfp=2026-10；cpi=2026-10；ppi=2026-10；gdp=2026Q3；pce_price=2026M10；pce_real=2026M10；fomc=2026-09-17",
+      "value": "nfp=2026-11；cpi=2026-10；ppi=2026-10；gdp=2026Q3；pce_price=2026M10；pce_real=2026M10；fomc=2026-09-17",
       "status": "bad",
-      "note": "旧值块：nfp,cpi,cpi_hist,cpi_detail,ppi,ppi_hist,ppi_detail"
+      "note": "旧值块：gdp,pce_price,pce_real"
     },
     {
       "label": "锡研究周报",
