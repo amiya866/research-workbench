@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-04",
-  "built_at": "2026-12-04T15:27:12+08:00",
+  "asof": "2026-12-05",
+  "built_at": "2026-12-05T21:08:01+08:00",
   "thresholds": {
     "日度": [
       7,
@@ -50,7 +50,7 @@
       "latest": "2026-09-30",
       "latest_value": "23,271",
       "latest_iso": "2026-09-30",
-      "age_days": 65,
+      "age_days": 66,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -65,7 +65,7 @@
       "latest": "2026-09-30",
       "latest_value": "1,657",
       "latest_iso": "2026-09-30",
-      "age_days": 65,
+      "age_days": 66,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -77,10 +77,10 @@
       "source": "zhiji FU00024308",
       "frequency": "日度",
       "unit": "元/吨",
-      "latest": "2026-12-02",
-      "latest_value": "1,425",
-      "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "latest": "2026-12-04",
+      "latest_value": "1,435",
+      "latest_iso": "2026-12-04",
+      "age_days": 1,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -92,10 +92,10 @@
       "source": "zhiji ID00188139",
       "frequency": "日度",
       "unit": "元/吨",
-      "latest": "2026-12-02",
-      "latest_value": "2,646",
-      "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "latest": "2026-12-04",
+      "latest_value": "2,640",
+      "latest_iso": "2026-12-04",
+      "age_days": 1,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -108,9 +108,9 @@
       "frequency": "日度",
       "unit": "美元/吨",
       "latest": "2026-12-04",
-      "latest_value": "2,810",
+      "latest_value": "2,854",
       "latest_iso": "2026-12-04",
-      "age_days": 0,
+      "age_days": 1,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -125,7 +125,7 @@
       "latest": "2026-12-03",
       "latest_value": "103.0",
       "latest_iso": "2026-12-03",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -137,10 +137,10 @@
       "source": "zhiji ID00188177",
       "frequency": "日度",
       "unit": "元/吨",
-      "latest": "2026-12-02",
+      "latest": "2026-12-04",
       "latest_value": "6,308",
-      "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "latest_iso": "2026-12-04",
+      "age_days": 1,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -155,7 +155,7 @@
       "latest": "2026-10-31",
       "latest_value": "15,916",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -170,7 +170,7 @@
       "latest": "2026-12-02",
       "latest_value": "6,956",
       "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "age_days": 3,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -185,7 +185,7 @@
       "latest": "2026-12-02",
       "latest_value": "5,821",
       "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "age_days": 3,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -200,7 +200,7 @@
       "latest": "2026-12-02",
       "latest_value": "0.44",
       "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "age_days": 3,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -215,7 +215,7 @@
       "latest": "2026-12-02",
       "latest_value": "5,971",
       "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "age_days": 3,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -227,9 +227,9 @@
       "source": "衍生计算：guan+本地日K",
       "frequency": "日度",
       "unit": "元/吨",
-      "latest": "2026-12-04",
-      "latest_value": "20,535",
-      "latest_iso": "2026-12-04",
+      "latest": "2026-12-05",
+      "latest_value": "20,620",
+      "latest_iso": "2026-12-05",
       "age_days": 0,
       "status": "fresh",
       "status_label": "正常",
@@ -242,10 +242,10 @@
       "source": "zhiji ID00188281",
       "frequency": "日度",
       "unit": "吨",
-      "latest": "2026-12-02",
-      "latest_value": "27,100",
-      "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "latest": "2026-12-04",
+      "latest_value": "27,025",
+      "latest_iso": "2026-12-04",
+      "age_days": 1,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -260,7 +260,7 @@
       "latest": "2026-12-03",
       "latest_value": "38.1",
       "latest_iso": "2026-12-03",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -275,7 +275,7 @@
       "latest": "2026-12-03",
       "latest_value": "11.4",
       "latest_iso": "2026-12-03",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -290,7 +290,7 @@
       "latest": "2026-12-02",
       "latest_value": "212,050",
       "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "age_days": 3,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -305,7 +305,7 @@
       "latest": "2026-12-03",
       "latest_value": "43.5",
       "latest_iso": "2026-12-03",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -317,10 +317,10 @@
       "source": "衍生计算：LME+SHFE合计",
       "frequency": "日度",
       "unit": "吨",
-      "latest": "2026-12-02",
-      "latest_value": "239,150",
-      "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "latest": "2026-12-04",
+      "latest_value": "239,075",
+      "latest_iso": "2026-12-04",
+      "age_days": 1,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -335,7 +335,7 @@
       "latest": "2026-10-31",
       "latest_value": "76.22",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -350,7 +350,7 @@
       "latest": "2026-10-31",
       "latest_value": "4,538",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -365,7 +365,7 @@
       "latest": "2026-10-31",
       "latest_value": "98.41",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -380,7 +380,7 @@
       "latest": "2026-10-31",
       "latest_value": "181,399",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -395,7 +395,7 @@
       "latest": "2026-10-31",
       "latest_value": "31,504",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -410,7 +410,7 @@
       "latest": "2026-11-30",
       "latest_value": "376.1",
       "latest_iso": "2026-11-30",
-      "age_days": 4,
+      "age_days": 5,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -425,7 +425,7 @@
       "latest": "2026-10-31",
       "latest_value": "9,890",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -440,7 +440,7 @@
       "latest": "2026-11-30",
       "latest_value": "750.1",
       "latest_iso": "2026-11-30",
-      "age_days": 4,
+      "age_days": 5,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -455,7 +455,7 @@
       "latest": "2026-10-31",
       "latest_value": "15,236,817",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -470,7 +470,7 @@
       "latest": "2026-10-31",
       "latest_value": "0",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -485,7 +485,7 @@
       "latest": "2026-10-31",
       "latest_value": "3,911,097",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -500,7 +500,7 @@
       "latest": "2026-10-31",
       "latest_value": "19,699,899",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -515,7 +515,7 @@
       "latest": "2026-10-31",
       "latest_value": "13.69",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -530,7 +530,7 @@
       "latest": "2026-10-31",
       "latest_value": "245,713",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -542,10 +542,10 @@
       "source": "zhiji ID00275563",
       "frequency": "日度",
       "unit": "元/吨",
-      "latest": "2026-12-02",
-      "latest_value": "297.0",
-      "latest_iso": "2026-12-02",
-      "age_days": 2,
+      "latest": "2026-12-04",
+      "latest_value": "283.0",
+      "latest_iso": "2026-12-04",
+      "age_days": 1,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -560,7 +560,7 @@
       "latest": "2026-10-31",
       "latest_value": "72.4",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -575,7 +575,7 @@
       "latest": "2026-11-26",
       "latest_value": "51.9",
       "latest_iso": "2026-11-26",
-      "age_days": 8,
+      "age_days": 9,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -590,7 +590,7 @@
       "latest": "2026-10-31",
       "latest_value": "59.4",
       "latest_iso": "2026-10-31",
-      "age_days": 34,
+      "age_days": 35,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"

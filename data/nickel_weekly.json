@@ -1,23 +1,23 @@
 {
   "title": "研究周报 · 镍与不锈钢",
   "asof": "2026-12-04",
-  "headline": "本周定调：周度偏空；高库存约束反弹，不追反弹，连续去库再上调。沪镍近5个交易日-1.1%，LME镍库存近5个交易日-0.8%；镍社库 115,983 吨（2026-W33）；结构：LME镍0-3 -129.4 美元/吨（2026-11-27），金川镍升贴水升水 2,200 元/吨（2026-11-27）。",
+  "headline": "本周定调：周度偏空；高库存约束反弹，不追反弹，连续去库再上调。沪镍近5个交易日-1.8%，LME镍库存近5个交易日-0.8%；镍社库 115,983 吨（2026-W33）；结构：LME镍0-3 -129.4 美元/吨（2026-11-27），金川镍升贴水升水 2,200 元/吨（2026-11-27）。",
   "metrics": [
     {
       "name": "沪镍主连",
-      "value": "118,280 元/吨（2026-12-04）"
+      "value": "117,380 元/吨（2026-12-04）"
     },
     {
       "name": "不锈钢主连",
-      "value": "13,875 元/吨（2026-12-04）"
+      "value": "13,830 元/吨（2026-12-04）"
     },
     {
       "name": "LME镍3M",
-      "value": "15,850 美元/吨（2026-12-03）"
+      "value": "15,620 美元/吨（2026-12-04）"
     },
     {
       "name": "全球显性库存",
-      "value": "488,082 吨（2026-12-03）"
+      "value": "479,267 吨（2026-12-04）"
     },
     {
       "name": "镍社会库存",
@@ -25,64 +25,39 @@
     },
     {
       "name": "镍铁价格",
-      "value": "1,055 元/镍点（2026-10-10）"
+      "value": "1,055 元/镍点（2026-12-04）"
     }
   ],
-  "built_at": "2026-12-04T15:27:10+08:00",
+  "built_at": "2026-12-05T21:07:58+08:00",
   "local_url": "nickel-weekly/#sumsec",
   "source_url": "https://amiya866.github.io/nickel-panel/",
   "warnings": [
-    "行情 NI: 新浪 NI0 无K线",
-    "行情 SS: 新浪 SS0 无K线",
-    "行情 CU: 新浪 CU0 无K线",
-    "LME 3M: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2294 ms: Could not connect to server",
-    "直连 premium_russia: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2279 ms: Could not connect to server",
-    "直连 premium_jinchuan: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2274 ms: Could not connect to server",
-    "直连 premium_bean: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2282 ms: Could not connect to server",
-    "直连 cost_chrome: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2282 ms: Could not connect to server",
-    "直连 inventory_ss_cold: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2283 ms: Could not connect to server",
-    "直连 inventory_ss_hot: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2257 ms: Could not connect to server",
-    "直连 inventory_shfe: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2275 ms: Could not connect to server",
-    "直连 inventory_lme: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2302 ms: Could not connect to server",
-    "NPI价格直连: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2282 ms: Could not connect to server",
-    "NPI库存直连: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2290 ms: Could not connect to server",
-    "NPI利润直连: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2297 ms: Could not connect to server",
-    "LME分洲库存直连: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2321 ms: Could not connect to server",
-    "缓存兜底 a10125274: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2281 ms: Could not connect to server",
-    "铬铁直连: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2330 ms: Could not connect to server",
-    "缓存兜底 ID00408401: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2275 ms: Could not connect to server",
-    "缓存兜底 ID01532826: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2298 ms: Could not connect to server",
-    "缓存兜底 ID01363127: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2287 ms: Could not connect to server",
-    "缓存兜底 ID01490876: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2293 ms: Could not connect to server",
-    "缓存兜底 j00182854: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2446 ms: Could not connect to server",
-    "缓存兜底 j00182480: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2288 ms: Could not connect to server",
-    "缓存兜底 a10019149: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2273 ms: Could not connect to server",
-    "缓存兜底 s20019052: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2286 ms: Could not connect to server",
-    "缓存兜底 ID01737992: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2282 ms: Could not connect to server",
-    "缓存兜底 j00182508: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2363 ms: Could not connect to server",
-    "缓存兜底 j00182854: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2383 ms: Could not connect to server",
-    "缓存兜底 j00182870: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2276 ms: Could not connect to server",
-    "缓存兜底 j00182462: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2313 ms: Could not connect to server",
-    "缓存兜底 j00182480: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2284 ms: Could not connect to server",
-    "缓存兜底 j00182950: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2271 ms: Could not connect to server",
-    "缓存兜底 ID00408151: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2268 ms: Could not connect to server",
-    "缓存兜底 ID00408150: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2269 ms: Could not connect to server",
-    "缓存兜底 ID00408153: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2295 ms: Could not connect to server",
-    "缓存兜底 ID00408152: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2275 ms: Could not connect to server",
-    "缓存兜底 a12750051: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2302 ms: Could not connect to server",
-    "缓存兜底 a10019130: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2276 ms: Could not connect to server",
-    "缓存兜底 a10019149: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2275 ms: Could not connect to server",
-    "缓存兜底 ID00188192: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2281 ms: Could not connect to server",
-    "缓存兜底 ID00408401: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2276 ms: Could not connect to server",
-    "缓存兜底 s20018962: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2305 ms: Could not connect to server",
-    "月间结构 NI: NI 无可用合约",
-    "月间结构 SS: SS 无可用合约",
-    "缓存兜底 a10018357: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2280 ms: Could not connect to server",
-    "缓存兜底 FU00014810: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2278 ms: Could not connect to server",
-    "缓存兜底 j02797786: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2290 ms: Could not connect to server",
-    "缓存兜底 j02797787: curl: (7) Failed to connect to zhiji-ai.xyz:443 after 2330 ms: Could not connect to server",
-    "进出口与库存补充: curl: (6) Could not resolve host: zhiji-ai.xyz",
-    "源端本次空值，保留上一成功版本：overview_shfe,overview_ss,overview_lme,ni_curve,ss_curve,ratio_ni_ss,ratio_ni_copper,ratio_npi_refined,inventory_ss_cold,inventory_ss_hot,cost_chrome,cost_chromium,ss_basis,premium_russia,premium_bean,premium_jinchuan,latest:shfe,latest:ss,latest:lme"
+    "直连 premium_russia: zhiji ID00302596 无有效数据 {'error': '触发限流: 超过 30 次/分', 'rate_limited': True}",
+    "直连 premium_jinchuan: zhiji s20019092 无有效数据 {'id': 's20019092', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "直连 cost_chrome: zhiji ID00258454 无有效数据 {'error': '触发限流: 超过 30 次/分', 'rate_limited': True}",
+    "直连 inventory_lme: zhiji a10018390 无有效数据 {'id': 'a10018390', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "NPI利润直连: zhiji a10018694 无有效数据 {'error': '触发限流: 超过 30 次/分', 'rate_limited': True}",
+    "LME分洲库存直连: zhiji a10018417 无有效数据 {'id': 'a10018417', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10125274: zhiji a10125274 无有效数据 {'id': 'a10125274', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182854: zhiji j00182854 无有效数据 {'id': 'j00182854', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182480: zhiji j00182480 无有效数据 {'id': 'j00182480', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10019149: zhiji a10019149 无有效数据 {'id': 'a10019149', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 s20019052: zhiji s20019052 无有效数据 {'id': 's20019052', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182508: zhiji j00182508 无有效数据 {'id': 'j00182508', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182854: zhiji j00182854 无有效数据 {'id': 'j00182854', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182870: zhiji j00182870 无有效数据 {'id': 'j00182870', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182462: zhiji j00182462 无有效数据 {'id': 'j00182462', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182480: zhiji j00182480 无有效数据 {'id': 'j00182480', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182950: zhiji j00182950 无有效数据 {'id': 'j00182950', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a12750051: zhiji a12750051 无有效数据 {'id': 'a12750051', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10019130: zhiji a10019130 无有效数据 {'id': 'a10019130', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 a10019149: zhiji a10019149 无有效数据 {'id': 'a10019149', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 s20018962: zhiji s20018962 无有效数据 {'error': '触发限流: 超过 30 次/分', 'rate_limited': True}",
+    "缓存兜底 a10018357: zhiji a10018357 无有效数据 {'id': 'a10018357', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j02797786: zhiji j02797786 无有效数据 {'id': 'j02797786', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j02797787: zhiji j02797787 无有效数据 {'id': 'j02797787', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "进出口与库存补充: zhiji a10018953 无有效数据 {'id': 'a10018953', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "源端本次空值，保留上一成功版本：cost_chrome,premium_russia,premium_jinchuan"
   ],
   "sync_status": "ok"
 }
