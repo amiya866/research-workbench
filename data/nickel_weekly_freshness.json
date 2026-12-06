@@ -1,6 +1,6 @@
 {
-  "asof": "2026-12-05",
-  "built_at": "2026-12-05T23:13:08+08:00",
+  "asof": "2026-12-06",
+  "built_at": "2026-12-06T13:08:49+08:00",
   "thresholds": {
     "日度": [
       7,
@@ -65,7 +65,7 @@
       "latest": "08",
       "latest_value": "195,300",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -80,7 +80,7 @@
       "latest": "08",
       "latest_value": "41,200",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -95,7 +95,7 @@
       "latest": "08",
       "latest_value": "67,600",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -110,7 +110,7 @@
       "latest": "08",
       "latest_value": "11,000",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -125,7 +125,7 @@
       "latest": "08",
       "latest_value": "44.57",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -140,7 +140,7 @@
       "latest": "08",
       "latest_value": "14.09",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -155,7 +155,7 @@
       "latest": "2026-08-14",
       "latest_value": "400.0",
       "latest_iso": "2026-08-14",
-      "age_days": 113,
+      "age_days": 114,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -170,7 +170,7 @@
       "latest": "2026-10-08",
       "latest_value": "250,866",
       "latest_iso": "2026-10-08",
-      "age_days": 58,
+      "age_days": 59,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -185,7 +185,7 @@
       "latest": "2026-10-09",
       "latest_value": "-71.91",
       "latest_iso": "2026-10-09",
-      "age_days": 57,
+      "age_days": 58,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -200,7 +200,7 @@
       "latest": "2026-10-09",
       "latest_value": "-4.17",
       "latest_iso": "2026-10-09",
-      "age_days": 57,
+      "age_days": 58,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -215,7 +215,7 @@
       "latest": "08",
       "latest_value": "97.38",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -230,7 +230,7 @@
       "latest": "08",
       "latest_value": "15.76",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -245,7 +245,7 @@
       "latest": "08",
       "latest_value": "1.43",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -260,7 +260,7 @@
       "latest": "08",
       "latest_value": "62.05",
       "latest_iso": "2026-08-01",
-      "age_days": 126,
+      "age_days": 127,
       "status": "stale",
       "status_label": "滞后",
       "action": "保留最后真实值并标注日期；等待源端更新，不补0，不作为本周新增证据。"
@@ -365,7 +365,7 @@
       "latest": "10",
       "latest_value": "181.0",
       "latest_iso": "2026-10-01",
-      "age_days": 65,
+      "age_days": 66,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -380,7 +380,7 @@
       "latest": "10",
       "latest_value": "40",
       "latest_iso": "2026-10-01",
-      "age_days": 65,
+      "age_days": 66,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -395,7 +395,7 @@
       "latest": "2026-11-27",
       "latest_value": "-552.0",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -410,7 +410,7 @@
       "latest": "2026-11-27",
       "latest_value": "-129.4",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -425,7 +425,7 @@
       "latest": "2026-11-27",
       "latest_value": "57.5",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -440,7 +440,7 @@
       "latest": "2026-11-27",
       "latest_value": "120,800",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -449,13 +449,13 @@
       "key": "premium_jinchuan",
       "name": "金川镍升贴水",
       "module": "价格与结构",
-      "source": "zhiji s20019092（失败刷新保留自 2026-12-05T21:42:49）",
+      "source": "zhiji s20019092（失败刷新保留自 2026-12-05T23:10:40）",
       "frequency": "日度",
       "unit": "元/吨",
       "latest": "2026-11-27",
       "latest_value": "2,200",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -470,7 +470,7 @@
       "latest": "2026-11-27",
       "latest_value": "240.0",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -485,7 +485,7 @@
       "latest": "2026-11-27",
       "latest_value": "940.0",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -500,7 +500,7 @@
       "latest": "2026-11-27",
       "latest_value": "17,750",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -515,7 +515,7 @@
       "latest": "10-09",
       "latest_value": "282,864",
       "latest_iso": "2026-10-09",
-      "age_days": 57,
+      "age_days": 58,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -530,7 +530,7 @@
       "latest": "2026Q2",
       "latest_value": "9,165",
       "latest_iso": "2026-06-30",
-      "age_days": 158,
+      "age_days": 159,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -545,7 +545,7 @@
       "latest": "2026Q2",
       "latest_value": "13,895",
       "latest_iso": "2026-06-30",
-      "age_days": 158,
+      "age_days": 159,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -560,7 +560,7 @@
       "latest": "10",
       "latest_value": "2.72",
       "latest_iso": "2026-10-01",
-      "age_days": 65,
+      "age_days": 66,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -575,7 +575,7 @@
       "latest": "10",
       "latest_value": "14.9",
       "latest_iso": "2026-10-01",
-      "age_days": 65,
+      "age_days": 66,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -590,7 +590,7 @@
       "latest": "10",
       "latest_value": "28,375",
       "latest_iso": "2026-10-01",
-      "age_days": 65,
+      "age_days": 66,
       "status": "watch",
       "status_label": "关注",
       "action": "接近滞后期，保留使用并加强观察。"
@@ -605,7 +605,7 @@
       "latest": "2026-11-27",
       "latest_value": "137,650",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -620,7 +620,7 @@
       "latest": "2026-11-27",
       "latest_value": "159,220",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -635,7 +635,7 @@
       "latest": "2026-12-04",
       "latest_value": "92",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -650,7 +650,7 @@
       "latest": "2026-12-04",
       "latest_value": "69",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -665,7 +665,7 @@
       "latest": "2026-12-04",
       "latest_value": "86",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -680,7 +680,7 @@
       "latest": "2026-12-04",
       "latest_value": "66",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -695,7 +695,7 @@
       "latest": "2026-12-04",
       "latest_value": "57.76",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -710,7 +710,7 @@
       "latest": "12-04",
       "latest_value": "1,055",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -725,7 +725,7 @@
       "latest": "2026-12-04",
       "latest_value": "15,620",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -740,7 +740,7 @@
       "latest": "2026-12-04",
       "latest_value": "117,380",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -755,7 +755,7 @@
       "latest": "2026-12-04",
       "latest_value": "13,830",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -770,7 +770,7 @@
       "latest": "2026-11-27",
       "latest_value": "77,025",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -785,7 +785,7 @@
       "latest": "2026-11-27",
       "latest_value": "94,300",
       "latest_iso": "2026-11-27",
-      "age_days": 8,
+      "age_days": 9,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -800,7 +800,7 @@
       "latest": "2026-12-04",
       "latest_value": "-200.0",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -815,7 +815,7 @@
       "latest": "2026-12-04",
       "latest_value": "125.0",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -830,7 +830,7 @@
       "latest": "2026-12-04",
       "latest_value": "1.28",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -845,7 +845,7 @@
       "latest": "2026-12-04",
       "latest_value": "8.49",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -860,7 +860,7 @@
       "latest": "2026-12-04",
       "latest_value": "0.9",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -875,7 +875,7 @@
       "latest": "2026-12-04",
       "latest_value": "25,050",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -890,7 +890,7 @@
       "latest": "2026-12-04",
       "latest_value": "85,274",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -905,7 +905,7 @@
       "latest": "2026-12-04",
       "latest_value": "374,259",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -920,7 +920,7 @@
       "latest": "2026-12-04",
       "latest_value": "234,912",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -935,7 +935,7 @@
       "latest": "2026-12-04",
       "latest_value": "479,267",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -950,7 +950,7 @@
       "latest": "2026-12-04",
       "latest_value": "49",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -965,7 +965,7 @@
       "latest": "2026-12-04",
       "latest_value": "7,250",
       "latest_iso": "2026-12-04",
-      "age_days": 1,
+      "age_days": 2,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -980,7 +980,7 @@
       "latest": "2026-10-31",
       "latest_value": "46,831",
       "latest_iso": "2026-10-31",
-      "age_days": 35,
+      "age_days": 36,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -995,7 +995,7 @@
       "latest": "10-31",
       "latest_value": "0.65",
       "latest_iso": "2026-10-31",
-      "age_days": 35,
+      "age_days": 36,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
@@ -1010,7 +1010,7 @@
       "latest": "12",
       "latest_value": "8,000",
       "latest_iso": "2026-12-01",
-      "age_days": 4,
+      "age_days": 5,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"

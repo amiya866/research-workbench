@@ -28,7 +28,7 @@
       "value": "1,055 元/镍点（2026-12-04）"
     }
   ],
-  "built_at": "2026-12-05T23:13:08+08:00",
+  "built_at": "2026-12-06T13:08:49+08:00",
   "local_url": "nickel-weekly/#sumsec",
   "source_url": "https://amiya866.github.io/nickel-panel/",
   "warnings": [
@@ -41,7 +41,7 @@
     "缓存兜底 j00182480: zhiji j00182480 无有效数据 {'id': 'j00182480', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
     "缓存兜底 a10019149: zhiji a10019149 无有效数据 {'id': 'a10019149', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
     "缓存兜底 s20019052: zhiji s20019052 无有效数据 {'id': 's20019052', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
-    "缓存兜底 j00182508: zhiji j00182508 无有效数据 {'id': 'j00182508', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
+    "缓存兜底 j00182508: zhiji j00182508 无有效数据 {'error': '触发限流: 超过 30 次/分', 'rate_limited': True}",
     "缓存兜底 j00182854: zhiji j00182854 无有效数据 {'id': 'j00182854', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
     "缓存兜底 j00182870: zhiji j00182870 无有效数据 {'id': 'j00182870', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
     "缓存兜底 j00182462: zhiji j00182462 无有效数据 {'id': 'j00182462', 'source': 'smm', 'name': None, 'unit': None, 'frequency': None, 'src_org': None,",
