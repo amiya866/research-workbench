@@ -1,5 +1,5 @@
 {
-  "built_at": "2026-12-07T09:05:48+08:00",
+  "built_at": "2026-12-07T21:36:30+08:00",
   "overall": "有需要检查项",
   "rows": [
     {
@@ -10,19 +10,19 @@
     },
     {
       "label": "快讯消息",
-      "value": "2026-12-07 09:00",
+      "value": "2026-12-07 21:29",
       "status": "ok",
       "note": "金十/CS/东财/新浪/LME；内嵌兜底同步刷新"
     },
     {
       "label": "宏观序列与图表",
-      "value": "2026-12-07 08:52 北京",
+      "value": "2026-12-07 21:01 北京",
       "status": "ok",
       "note": "RwBenchDaily 全链"
     },
     {
       "label": "美元流动性",
-      "value": "2026-12-07 08:48",
+      "value": "2026-12-07 20:52",
       "status": "ok",
       "note": "FRED/央行公开数据，按各自发布频率"
     },
@@ -46,20 +46,20 @@
     },
     {
       "label": "CFTC持仓",
-      "value": "2026-12-07 08:49 北京",
+      "value": "2026-12-07 20:52 北京",
       "status": "ok",
       "note": "周度持仓，抓取时间不等于报告期"
     },
     {
       "label": "新出数据",
-      "value": "2026-12-07 09:00",
+      "value": "2026-12-07 21:30",
       "status": "ok",
       "note": "快讯中识别的官方发布"
     },
     {
       "label": "知识星球雷达",
-      "value": "2026-12-07T08:50:37+08:00",
-      "status": "ok",
+      "value": "2026-12-07T16:50:23+08:00",
+      "status": "warn",
       "note": "方向/研报/观点快照"
     },
     {
@@ -84,7 +84,7 @@
       "label": "官方发布分项",
       "value": "nfp=2026-11；cpi=2026-10；ppi=2026-10；gdp=2026Q3；pce_price=2026M10；pce_real=2026M10；fomc=2026-09-17",
       "status": "bad",
-      "note": "旧值块：nfp,cpi,cpi_hist,cpi_detail,ppi,ppi_hist,ppi_detail"
+      "note": "旧值块：nfp,cpi,cpi_hist,cpi_detail,ppi,ppi_hist,ppi_detail,gdp,pce_price,pce_real"
     },
     {
       "label": "锡研究周报",
@@ -133,22 +133,22 @@
     {
       "name": "RwBenchDaily",
       "state": "Running",
-      "last": "2026-12-07 08:46:59",
-      "next": "2026-12-07 20:40:00",
-      "result": 2147946720
+      "last": "2026-12-07 20:40:01",
+      "next": "2026-12-08 07:40:00",
+      "result": 267009
     },
     {
       "name": "RwBenchQuick",
       "state": "Ready",
-      "last": "2026-12-05 20:51:28",
-      "next": "2026-12-07 09:12:00",
-      "result": 1
+      "last": "2026-12-07 21:12:00",
+      "next": "2026-12-07 23:12:00",
+      "result": 0
     },
     {
       "name": "RWXsAlignDaily",
       "state": "Ready",
-      "last": "2026-12-04 16:22:47",
-      "next": "2026-12-07 15:52:00",
+      "last": "2026-12-07 15:52:01",
+      "next": "2026-12-08 15:52:00",
       "result": 1
     },
     {
