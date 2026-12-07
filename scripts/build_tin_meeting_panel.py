@@ -37,18 +37,22 @@ def latest(rows):
 
 def build_auto():
     conn = sqlite3.connect(f'file:{CACHE.as_posix()}?mode=ro', uri=True)
-    keys = ('a10020744', 'ID01517441', 'a10006434', 'FU00015998', 'FU00015901', 'FU00015902',
+    keys = ('ID01517441', 'FU00015998', 'FU00015901', 'FU00015902',
             'FU00017555', 'ID01590826', 'a10156329', 'ID02105841', 'ID01538256', 'a10003083',
             'a10003128', 'a10083975', 'a10099105')
     rows = {key: common.cache_series(conn, key) for key in keys}
     conn.close()
     lme03 = common.lme03_series()
     seats = seat_net_series()
-    social, social_source = common.stock_text('SMM锡锭社库', rows['a10020744'], unit='吨')
     social_my, my_source = common.stock_text('Mysteel锡锭社库', rows['ID01517441'], unit='吨')
-    lme_stock, lme_source = common.stock_text('LME锡库存', rows['a10006434'], unit='吨')
+    registered = dict(rows['FU00015901'])
+    cancelled = dict(rows['FU00015902'])
+    lme_totals = [(d, registered[d] + cancelled[d]) for d in sorted(registered.keys() & cancelled.keys())]
+    lme_stock, lme_source = common.stock_text('LME锡库存', lme_totals, unit='吨')
+    if lme_source:
+        lme_source['source'] = '数据缓存_v1.db / LME注册仓单+注销仓单'
     shfe_stock, shfe_source = common.stock_text('SHFE锡库存', rows['FU00015998'], unit='吨')
-    social20 = common.window_change(rows['a10020744'], 20)[0]
+    social20 = common.window_change(rows['ID01517441'], 20)[0]
     output_change = common.window_change(rows['a10003083'], 30)[0]
     output_latest = latest(rows['a10003083'])
     tc_latest = latest(rows['ID01538256'])
@@ -56,8 +60,9 @@ def build_auto():
     solder_latest = latest(rows['a10083975'])
     import_latest = latest(rows['ID01590826'])
     ratio_latest = latest(rows['a10156329'])
-    registered_latest = latest(rows['FU00015901'])
-    cancelled_latest = latest(rows['FU00015902'])
+    lme_date = lme_totals[-1][0] if lme_totals else None
+    registered_latest = (lme_date, registered[lme_date]) if lme_date else (None, None)
+    cancelled_latest = (lme_date, cancelled[lme_date]) if lme_date else (None, None)
     lme03_change, lme03_latest = common.window_change(lme03, 7)
     smm03_latest = latest(rows['a10099105'])
     oi_change, oi_latest = common.window_change(rows['FU00017555'], 7)
@@ -73,14 +78,14 @@ def build_auto():
     balance = (
         f'年度基准：2026E全球锡锭过剩{annual["2026E"][3].lstrip("+")}万吨，2027E过剩扩大至{annual["2027E"][3].lstrip("+")}万吨'
         '（永安锡周报2026-10-24），供应恢复是中期主线。\n'
-        f'短期验证：{near}；SMM社库20天{common.num(social20["delta"], 0, True) if social20 else "—"}吨，'
+        f'短期验证：{near}；Mysteel社库20天{common.num(social20["delta"], 0, True) if social20 else "—"}吨，'
         f'精炼锡产量{common.num(output_latest[1], 0)}吨（{output_latest[0] or "—"}，近30天{common.pct(output_change["pct"]) if output_change else "—"}），'
         f'LME 0-3 {common.num(lme03_latest[1], 1, True) if lme03_latest else "—"}美元/吨。'
     )
     total_warrant = (registered_latest[1] or 0) + (cancelled_latest[1] or 0)
     cancel_share = cancelled_latest[1] / total_warrant if total_warrant else None
     spot = '\n'.join([
-        '1、' + social[:-1] + '；' + social_my,
+        '1、' + social_my,
         '2、' + lme_stock[:-1] + '；' + shfe_stock,
         f'3、LME注册仓单{common.num(registered_latest[1], 0)}吨、注销仓单{common.num(cancelled_latest[1], 0)}吨（{cancelled_latest[0] or "—"}），'
         f'注销占比{format(cancel_share, ".1%") if cancel_share is not None else "—"}；'
@@ -107,11 +112,11 @@ def build_auto():
                     '若社库重新持续下降或LME Back快速走强，停止加空。')
     dates = [x[0] for x in (output_latest, tc_latest, profit_latest, solder_latest, import_latest, ratio_latest,
                             registered_latest, cancelled_latest, lme03_latest, smm03_latest, oi_latest, seat_latest) if x and x[0]]
-    dates += [rows[key][-1][0] for key in ('a10020744', 'ID01517441', 'a10006434', 'FU00015998') if rows[key]]
+    dates += [rows[key][-1][0] for key in ('ID01517441', 'FU00015998') if rows[key]]
     asof = max(dates) if dates else datetime.date.today().isoformat()
     dt = datetime.date.fromisoformat(asof)
     week = f'{dt.strftime("%b")}-W{(dt.day - 1) // 7 + 1}'
-    sources = [s for s in (social_source, my_source, lme_source, shfe_source) if s]
+    sources = [s for s in (my_source, lme_source, shfe_source) if s]
     sources += [
         {'label': 'LME 0-3（westmetall）', 'value': f'{common.num(lme03_latest[1], 1, True)}美元/吨', 'date': lme03_latest[0], 'source': 'lme_cash3m.json / 每日点评'} if lme03_latest else {'label': 'LME 0-3', 'value': '—', 'date': '', 'source': 'westmetall'},
         {'label': 'LME 0-3（SMM）', 'value': f'{common.num(smm03_latest[1], 2, True)}美元/吨', 'date': smm03_latest[0] or '', 'source': '数据缓存_v1.db / 锡周报'},
@@ -160,7 +165,7 @@ def main():
     built = datetime.datetime.now().astimezone().isoformat(timespec='seconds')
     meta = {'asof': asof, 'built_at': built, 'minutes_status': minutes_meta['status'],
             'minutes_file': minutes_meta.get('file'), 'minutes_unassigned_lines': minutes_meta.get('unassigned', 0),
-            'balance_note': '年度平衡来自永安锡周报2026-10-24预测，日／周数据用于滚动验证；SMM与Mysteel社库、westmetall与SMM升贴水并列展示，不混成同一序列；前20席位不等于真实盈亏。缺数不补零。',
+            'balance_note': '年度平衡来自永安锡周报2026-10-24预测，日／周数据用于滚动验证；社库采用Mysteel口径；LME总库存按同日注册仓单与注销仓单合成；westmetall与SMM升贴水并列展示，不混成同一序列；前20席位不等于真实盈亏。缺数不补零。',
             'minutes_help': f'腾讯会议纪要放入 {MINUTES_DIR}（TXT / MD / VTT / SRT / DOCX）。最新文件按“标／昊／天／航／陈／文”及姓名末字识别发言人，保留原句提炼，不识别“发言人1”等匿名标签；原始纪要不进入网站目录。本期五段观点来自用户提供的2025-11-W4会议纪要，已设为线上手动默认。'}
     payload = {'auto': auto, 'origins': origins, 'manual': manual, 'people': PEOPLE,
                'sources': sources, 'meta': meta}
