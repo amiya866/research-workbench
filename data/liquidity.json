@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-08 11:48",
- "asof": "2026-12-08",
+ "updated": "2026-12-08 23:45",
+ "asof": "2026-12-09",
  "regime": {
   "stage": 2,
-  "onrrp_bn": 0.686,
+  "onrrp_bn": 0.481,
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 67.6,
+  "value": 69.4,
   "n_comp": 9,
   "components": [
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB利差",
-    "pct": 90.0
+    "pct": 89.9
    },
    {
     "id": "SPR_SOFR99",
     "name": "SOFR尾部99分位差",
-    "pct": 0.6
+    "pct": 7.8
    },
    {
     "id": "SPR_CP_SOFR",
@@ -28,12 +28,12 @@
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "pct": 93.2
+    "pct": 95.0
    },
    {
     "id": "VIXCLS",
     "name": "VIX(股市波动)",
-    "pct": 70.9
+    "pct": 77.3
    },
    {
     "id": "MOVE_X",
@@ -43,7 +43,7 @@
    {
     "id": "NETLIQ",
     "name": "净流动性63日Δ(逆)",
-    "pct": 46.2
+    "pct": 45.9
    },
    {
     "id": "DTWEXBGS",
@@ -53,7 +53,7 @@
    {
     "id": "DFII10",
     "name": "10Y实际利率63日Δ",
-    "pct": 84.6
+    "pct": 85.9
    }
   ]
  },
@@ -69,22 +69,22 @@
    {
     "id": "DFII10",
     "name": "10Y实际利率",
-    "z": 1.32,
-    "chg63": 0.45,
+    "z": 1.38,
+    "chg63": 0.47,
     "triggered": false
    },
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "z": 1.93,
-    "chg63": 0.88,
-    "triggered": false
+    "z": 2.01,
+    "chg63": 0.92,
+    "triggered": true
    },
    {
     "id": "VIXCLS",
     "name": "VIX",
-    "z": 0.89,
-    "chg63": 5.95,
+    "z": 1.03,
+    "chg63": 6.8,
     "triggered": false
    },
    {
@@ -99,15 +99,15 @@
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB",
-    "z": -0.6,
-    "chg20": -3.0,
+    "z": -0.25,
+    "chg20": -1.0,
     "triggered": false
    },
    {
     "id": "SPR_SOFR99",
     "name": "SOFR尾部",
-    "z": -0.28,
-    "chg20": -1.0,
+    "z": 0.03,
+    "chg20": 0.0,
     "triggered": false
    },
    {
@@ -127,19 +127,19 @@
    "name": "SOFR-IORB利差",
    "val": 1.0,
    "unit": "bp",
-   "date": "2026-12-04",
-   "chg": -2.0,
-   "pct": 90.0,
+   "date": "2026-12-07",
+   "chg": 0.0,
+   "pct": 89.9,
    "key": "SPR_SOFR_IORB"
   },
   {
    "id": "sofr_tail",
    "name": "SOFR尾部(99分位-中位)",
-   "val": 7.0,
+   "val": 8.0,
    "unit": "bp",
-   "date": "2026-12-04",
-   "chg": -2.0,
-   "pct": 0.6,
+   "date": "2026-12-07",
+   "chg": 1.0,
+   "pct": 7.8,
    "key": "SPR_SOFR99"
   },
   {
@@ -147,9 +147,9 @@
    "name": "SOFR-ONRRP利差",
    "val": 16.0,
    "unit": "bp",
-   "date": "2026-12-04",
-   "chg": -2.0,
-   "pct": 86.7,
+   "date": "2026-12-07",
+   "chg": 0.0,
+   "pct": 86.6,
    "key": "SPR_SOFR_ONRRP"
   },
   {
@@ -165,11 +165,11 @@
   {
    "id": "onrrp",
    "name": "ON RRP余额",
-   "val": 0.69,
+   "val": 0.48,
    "unit": "十亿$",
-   "date": "2026-12-07",
-   "chg": 0.18,
-   "pct": 18.5,
+   "date": "2026-12-08",
+   "chg": -0.21,
+   "pct": 16.0,
    "key": "RRPONTSYD"
   },
   {
@@ -195,31 +195,31 @@
   {
    "id": "netliq",
    "name": "净流动性(总资产-TGA-RRP)",
-   "val": 5.77,
+   "val": 5.78,
    "unit": "万亿$",
-   "date": "2026-12-07",
-   "chg": -0.0,
-   "pct": 31.5,
+   "date": "2026-12-08",
+   "chg": 0.0,
+   "pct": 32.0,
    "key": "NETLIQ"
   },
   {
    "id": "srf",
    "name": "SRF常备回购用量",
-   "val": 0.01,
+   "val": 0.11,
    "unit": "十亿$",
-   "date": "2026-12-07",
-   "chg": 0.01,
-   "pct": 76.4,
+   "date": "2026-12-08",
+   "chg": 0.1,
+   "pct": 88.8,
    "key": "LIQ_SRF"
   },
   {
    "id": "hy",
    "name": "高收益债OAS",
-   "val": 3.55,
+   "val": 3.63,
    "unit": "%",
-   "date": "2026-12-04",
-   "chg": 0.07,
-   "pct": 93.2,
+   "date": "2026-12-07",
+   "chg": 0.08,
+   "pct": 95.0,
    "key": "BAMLH0A0HYM2"
   },
   {
@@ -235,21 +235,21 @@
   {
    "id": "vix",
    "name": "VIX(股市)",
-   "val": 21.67,
+   "val": 23.26,
    "unit": "点",
-   "date": "2026-12-04",
-   "chg": 3.21,
-   "pct": 70.9,
+   "date": "2026-12-07",
+   "chg": 1.59,
+   "pct": 77.3,
    "key": "VIXCLS"
   },
   {
    "id": "real10y",
    "name": "10Y实际利率",
-   "val": 2.9,
+   "val": 2.89,
    "unit": "%",
-   "date": "2026-12-04",
-   "chg": -0.05,
-   "pct": 99.3,
+   "date": "2026-12-07",
+   "chg": -0.01,
+   "pct": 99.2,
    "key": "DFII10"
   },
   {
