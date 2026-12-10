@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-09 12:33",
- "asof": "2026-12-09",
+ "updated": "2026-12-10 03:32",
+ "asof": "2026-12-10",
  "regime": {
   "stage": 2,
-  "onrrp_bn": 0.481,
+  "onrrp_bn": 0.281,
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 69.2,
+  "value": 70.3,
   "n_comp": 9,
   "components": [
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB利差",
-    "pct": 89.9
+    "pct": 89.8
    },
    {
     "id": "SPR_SOFR99",
@@ -28,12 +28,12 @@
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "pct": 95.0
+    "pct": 94.4
    },
    {
     "id": "VIXCLS",
     "name": "VIX(股市波动)",
-    "pct": 77.3
+    "pct": 71.6
    },
    {
     "id": "MOVE_X",
@@ -43,7 +43,7 @@
    {
     "id": "NETLIQ",
     "name": "净流动性63日Δ(逆)",
-    "pct": 45.9
+    "pct": 63.0
    },
    {
     "id": "DTWEXBGS",
@@ -53,7 +53,7 @@
    {
     "id": "DFII10",
     "name": "10Y实际利率63日Δ",
-    "pct": 85.9
+    "pct": 84.5
    }
   ]
  },
@@ -69,22 +69,22 @@
    {
     "id": "DFII10",
     "name": "10Y实际利率",
-    "z": 1.38,
-    "chg63": 0.47,
+    "z": 1.31,
+    "chg63": 0.45,
     "triggered": false
    },
    {
     "id": "BAMLH0A0HYM2",
     "name": "高收益OAS",
-    "z": 2.01,
-    "chg63": 0.92,
-    "triggered": true
+    "z": 1.96,
+    "chg63": 0.9,
+    "triggered": false
    },
    {
     "id": "VIXCLS",
     "name": "VIX",
-    "z": 1.03,
-    "chg63": 6.8,
+    "z": 0.58,
+    "chg63": 3.99,
     "triggered": false
    },
    {
@@ -99,8 +99,8 @@
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB",
-    "z": -0.25,
-    "chg20": -1.0,
+    "z": 0.28,
+    "chg20": 2.0,
     "triggered": false
    },
    {
@@ -127,9 +127,9 @@
    "name": "SOFR-IORB利差",
    "val": 1.0,
    "unit": "bp",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chg": 0.0,
-   "pct": 89.9,
+   "pct": 89.8,
    "key": "SPR_SOFR_IORB"
   },
   {
@@ -137,8 +137,8 @@
    "name": "SOFR尾部(99分位-中位)",
    "val": 8.0,
    "unit": "bp",
-   "date": "2026-12-07",
-   "chg": 1.0,
+   "date": "2026-12-08",
+   "chg": 0.0,
    "pct": 7.8,
    "key": "SPR_SOFR99"
   },
@@ -147,7 +147,7 @@
    "name": "SOFR-ONRRP利差",
    "val": 16.0,
    "unit": "bp",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chg": 0.0,
    "pct": 86.6,
    "key": "SPR_SOFR_ONRRP"
@@ -165,11 +165,11 @@
   {
    "id": "onrrp",
    "name": "ON RRP余额",
-   "val": 0.48,
+   "val": 0.28,
    "unit": "十亿$",
-   "date": "2026-12-08",
-   "chg": -0.21,
-   "pct": 16.0,
+   "date": "2026-12-09",
+   "chg": -0.2,
+   "pct": 13.2,
    "key": "RRPONTSYD"
   },
   {
@@ -197,29 +197,29 @@
    "name": "净流动性(总资产-TGA-RRP)",
    "val": 5.78,
    "unit": "万亿$",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "chg": 0.0,
-   "pct": 32.0,
+   "pct": 31.9,
    "key": "NETLIQ"
   },
   {
    "id": "srf",
    "name": "SRF常备回购用量",
-   "val": 0.11,
+   "val": 0.01,
    "unit": "十亿$",
-   "date": "2026-12-08",
-   "chg": 0.1,
-   "pct": 88.8,
+   "date": "2026-12-09",
+   "chg": -0.1,
+   "pct": 76.8,
    "key": "LIQ_SRF"
   },
   {
    "id": "hy",
    "name": "高收益债OAS",
-   "val": 3.63,
+   "val": 3.6,
    "unit": "%",
-   "date": "2026-12-07",
-   "chg": 0.08,
-   "pct": 95.0,
+   "date": "2026-12-08",
+   "chg": -0.03,
+   "pct": 94.4,
    "key": "BAMLH0A0HYM2"
   },
   {
@@ -235,21 +235,21 @@
   {
    "id": "vix",
    "name": "VIX(股市)",
-   "val": 23.26,
+   "val": 21.83,
    "unit": "点",
-   "date": "2026-12-07",
-   "chg": 1.59,
-   "pct": 77.3,
+   "date": "2026-12-08",
+   "chg": -1.43,
+   "pct": 71.6,
    "key": "VIXCLS"
   },
   {
    "id": "real10y",
    "name": "10Y实际利率",
-   "val": 2.89,
+   "val": 2.88,
    "unit": "%",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "chg": -0.01,
-   "pct": 99.2,
+   "pct": 98.9,
    "key": "DFII10"
   },
   {
