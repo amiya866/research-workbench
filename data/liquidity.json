@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 11:31",
+ "updated": "2026-12-10 15:15",
  "asof": "2026-12-10",
  "regime": {
   "stage": 2,
@@ -7,7 +7,7 @@
   "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 69.7,
+  "value": 68.7,
   "n_comp": 9,
   "components": [
    {
@@ -33,12 +33,12 @@
    {
     "id": "VIXCLS",
     "name": "VIX(股市波动)",
-    "pct": 71.6
+    "pct": 66.4
    },
    {
     "id": "MOVE_X",
     "name": "MOVE(债市波动)",
-    "pct": 42.3
+    "pct": 38.6
    },
    {
     "id": "NETLIQ",
@@ -83,15 +83,15 @@
    {
     "id": "VIXCLS",
     "name": "VIX",
-    "z": 0.58,
-    "chg63": 3.99,
+    "z": 0.72,
+    "chg63": 4.89,
     "triggered": false
    },
    {
     "id": "MOVE_X",
     "name": "MOVE",
-    "z": 0.77,
-    "chg63": 12.596,
+    "z": 0.48,
+    "chg63": 7.222,
     "triggered": false
    }
   ],
@@ -99,8 +99,8 @@
    {
     "id": "SPR_SOFR_IORB",
     "name": "SOFR-IORB",
-    "z": 0.28,
-    "chg20": 2.0,
+    "z": 0.46,
+    "chg20": 3.0,
     "triggered": false
    },
    {
@@ -127,7 +127,7 @@
    "name": "SOFR-IORB利差",
    "val": 1.0,
    "unit": "bp",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "chg": 0.0,
    "pct": 89.8,
    "key": "SPR_SOFR_IORB"
@@ -137,7 +137,7 @@
    "name": "SOFR尾部(99分位-中位)",
    "val": 8.0,
    "unit": "bp",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "chg": 0.0,
    "pct": 7.8,
    "key": "SPR_SOFR99"
@@ -147,9 +147,9 @@
    "name": "SOFR-ONRRP利差",
    "val": 16.0,
    "unit": "bp",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "chg": 0.0,
-   "pct": 86.6,
+   "pct": 86.5,
    "key": "SPR_SOFR_ONRRP"
   },
   {
@@ -205,11 +205,11 @@
   {
    "id": "srf",
    "name": "SRF常备回购用量",
-   "val": 0.01,
+   "val": 0.0,
    "unit": "十亿$",
-   "date": "2026-12-09",
-   "chg": -0.1,
-   "pct": 76.8,
+   "date": "2026-12-10",
+   "chg": -0.01,
+   "pct": 52.9,
    "key": "LIQ_SRF"
   },
   {
@@ -225,21 +225,21 @@
   {
    "id": "move",
    "name": "MOVE美债波动率(债市)",
-   "val": 88.74,
+   "val": 83.96,
    "unit": "点",
-   "date": "2026-12-09",
-   "chg": -4.77,
-   "pct": 42.3,
+   "date": "2026-12-10",
+   "chg": -4.78,
+   "pct": 38.6,
    "key": "MOVE_X"
   },
   {
    "id": "vix",
    "name": "VIX(股市)",
-   "val": 21.83,
+   "val": 20.73,
    "unit": "点",
-   "date": "2026-12-08",
-   "chg": -1.43,
-   "pct": 71.6,
+   "date": "2026-12-09",
+   "chg": -1.1,
+   "pct": 66.4,
    "key": "VIXCLS"
   },
   {
