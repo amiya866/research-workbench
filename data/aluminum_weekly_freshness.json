@@ -1,6 +1,6 @@
 {
   "asof": "2026-12-11",
-  "built_at": "2026-12-11T09:08:35+08:00",
+  "built_at": "2026-12-11T09:38:51+08:00",
   "thresholds": {
     "日度": [
       7,
@@ -197,10 +197,10 @@
       "source": "衍生计算：westmetall cash-3M",
       "frequency": "日度",
       "unit": "—",
-      "latest": "2026-12-07",
-      "latest_value": "144.0",
-      "latest_iso": "2026-12-07",
-      "age_days": 4,
+      "latest": "2026-12-10",
+      "latest_value": "268.0",
+      "latest_iso": "2026-12-10",
+      "age_days": 1,
       "status": "fresh",
       "status_label": "正常",
       "action": "按源口径使用，随自动链更新。"
