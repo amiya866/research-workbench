@@ -1,7 +1,7 @@
 /* W45 source-workbook browser: lazy worksheet loading, filtering and pagination. */
 (function () {
   'use strict';
-  const rawDir = window.RAW_DIR_OVERRIDE || (/weekly_w48_|weekly_full\.html/.test(location.pathname) ? 'w48' : (/weekly_w47_/.test(location.pathname) ? 'w47' : (/weekly_w46_/.test(location.pathname) ? 'w46' : 'w45')));
+  const rawDir = window.RAW_DIR_OVERRIDE || (/weekly_w49_|weekly_full\.html/.test(location.pathname) ? 'w49' : (/weekly_w48_/.test(location.pathname) ? 'w48' : (/weekly_w47_/.test(location.pathname) ? 'w47' : (/weekly_w46_/.test(location.pathname) ? 'w46' : 'w45'))));
   const panel = document.getElementById('rawDataPanel');
   if (!panel) return;
   const fileEl = document.getElementById('rawFile');
