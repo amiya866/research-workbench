@@ -6,6 +6,7 @@ import json
 import os
 import re
 import shutil
+import sqlite3
 import subprocess
 from pathlib import Path
 
@@ -69,7 +70,7 @@ NAMES = {
     'nickel_ore_grades': '菲律宾镍矿价格：不同品位',
 }
 KPI = [('shfe', '沪镍主连', '元/吨'), ('ss', '不锈钢主连', '元/吨'), ('lme', 'LME镍3M', '美元/吨'),
-       ('global_stock', '全球显性库存', '吨'), ('social_stock', '镍社会库存', '吨'), ('npi_price', '镍铁价格', '元/镍点')]
+       ('global_stock', '全球显性库存', '吨'), ('social_stock', '镍社会库存', '吨'), ('sulfur_cif', 'CIF印尼硫磺', '美元/吨')]
 BALANCE_CONFIG = {
     'title': '年度平衡与2027配额情景：2.4亿吨下接近平衡，方向取决于兑现',
     'rows': [
@@ -111,6 +112,20 @@ def fmt(value):
 
 def pct(value):
     return '—' if value is None else '%+.1f%%' % (value * 100)
+
+
+def sulfur_cif_indonesia():
+    con = sqlite3.connect(r'D:\Kimi\smm_mirror\smm_mirror.db')
+    rows = con.execute("SELECT date, avg FROM hq_price WHERE item_id='202503120001' ORDER BY date").fetchall()
+    con.close()
+    points = [(datetime.date.fromisoformat(date), float(value)) for date, value in rows]
+    latest_date, latest = points[-1]
+    def change(days):
+        previous = next(value for date, value in reversed(points) if date <= latest_date - datetime.timedelta(days=days))
+        return latest / previous - 1
+    high90 = max(value for date, value in points if date >= latest_date - datetime.timedelta(days=90))
+    return {'date': latest_date.isoformat(), 'value': latest, 'd7': change(7),
+            'd20': change(20), 'd90': latest / high90 - 1}
 
 
 def last_point(chart):
@@ -546,9 +561,14 @@ def main():
     data = json.loads(SOURCE.read_text(encoding='utf-8'))
     charts = data['charts']
     latest = data['latest']
+    sulfur = sulfur_cif_indonesia()
+    latest['sulfur_cif'] = [sulfur['date'], sulfur['value']]
+    sulfur_desc = ('CIF印尼硫磺 %s 美元/吨（%s，近一周 %s、近20日 %s、较90日高点 %s）' % (
+        fmt(sulfur['value']), sulfur['date'], pct(sulfur['d7']), pct(sulfur['d20']), pct(sulfur['d90'])))
     asof = max(str(v[0]) for v in latest.values() if v and v[0] and re.match(r'^\d{4}-\d{2}-\d{2}$', str(v[0])))
     shfe_chg = change(charts['overview_shfe'])
-    lme_chg = change(charts['inventory_lme'])
+    lme_info = next(item for item in data['warehouse'] if item['name'] == 'LME镍库存')
+    lme_chg = lme_info['d5'] / (lme_info['latest'] - lme_info['d5'])
     npi = last_point(charts['supply_npi_id'])
     ss300 = last_point(charts['demand_ss_cn'])
     lme03 = last_point(charts['lme03'])
@@ -575,7 +595,7 @@ def main():
 <li>Q3沪镍价格变动 %s。供应端印尼中间品和精炼镍继续放量，需求端不锈钢与新能源未能完全消化增量，LME及国内库存高位，价格主要受现实供应压力约束。</li>
 <li>进入Q4，核心不是单纯判断印尼增产还是减产，而是验证新增供应能否被不锈钢和三元需求吸收。当前LME镍库存 %s 吨、国内社库 %s 吨，库存仍是判断价格弹性的第一约束。</li>
 <li>结构定位：LME镍0-3 %s 美元/吨（%s），金川镍升贴水 %s 元/吨（%s）；期现结构必须与库存去化方向一致才有效。</li>
-<li>基准判断维持“高库存压制与印尼政策/成本支撑并存”。若库存不能连续下降，反弹不宜直接理解为趋势反转；若印尼供应扰动与去库共振，再上调近月弹性。</li></ul>
+<li>基准判断为“高库存压制与印尼政策预期并存，HPAL/MHP成本支撑弱化”。若库存不能连续下降，反弹不宜直接理解为趋势反转；只有政策收紧转化为实际减产并带动持续去库，才上调近月弹性。</li></ul>
 <div class="lead">二、供应：印尼增量仍是主线</div><ul class="sq">
 <li>印尼NPI最新 %s 万金属吨（标签%s），NPI、MHP、高冰镍和精炼镍多条产品线共同决定边际供应，不能只看单一项目或单一政策。</li>
 <li>中国精炼镍最新 %s（%s）。国内高产量与印尼增量叠加，Q4需重点核查实际开工、出口和仓单交付，而非只看规划产能。</li>
@@ -631,15 +651,16 @@ def main():
         ('库存', '全球显性库存20日 %s，镍社库20日 %s' % (pct(global20), pct(social20)), inventory_judge, inventory_score),
         ('供应', '印尼NPI近20日 %s，中国精炼镍近20日 %s' % (pct(npi_chg), pct(refined_chg)), supply_judge, supply_score),
         ('需求', '中国300系不锈钢近20日 %s' % pct(ss_chg), demand_judge, demand_score),
+        ('成本', sulfur_desc, '硫磺下跌削弱HPAL/MHP成本支撑，提高中间品供应弹性', -1),
     ]
     view = weekly_direction(marginal_items)
-    headline = '本周定调：周度%s；高库存约束反弹，不追反弹，连续去库再上调。%s' % (view['label'], headline)
+    headline = '本周定调：周度%s；RKAB收紧预期与高库存、HPAL成本下移博弈，反弹不追高。%s %s' % (view['label'], headline, sulfur_desc)
     marginal_html = marginal_block(marginal_items)
     weekly_html = weekly_outlook_html(
-        '沪镍近5个交易日%s，%s；全球显性库存20日%s、国内社库20日%s。近端仍以库存和升贴水确认反弹持续性，不把单日上涨当反转。' % (pct(shfe_chg), structure_desc, pct(global20), pct(social20)),
+        '沪镍近5个交易日%s，%s；全球显性库存20日%s、国内社库20日%s；%s。近端核心为RKAB预期与高库存、HPAL成本下移的博弈，不把政策预期当现实减产。' % (pct(shfe_chg), structure_desc, pct(global20), pct(social20), sulfur_desc),
         '2027年2.4亿湿吨配额静态情景下，全球镍元素由原基准过剩20万吨转为短缺约0.54万吨，进口矿敏感性区间为过剩1.64至短缺2.73万吨；核心不再是名义产能，而是配额、进口矿与库存能否填补矿耗缺口。',
-        '近端不追反弹，优先等去库、现货升水和Contango收窄共振；2027年不再机械空配，配额低兑现且连续去库时关注回调多头，配额上修或进口矿补足且库存回升时再转向偏空。',
-        '上修：配额兑现偏低＋矿石升水走强＋国内外连续去库。下修：配额修订或矿石库存释放＋菲律宾进口补足＋印尼产量和全球库存回升。')
+        '高波动震荡偏弱，反弹不追高；只有RKAB执行转化为NPI/MHP实际减产并带动持续去库，才上调趋势判断；硫磺下跌削弱HPAL/MHP成本支撑，不再笼统按成本托底处理。',
+        '上修：RKAB实际收缩＋NPI/MHP减产＋国内外连续去库。下修：配额修订或矿石库存释放＋菲律宾进口补足＋印尼产量回升＋硫磺继续下跌。')
     meta = {'title': '研究周报 · 镍与不锈钢', 'asof': asof, 'headline': headline, 'metrics': metrics,
             'built_at': datetime.datetime.now().astimezone().isoformat(timespec='seconds'),
             'local_url': 'nickel-weekly/#sumsec', 'source_url': 'https://amiya866.github.io/nickel-panel/',
@@ -709,7 +730,8 @@ def main():
                 ('国内库存', '镍社会库存 %s 吨（%s）' % (fmt(social[1]), social[0]), social_conclusion, social_status, social_cls),
                 ('供应·印尼', 'NPI %s 万金属吨（标签%s，近20日 %s）' % (fmt(npi[1]) if npi else '—', npi[0] if npi else '—', pct(npi_chg)), marginal_items[3][2], '偏多' if score_map['供应'] > 0 else ('偏空' if score_map['供应'] < 0 else '跟踪'), _cls(score_map['供应'])),
                 ('需求·不锈钢', '中国300系 %s 万吨（标签%s，近20日 %s）' % (fmt(ss300[1]) if ss300 else '—', ss300[0] if ss300 else '—', pct(ss_chg)), marginal_items[4][2], '偏多' if score_map['需求'] > 0 else ('偏空' if score_map['需求'] < 0 else '跟踪'), _cls(score_map['需求'])),
-                ('策略观察', '周度方向与执行', '周度%s；不追反弹，连续去库且Contango收窄后再上调；2027以配额兑现和库存方向定偏向，不机械空配。' % view['label'], view['label'], _cls(-1 if '空' in view['label'] else (1 if '多' in view['label'] else 0))),
+                ('成本·HPAL', sulfur_desc, 'HPAL/MHP成本支撑显著减弱，中间品供应弹性提高', '成本支撑减弱', 'dn'),
+                ('策略观察', '周度方向与执行', '周度%s；不追反弹，实际减产且持续去库后再上调；硫磺下跌削弱HPAL成本支撑。' % view['label'], view['label'], _cls(-1 if '空' in view['label'] else (1 if '多' in view['label'] else 0))),
             ]
             for label, datum, conclusion, status, cls in rows:
                 parts.append('<tr><td class="c">%s</td><td>%s</td><td>%s</td><td><span class="dir %s">%s</span></td></tr>' % (
