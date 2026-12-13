@@ -654,12 +654,13 @@ def main():
         ('成本', sulfur_desc, '硫磺下跌削弱HPAL/MHP成本支撑，提高中间品供应弹性', -1),
     ]
     view = weekly_direction(marginal_items)
-    headline = '本周定调：周度%s；RKAB收紧预期与高库存、HPAL成本下移博弈，反弹不追高。%s %s' % (view['label'], headline, sulfur_desc)
+    headline = ('供应端，现实产量并未下降；需求端，排产提供刚需但现货未全面转强；库存端，LME镍库存 %s 吨（%s），全球显性库存近似约 %s 吨；成本端，%s，HPAL/MHP成本支撑显著减弱，中间品供应弹性提高，与RKAB收紧预期形成对冲。近期上涨核心并非现实产量已下降，而是印尼2027年RKAB收紧预期及主要镍企潜在减产抬升供应风险溢价。预计镍价以高波动震荡为主，配额扰动利好情绪较多兑现，弱现实下转为观望。' % (
+        fmt(latest['lme_stock'][1]), latest['lme_stock'][0], fmt(latest['global_stock'][1]), sulfur_desc))
     marginal_html = marginal_block(marginal_items)
     weekly_html = weekly_outlook_html(
         '沪镍近5个交易日%s，%s；全球显性库存20日%s、国内社库20日%s；%s。近端核心为RKAB预期与高库存、HPAL成本下移的博弈，不把政策预期当现实减产。' % (pct(shfe_chg), structure_desc, pct(global20), pct(social20), sulfur_desc),
         '2027年2.4亿湿吨配额静态情景下，全球镍元素由原基准过剩20万吨转为短缺约0.54万吨，进口矿敏感性区间为过剩1.64至短缺2.73万吨；核心不再是名义产能，而是配额、进口矿与库存能否填补矿耗缺口。',
-        '高波动震荡偏弱，反弹不追高；只有RKAB执行转化为NPI/MHP实际减产并带动持续去库，才上调趋势判断；硫磺下跌削弱HPAL/MHP成本支撑，不再笼统按成本托底处理。',
+        '高波动震荡为主，配额扰动利好情绪较多兑现，弱现实下转为观望；硫磺下跌削弱HPAL/MHP成本支撑，与RKAB收紧预期形成对冲。',
         '上修：RKAB实际收缩＋NPI/MHP减产＋国内外连续去库。下修：配额修订或矿石库存释放＋菲律宾进口补足＋印尼产量回升＋硫磺继续下跌。')
     meta = {'title': '研究周报 · 镍与不锈钢', 'asof': asof, 'headline': headline, 'metrics': metrics,
             'built_at': datetime.datetime.now().astimezone().isoformat(timespec='seconds'),
@@ -731,7 +732,7 @@ def main():
                 ('供应·印尼', 'NPI %s 万金属吨（标签%s，近20日 %s）' % (fmt(npi[1]) if npi else '—', npi[0] if npi else '—', pct(npi_chg)), marginal_items[3][2], '偏多' if score_map['供应'] > 0 else ('偏空' if score_map['供应'] < 0 else '跟踪'), _cls(score_map['供应'])),
                 ('需求·不锈钢', '中国300系 %s 万吨（标签%s，近20日 %s）' % (fmt(ss300[1]) if ss300 else '—', ss300[0] if ss300 else '—', pct(ss_chg)), marginal_items[4][2], '偏多' if score_map['需求'] > 0 else ('偏空' if score_map['需求'] < 0 else '跟踪'), _cls(score_map['需求'])),
                 ('成本·HPAL', sulfur_desc, 'HPAL/MHP成本支撑显著减弱，中间品供应弹性提高', '成本支撑减弱', 'dn'),
-                ('策略观察', '周度方向与执行', '周度%s；不追反弹，实际减产且持续去库后再上调；硫磺下跌削弱HPAL成本支撑。' % view['label'], view['label'], _cls(-1 if '空' in view['label'] else (1 if '多' in view['label'] else 0))),
+                ('策略观察', '周度方向与执行', '配额扰动利好情绪较多兑现，弱现实下转为观望；硫磺下跌削弱HPAL成本支撑。', '观望', 'nt'),
             ]
             for label, datum, conclusion, status, cls in rows:
                 parts.append('<tr><td class="c">%s</td><td>%s</td><td>%s</td><td><span class="dir %s">%s</span></td></tr>' % (
