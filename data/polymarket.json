@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-13T04:50:42.957419Z",
+ "fetched_at": "2026-12-13T10:14:28.496525Z",
  "markets": [
   {
    "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
@@ -3250,7 +3250,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 68216,
+   "vol24": 81338,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
@@ -3269,28 +3269,24 @@
    ]
   },
   {
-   "question": " Iran agrees to end enrichment of uranium by December 31?",
+   "question": "US-Iran Nuclear Deal by January 31, 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.018
+     "price": 0.029
     },
     {
      "name": "No",
-     "price": 0.982
+     "price": 0.971
     }
    ],
-   "vol24": 6916,
-   "end": "2027-01-01",
-   "slug": "iran-agrees-to-end-enrichment-of-uranium-by-december-31",
+   "vol24": 4301,
+   "end": "2027-02-01",
+   "slug": "us-iran-nuclear-deal-byptptpt",
    "history": [
     [
-     "2026-12-12",
-     0.017
-    ],
-    [
      "2026-12-13",
-     0.018
+     0.029
     ]
    ]
   },
@@ -3299,11 +3295,11 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0115
+     "price": 0.011
     },
     {
      "name": "No",
-     "price": 0.9885
+     "price": 0.989
     }
    ],
    "vol24": 5000,
@@ -3312,29 +3308,29 @@
    "history": [
     [
      "2026-12-13",
-     0.0115
+     0.011
     ]
    ]
   },
   {
-   "question": "US-Iran Nuclear Deal by January 31, 2027?",
+   "question": "Will a 1+ Year Enrichment Moratorium be in a US-Iran deal in 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.025
+     "price": 0.0205
     },
     {
      "name": "No",
-     "price": 0.975
+     "price": 0.9795
     }
    ],
-   "vol24": 1244,
-   "end": "2027-02-01",
-   "slug": "us-iran-nuclear-deal-byptptpt",
+   "vol24": 314,
+   "end": "2027-01-01",
+   "slug": "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501",
    "history": [
     [
      "2026-12-13",
-     0.025
+     0.0205
     ]
    ]
   },
@@ -3343,14 +3339,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0045
+     "price": 0.0035
     },
     {
      "name": "No",
-     "price": 0.9955
+     "price": 0.9965
     }
    ],
-   "vol24": 215776,
+   "vol24": 173203,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -4176,7 +4172,7 @@
     ],
     [
      "2026-12-13",
-     0.0045
+     0.0035
     ]
    ]
   },
@@ -4192,7 +4188,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 138163,
+   "vol24": 79851,
    "end": "2026-06-01",
    "slug": "bab-el-mandeb-strait-effectively-closed-by",
    "history": [
@@ -4218,7 +4214,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 104052,
+   "vol24": 68326,
    "end": "2026-07-25",
    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
@@ -4318,7 +4314,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 556875,
+   "vol24": 548502,
    "end": "2026-07-01",
    "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
    "history": [
@@ -4344,7 +4340,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 168308,
+   "vol24": 166202,
    "end": "2026-07-18",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "history": [
@@ -4383,28 +4379,6 @@
    ]
   },
   {
-   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.85
-    },
-    {
-     "name": "No",
-     "price": 0.15
-    }
-   ],
-   "vol24": 28212,
-   "end": "2026-12-16",
-   "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-   "history": [
-    [
-     "2026-12-13",
-     0.85
-    ]
-   ]
-  },
-  {
    "question": "US x Iran Effective Ceasefire by November 8?",
    "outcomes": [
     {
@@ -4416,13 +4390,35 @@
      "price": 1.0
     }
    ],
-   "vol24": 117655,
+   "vol24": 118538,
    "end": "2026-11-08",
    "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
    "history": [
     [
      "2026-12-13",
      0.0
+    ]
+   ]
+  },
+  {
+   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.865
+    },
+    {
+     "name": "No",
+     "price": 0.135
+    }
+   ],
+   "vol24": 25827,
+   "end": "2026-12-16",
+   "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "history": [
+    [
+     "2026-12-13",
+     0.865
     ]
    ]
   },
@@ -4438,7 +4434,7 @@
      "price": 0.972
     }
    ],
-   "vol24": 35,
+   "vol24": 10,
    "end": "2027-02-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
    "history": [
@@ -4541,6 +4537,28 @@
     [
      "2026-12-13",
      0.028
+    ]
+   ]
+  },
+  {
+   "question": "Will Strait of Hormuz traffic return to normal in January 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.042
+    },
+    {
+     "name": "No",
+     "price": 0.958
+    }
+   ],
+   "vol24": 234,
+   "end": "2027-02-01",
+   "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-in-2027",
+   "history": [
+    [
+     "2026-12-13",
+     0.042
     ]
    ]
   },
@@ -4872,32 +4890,6 @@
      "2026-12-11",
      0.0
     ],
-    [
-     "2026-12-12",
-     0.0
-    ],
-    [
-     "2026-12-13",
-     0.0
-    ]
-   ]
-  },
-  {
-   "question": "Strait of Hormuz traffic returns to normal by end of April?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 0,
-   "end": "2026-04-30",
-   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-april-30",
-   "history": [
     [
      "2026-12-12",
      0.0
@@ -8713,14 +8705,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0125
+     "price": 0.012
     },
     {
      "name": "No",
-     "price": 0.9875
+     "price": 0.988
     }
    ],
-   "vol24": 9222,
+   "vol24": 1431,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -10322,7 +10314,7 @@
     ],
     [
      "2026-12-13",
-     0.0125
+     0.012
     ]
    ]
   },
@@ -10338,7 +10330,7 @@
      "price": 0.67
     }
    ],
-   "vol24": 641,
+   "vol24": 130,
    "end": "2027-12-31",
    "slug": "us-recession-by-end-of-2027-20260807185409760",
    "history": [
@@ -10831,14 +10823,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.006
+     "price": 0.0085
     },
     {
      "name": "No",
-     "price": 0.994
+     "price": 0.9915
     }
    ],
-   "vol24": 213512,
+   "vol24": 285574,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -11328,7 +11320,7 @@
     ],
     [
      "2026-12-13",
-     0.006
+     0.0085
     ]
    ]
   },
@@ -11337,14 +11329,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.001
+     "price": 0.0
     },
     {
      "name": "No",
-     "price": 0.999
+     "price": 1.0
     }
    ],
-   "vol24": 88945,
+   "vol24": 70546,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -11514,33 +11506,29 @@
     ],
     [
      "2026-12-13",
-     0.001
+     0.0
     ]
    ]
   },
   {
-   "question": "Will Trump's approval rating be at least 35.0 on December 18, 2026?",
+   "question": "Will Trump's approval rating be less than 37.5 on December 18, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9935
+     "price": 0.18
     },
     {
      "name": "No",
-     "price": 0.0065
+     "price": 0.82
     }
    ],
-   "vol24": 6,
+   "vol24": 66,
    "end": "2026-12-19",
-   "slug": "trump-approval-rating-at-least-on-december-18",
+   "slug": "trump-approval-rating-on-december-18",
    "history": [
     [
-     "2026-12-12",
-     0.993
-    ],
-    [
      "2026-12-13",
-     0.9935
+     0.18
     ]
    ]
   },
@@ -12743,6 +12731,28 @@
     [
      "2026-12-13",
      0.0
+    ]
+   ]
+  },
+  {
+   "question": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "outcomes": [
+    {
+     "name": "Gonzalo Villanueva",
+     "price": 1.0
+    },
+    {
+     "name": "Federico Agustin Gomez",
+     "price": 0.0
+    }
+   ],
+   "vol24": 957231,
+   "end": "2026-12-19",
+   "slug": "atp-villanu-gomez-2026-12-12",
+   "history": [
+    [
+     "2026-12-13",
+     1.0
     ]
    ]
   }
