@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-13T10:14:28.496525Z",
+ "fetched_at": "2026-12-13T14:17:27.586060Z",
  "markets": [
   {
    "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
@@ -3250,7 +3250,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 81338,
+   "vol24": 18969,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
@@ -3295,11 +3295,11 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.011
+     "price": 0.01
     },
     {
      "name": "No",
-     "price": 0.989
+     "price": 0.99
     }
    ],
    "vol24": 5000,
@@ -3308,7 +3308,7 @@
    "history": [
     [
      "2026-12-13",
-     0.011
+     0.01
     ]
    ]
   },
@@ -3317,20 +3317,124 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0205
+     "price": 0.0195
     },
     {
      "name": "No",
-     "price": 0.9795
+     "price": 0.9805
     }
    ],
-   "vol24": 314,
+   "vol24": 1092,
    "end": "2027-01-01",
    "slug": "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501",
    "history": [
     [
      "2026-12-13",
-     0.0205
+     0.0195
+    ]
+   ]
+  },
+  {
+   "question": "Bab el-Mandeb Strait effectively closed by May 31?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 151675,
+   "end": "2026-06-01",
+   "slug": "bab-el-mandeb-strait-effectively-closed-by",
+   "history": [
+    [
+     "2026-12-12",
+     0.0
+    ],
+    [
+     "2026-12-13",
+     0.0
+    ]
+   ]
+  },
+  {
+   "question": "US announces end of Iranian blockade by July 24, 2026?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 83576,
+   "end": "2026-07-25",
+   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+   "history": [
+    [
+     "2026-07-14",
+     0.08
+    ],
+    [
+     "2026-07-15",
+     0.115
+    ],
+    [
+     "2026-07-16",
+     0.13
+    ],
+    [
+     "2026-07-17",
+     0.075
+    ],
+    [
+     "2026-07-18",
+     0.075
+    ],
+    [
+     "2026-07-19",
+     0.0355
+    ],
+    [
+     "2026-07-20",
+     0.046
+    ],
+    [
+     "2026-07-21",
+     0.05
+    ],
+    [
+     "2026-07-22",
+     0.044
+    ],
+    [
+     "2026-07-23",
+     0.0255
+    ],
+    [
+     "2026-07-24",
+     0.0225
+    ],
+    [
+     "2026-07-25",
+     0.0055
+    ],
+    [
+     "2026-12-11",
+     0.0
+    ],
+    [
+     "2026-12-12",
+     0.0
+    ],
+    [
+     "2026-12-13",
+     0.0
     ]
    ]
   },
@@ -3339,14 +3443,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0035
+     "price": 0.0045
     },
     {
      "name": "No",
-     "price": 0.9965
+     "price": 0.9955
     }
    ],
-   "vol24": 173203,
+   "vol24": 64043,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -4172,12 +4276,12 @@
     ],
     [
      "2026-12-13",
-     0.0035
+     0.0045
     ]
    ]
   },
   {
-   "question": "Bab el-Mandeb Strait effectively closed by May 31?",
+   "question": "US-Iran Hormuz Agreement by August 15?",
    "outcomes": [
     {
      "name": "Yes",
@@ -4188,113 +4292,9 @@
      "price": 1.0
     }
    ],
-   "vol24": 79851,
-   "end": "2026-06-01",
-   "slug": "bab-el-mandeb-strait-effectively-closed-by",
-   "history": [
-    [
-     "2026-12-12",
-     0.0
-    ],
-    [
-     "2026-12-13",
-     0.0
-    ]
-   ]
-  },
-  {
-   "question": "US announces end of Iranian blockade by July 24, 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 68326,
-   "end": "2026-07-25",
-   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-   "history": [
-    [
-     "2026-07-14",
-     0.08
-    ],
-    [
-     "2026-07-15",
-     0.115
-    ],
-    [
-     "2026-07-16",
-     0.13
-    ],
-    [
-     "2026-07-17",
-     0.075
-    ],
-    [
-     "2026-07-18",
-     0.075
-    ],
-    [
-     "2026-07-19",
-     0.0355
-    ],
-    [
-     "2026-07-20",
-     0.046
-    ],
-    [
-     "2026-07-21",
-     0.05
-    ],
-    [
-     "2026-07-22",
-     0.044
-    ],
-    [
-     "2026-07-23",
-     0.0255
-    ],
-    [
-     "2026-07-24",
-     0.0225
-    ],
-    [
-     "2026-07-25",
-     0.0055
-    ],
-    [
-     "2026-12-11",
-     0.0
-    ],
-    [
-     "2026-12-12",
-     0.0
-    ],
-    [
-     "2026-12-13",
-     0.0
-    ]
-   ]
-  },
-  {
-   "question": "Iran charges Hormuz fees by July 15?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 5135,
-   "end": "2026-07-16",
-   "slug": "iran-charges-hormuz-fees-byptptpt-20260625175035466",
+   "vol24": 4291,
+   "end": "2026-08-16",
+   "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
    "history": [
     [
      "2026-12-13",
@@ -4314,7 +4314,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 548502,
+   "vol24": 517027,
    "end": "2026-07-01",
    "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
    "history": [
@@ -4340,7 +4340,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 166202,
+   "vol24": 182486,
    "end": "2026-07-18",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "history": [
@@ -4390,7 +4390,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 118538,
+   "vol24": 116761,
    "end": "2026-11-08",
    "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
    "history": [
@@ -4405,20 +4405,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.865
+     "price": 0.87
     },
     {
      "name": "No",
-     "price": 0.135
+     "price": 0.13
     }
    ],
-   "vol24": 25827,
+   "vol24": 23431,
    "end": "2026-12-16",
    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
    "history": [
     [
      "2026-12-13",
-     0.865
+     0.87
     ]
    ]
   },
@@ -4434,7 +4434,7 @@
      "price": 0.972
     }
    ],
-   "vol24": 10,
+   "vol24": 576,
    "end": "2027-02-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
    "history": [
@@ -8705,14 +8705,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.012
+     "price": 0.0145
     },
     {
      "name": "No",
-     "price": 0.988
+     "price": 0.9855
     }
    ],
-   "vol24": 1431,
+   "vol24": 1632,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -10314,7 +10314,7 @@
     ],
     [
      "2026-12-13",
-     0.012
+     0.0145
     ]
    ]
   },
@@ -10830,7 +10830,7 @@
      "price": 0.9915
     }
    ],
-   "vol24": 285574,
+   "vol24": 288915,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -11336,7 +11336,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 70546,
+   "vol24": 42342,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -11515,20 +11515,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.18
+     "price": 0.185
     },
     {
      "name": "No",
-     "price": 0.82
+     "price": 0.815
     }
    ],
-   "vol24": 66,
+   "vol24": 34,
    "end": "2026-12-19",
    "slug": "trump-approval-rating-on-december-18",
    "history": [
     [
      "2026-12-13",
-     0.18
+     0.185
     ]
    ]
   },
@@ -12731,28 +12731,6 @@
     [
      "2026-12-13",
      0.0
-    ]
-   ]
-  },
-  {
-   "question": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-   "outcomes": [
-    {
-     "name": "Gonzalo Villanueva",
-     "price": 1.0
-    },
-    {
-     "name": "Federico Agustin Gomez",
-     "price": 0.0
-    }
-   ],
-   "vol24": 957231,
-   "end": "2026-12-19",
-   "slug": "atp-villanu-gomez-2026-12-12",
-   "history": [
-    [
-     "2026-12-13",
-     1.0
     ]
    ]
   }
