@@ -15,6 +15,11 @@ _NW = getattr(subprocess, 'CREATE_NO_WINDOW', 0)
 def _nw(fn):
     def w(*a, **kw):
         kw.setdefault('creationflags', _NW)
+        if _NW:
+            startupinfo = subprocess.STARTUPINFO()
+            startupinfo.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = subprocess.SW_HIDE
+            kw.setdefault('startupinfo', startupinfo)
         return fn(*a, **kw)
     return w
 subprocess.run = _nw(subprocess.run)
