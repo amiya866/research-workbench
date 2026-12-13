@@ -1,7 +1,7 @@
 {
-  "last_check": "2026-12-13T12:56:11+08:00",
+  "last_check": "2026-12-13T13:38:39+08:00",
   "last_success": "2026-12-11T08:39:35+08:00",
   "source_sha256": "32918a5adbb4caa866c36f3c37d3258d8eef3881e7c4c207bcfb9d45fe7ecae5",
   "asset_count": 543,
-  "last_error": "Command '['C:\\\\Users\\\\Yitian Shen\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python314\\\\pythonw.exe', 'D:\\\\Kimi\\\\整合研究站_中哲复制\\\\site\\\\scripts\\\\build_tin_balance.py']' timed out after 240 seconds"
+  "last_error": "TimeoutExpired；rc=28 r 10014 milliseconds\r\ncurl: (28) Operation timed out after 60002 milliseconds with 129582 out of 564031 bytes received\r\n；TimeoutExpired"
 }
