@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-15T17:00:10.434408Z",
+ "fetched_at": "2026-12-15T20:07:27.665604Z",
  "markets": [
   {
    "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
@@ -3250,7 +3250,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 15679,
+   "vol24": 14564,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
@@ -3273,36 +3273,6 @@
     [
      "2026-12-15",
      0.0
-    ]
-   ]
-  },
-  {
-   "question": "Will a 1+ Year Enrichment Moratorium be in a US-Iran deal in 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.019
-    },
-    {
-     "name": "No",
-     "price": 0.981
-    }
-   ],
-   "vol24": 2251,
-   "end": "2027-01-01",
-   "slug": "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501",
-   "history": [
-    [
-     "2026-12-13",
-     0.0195
-    ],
-    [
-     "2026-12-14",
-     0.019
-    ],
-    [
-     "2026-12-15",
-     0.019
     ]
    ]
   },
@@ -3340,13 +3310,35 @@
      "price": 0.992
     }
    ],
-   "vol24": 984,
+   "vol24": 805,
    "end": "2027-01-01",
    "slug": "iran-agrees-to-end-enrichment-of-uranium-by-december-31",
    "history": [
     [
      "2026-12-15",
      0.008
+    ]
+   ]
+  },
+  {
+   "question": "IAEA visits Isfahan, Fordow, or Natanz nuclear site by July 31?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 794,
+   "end": "2026-08-01",
+   "slug": "iaea-visits-isfahan-fordow-or-natanz-nuclear-site-by-july-31-20260624040209014",
+   "history": [
+    [
+     "2026-12-15",
+     0.0
     ]
    ]
   },
@@ -3362,7 +3354,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 91169,
+   "vol24": 82024,
    "end": "2026-07-25",
    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
@@ -3441,14 +3433,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0035
+     "price": 0.0045
     },
     {
      "name": "No",
-     "price": 0.9965
+     "price": 0.9955
     }
    ],
-   "vol24": 22004,
+   "vol24": 23774,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -4282,7 +4274,7 @@
     ],
     [
      "2026-12-15",
-     0.0035
+     0.0045
     ]
    ]
   },
@@ -4298,7 +4290,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 4527,
+   "vol24": 6226,
    "end": "2026-08-16",
    "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
    "history": [
@@ -4309,24 +4301,24 @@
    ]
   },
   {
-   "question": "Iran-Oman Hormuz Agreement by August 15?",
+   "question": "Will at least 5 ships transit the Strait of Hormuz on any day by December 31, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0
+     "price": 1.0
     },
     {
      "name": "No",
-     "price": 1.0
+     "price": 0.0
     }
    ],
-   "vol24": 1212,
-   "end": "2026-08-16",
-   "slug": "iran-oman-hormuz-management-agreement-byptptpt-20260804222725871",
+   "vol24": 5248,
+   "end": "2027-01-01",
+   "slug": "will-ships-transit-the-strait-of-hormuz-on-any-day-by-december-31",
    "history": [
     [
      "2026-12-15",
-     0.0
+     1.0
     ]
    ]
   },
@@ -4342,7 +4334,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 282898,
+   "vol24": 289650,
    "end": "2026-07-01",
    "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
    "history": [
@@ -4376,7 +4368,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 146186,
+   "vol24": 172873,
    "end": "2026-07-18",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "history": [
@@ -4423,36 +4415,6 @@
    ]
   },
   {
-   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.905
-    },
-    {
-     "name": "No",
-     "price": 0.095
-    }
-   ],
-   "vol24": 31655,
-   "end": "2026-12-16",
-   "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-   "history": [
-    [
-     "2026-12-13",
-     0.87
-    ],
-    [
-     "2026-12-14",
-     0.75
-    ],
-    [
-     "2026-12-15",
-     0.905
-    ]
-   ]
-  },
-  {
    "question": "Iran leadership change by September 30?",
    "outcomes": [
     {
@@ -4464,7 +4426,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 91985,
+   "vol24": 98788,
    "end": "2026-10-01",
    "slug": "iran-leadership-change-by",
    "history": [
@@ -4479,15 +4441,45 @@
    ]
   },
   {
+   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.925
+    },
+    {
+     "name": "No",
+     "price": 0.075
+    }
+   ],
+   "vol24": 28699,
+   "end": "2026-12-16",
+   "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+   "history": [
+    [
+     "2026-12-13",
+     0.87
+    ],
+    [
+     "2026-12-14",
+     0.75
+    ],
+    [
+     "2026-12-15",
+     0.925
+    ]
+   ]
+  },
+  {
    "question": "Strait of Hormuz traffic returns to normal by January 31, 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.026
+     "price": 0.0255
     },
     {
      "name": "No",
-     "price": 0.974
+     "price": 0.9745
     }
    ],
    "vol24": 283,
@@ -4600,7 +4592,7 @@
     ],
     [
      "2026-12-15",
-     0.026
+     0.0255
     ]
    ]
   },
@@ -8528,7 +8520,7 @@
      "price": 0.9885
     }
    ],
-   "vol24": 3330,
+   "vol24": 3342,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -10146,7 +10138,7 @@
      "price": 0.675
     }
    ],
-   "vol24": 1114,
+   "vol24": 1117,
    "end": "2027-12-31",
    "slug": "us-recession-by-end-of-2027-20260807185409760",
    "history": [
@@ -10194,7 +10186,7 @@
      "price": 0.9935
     }
    ],
-   "vol24": 248744,
+   "vol24": 285559,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -10708,7 +10700,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 1082,
+   "vol24": 1740,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -10902,7 +10894,7 @@
      "price": 0.0015
     }
    ],
-   "vol24": 4744,
+   "vol24": 5504,
    "end": "2026-12-19",
    "slug": "trump-approval-rating-at-least-on-december-18",
    "history": [
