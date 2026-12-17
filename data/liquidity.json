@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 03:32",
+ "updated": "2026-12-17 07:16",
  "asof": "2026-12-17",
  "regime": {
   "stage": 2,
@@ -91,7 +91,7 @@
     "id": "MOVE_X",
     "name": "MOVE",
     "z": 0.25,
-    "chg63": 2.849,
+    "chg63": 2.85,
     "triggered": false
    }
   ],
