@@ -25,9 +25,9 @@ WEEKLY = {
     '锡': ('tin-weekly', '锡'), '镍': ('nickel-weekly', '镍'),
 }
 CSS = r'''
-:root{--bg:#f2efeb;--paper:#fffdf9;--ink:#25282c;--muted:#77736d;--line:#d9d4cb;--navy:#183b4e;--gold:#9c762c;--soft:#eee8dc}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.85 Inter,"Microsoft YaHei",system-ui,sans-serif}a{color:var(--navy);text-decoration:none}a:hover{text-decoration:underline}.shell{max-width:1440px;margin:auto;padding:22px}.topbar{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;padding:28px 30px;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--navy)}.eyebrow{font:11px Consolas,monospace;letter-spacing:.16em;color:var(--gold)}h1{font-family:Georgia,"Noto Serif SC",serif;font-size:clamp(32px,4vw,48px);margin:7px 0 10px;line-height:1.15}h1 span{color:var(--gold)}.subtitle{color:var(--muted);max-width:850px}.stamp{text-align:right;color:var(--muted);font-size:12px;white-space:nowrap}.stamp b{display:block;color:var(--navy);font-size:18px}.downloads{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.downloads a,.metal-link{display:inline-block;padding:5px 10px;border:1px solid var(--line);background:var(--paper);font-size:12px}.nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 18px}.nav a{padding:6px 11px;border:1px solid var(--line);background:var(--paper);font-size:13px}.nav a.active{background:var(--navy);color:#fff}.section-nav{position:sticky;top:0;z-index:5;display:flex;gap:4px;flex-wrap:wrap;padding:9px;background:#f2efebeF;border:1px solid var(--line);backdrop-filter:blur(8px);margin-bottom:16px}.section-nav a{padding:4px 12px;font-size:12px}.section-nav a:hover{background:var(--soft);text-decoration:none}.card{scroll-margin-top:62px;background:var(--paper);border:1px solid var(--line);padding:24px 26px;margin-bottom:16px}.card-head{display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}.card h2{font-family:Georgia,"Noto Serif SC",serif;color:var(--navy);font-size:25px;margin:0}.card h2 small{font:11px Consolas,monospace;color:var(--gold);letter-spacing:.12em;margin-left:10px}.card p{margin:9px 0;line-height:1.9}.core-card{border-left:4px solid var(--gold)}.core-card p{padding-left:14px;border-left:2px solid var(--soft)}.figure-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}.figure-grid.single{grid-template-columns:1fr}.figure{margin:0;min-width:0}.image-button{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in;overflow:hidden}.image-button img{display:block;width:100%;height:auto}.image-button:hover{border-color:var(--gold)}figcaption{padding:5px 2px;color:var(--muted);font-size:11px}.footer{display:flex;justify-content:space-between;gap:16px;color:var(--muted);border-top:1px solid var(--line);padding:18px 2px;font-size:11px}dialog{width:min(96vw,1500px);max-height:94vh;padding:12px;border:1px solid var(--line);background:var(--paper)}dialog::backdrop{background:#16140fcc}dialog img{display:block;max-width:100%;height:auto;margin:auto}.dialog-close{position:sticky;float:right;top:0;border:1px solid var(--line);background:var(--paper);color:var(--navy);padding:5px 11px;cursor:pointer;z-index:2}
-@media(max-width:820px){.shell{padding:10px}.topbar{flex-direction:column;align-items:flex-start;padding:20px}.stamp{text-align:left;white-space:normal}.card{padding:18px 15px}.card-head{align-items:flex-start;flex-direction:column}.figure-grid{grid-template-columns:1fr}.section-nav{flex-wrap:nowrap;overflow-x:auto}.section-nav a{flex:0 0 auto}.footer{flex-direction:column}}
+:root{--bg:#f2efeb;--paper:#fffdf9;--ink:#25282c;--muted:#77736d;--line:#d9d4cb;--navy:#183b4e;--gold:#9c762c;--soft:#eee8dc;--red:#b34d46;--green:#16836f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.85 Inter,"Microsoft YaHei",system-ui,sans-serif}a{color:var(--navy);text-decoration:none}a:hover{text-decoration:underline}.shell{max-width:1440px;margin:auto;padding:22px}.topbar{display:flex;justify-content:space-between;gap:24px;align-items:flex-end;padding:28px 30px;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--navy)}.eyebrow{font:11px Consolas,monospace;letter-spacing:.16em;color:var(--gold)}h1{font-family:Georgia,"Noto Serif SC",serif;font-size:clamp(32px,4vw,48px);margin:7px 0 10px;line-height:1.15}h1 span{color:var(--gold)}.subtitle{color:var(--muted);max-width:850px}.stamp{text-align:right;color:var(--muted);font-size:12px;white-space:nowrap}.stamp b{display:block;color:var(--navy);font-size:18px}.downloads{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.downloads a,.metal-link{display:inline-block;padding:5px 10px;border:1px solid var(--line);background:var(--paper);font-size:12px}.nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 18px}.nav a{padding:6px 11px;border:1px solid var(--line);background:var(--paper);font-size:13px}.nav a.active{background:var(--navy);color:#fff}.section-nav{position:sticky;top:0;z-index:5;display:flex;gap:4px;flex-wrap:wrap;padding:9px;background:#f2efebeF;border:1px solid var(--line);backdrop-filter:blur(8px);margin-bottom:16px}.section-nav a{padding:4px 12px;font-size:12px}.section-nav a:hover{background:var(--soft);text-decoration:none}.card{scroll-margin-top:62px;background:var(--paper);border:1px solid var(--line);padding:24px 26px;margin-bottom:16px}.card-head{display:flex;justify-content:space-between;gap:16px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}.card h2{font-family:Georgia,"Noto Serif SC",serif;color:var(--navy);font-size:25px;margin:0}.card h2 small{font:11px Consolas,monospace;color:var(--gold);letter-spacing:.12em;margin-left:10px}.card p{margin:9px 0;line-height:1.9}.core-card{border-left:4px solid var(--gold)}.core-card p{padding-left:14px;border-left:2px solid var(--soft)}.live-block{margin:18px 0 8px}.live-heading{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:8px;color:var(--navy);font-weight:700}.live-heading span{font-size:11px;color:var(--green);font-weight:400}.live-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.live-chart{min-width:0;border:1px solid var(--line);background:#fff;padding:12px}.live-chart-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;min-height:42px}.live-chart h3{font-family:inherit;color:var(--navy);font-size:14px;margin:0}.live-chart-head span{color:var(--muted);font-size:10px;white-space:nowrap}.live-canvas{height:255px;position:relative}.live-error{padding:18px;border:1px solid var(--line);color:var(--red);background:#fff}.archive{margin:8px 0 4px;border-top:1px dashed var(--line);padding-top:8px}.archive>summary{cursor:pointer;color:var(--muted);font-size:12px}.figure-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0 4px}.figure-grid.single{grid-template-columns:1fr}.figure{margin:0;min-width:0}.image-button{display:block;width:100%;padding:0;border:1px solid var(--line);background:#fff;cursor:zoom-in;overflow:hidden}.image-button img{display:block;width:100%;height:auto}.image-button:hover{border-color:var(--gold)}figcaption{padding:5px 2px;color:var(--muted);font-size:11px}.footer{display:flex;justify-content:space-between;gap:16px;color:var(--muted);border-top:1px solid var(--line);padding:18px 2px;font-size:11px}dialog{width:min(96vw,1500px);max-height:94vh;padding:12px;border:1px solid var(--line);background:var(--paper)}dialog::backdrop{background:#16140fcc}dialog img{display:block;max-width:100%;height:auto;margin:auto}.dialog-close{position:sticky;float:right;top:0;border:1px solid var(--line);background:var(--paper);color:var(--navy);padding:5px 11px;cursor:pointer;z-index:2}
+@media(max-width:820px){.shell{padding:10px}.topbar{flex-direction:column;align-items:flex-start;padding:20px}.stamp{text-align:left;white-space:normal}.card{padding:18px 15px}.card-head{align-items:flex-start;flex-direction:column}.figure-grid,.live-grid{grid-template-columns:1fr}.section-nav{flex-wrap:nowrap;overflow-x:auto}.section-nav a{flex:0 0 auto}.footer{flex-direction:column}}
 @media print{body{background:#fff}.shell{max-width:none;padding:0}.nav,.section-nav,.downloads,.metal-link,.dialog-close{display:none}.topbar,.card{break-inside:avoid;box-shadow:none}.card{padding:16px}.image-button{break-inside:avoid}}
 '''
 
@@ -115,14 +115,18 @@ def parse_content(paragraphs, assets):
 
 
 def render_figures(item):
-    figures = item['figures']
-    parts = ['<div class="figure-grid%s">' % (' single' if len(figures) == 1 else '')]
-    for figure in figures:
-        parts.append('<figure class="figure"><button class="image-button" type="button" data-full="%s" aria-label="放大%s">'
-                     '<img src="%s" alt="%s" loading="lazy"></button><figcaption>%s · 点击放大</figcaption></figure>'
-                     % (esc(figure['src']), esc(figure['alt']), esc(figure['src']),
+    parts = []
+    for figure in item['figures']:
+        group = Path(figure['src']).stem
+        parts.append('<div class="live-block"><div class="live-heading">自动更新图表<span>随本站数据管线刷新</span></div>'
+                     '<div class="live-panel" data-live="%s"><div class="live-error">实时图表加载中…</div></div></div>'
+                     '<details class="archive"><summary>查看 2026-12-15 原稿配图</summary>'
+                     '<div class="figure-grid single"><figure class="figure">'
+                     '<button class="image-button" type="button" data-full="%s" aria-label="放大%s">'
+                     '<img src="%s" alt="%s" loading="lazy"></button><figcaption>%s · 点击放大</figcaption>'
+                     '</figure></div></details>'
+                     % (esc(group), esc(figure['src']), esc(figure['alt']), esc(figure['src']),
                         esc(figure['alt']), esc(figure['alt'])))
-    parts.append('</div>')
     return ''.join(parts)
 
 
@@ -146,6 +150,10 @@ def build(source, pdf=None):
     OUT.mkdir(parents=True, exist_ok=True)
     assets = OUT / 'assets'
     assets.mkdir(exist_ok=True)
+    template = BASE / 'scripts' / 'templates' / 'nonferrous-weekly'
+    shutil.copyfile(template / 'live.js', OUT / 'live.js')
+    (OUT / 'lib').mkdir(exist_ok=True)
+    shutil.copyfile(BASE / 'copper-weekly' / 'lib' / 'chart.min.js', OUT / 'lib' / 'chart.min.js')
     paragraphs = read_document(source)
     title, report_date, sections = parse_content(paragraphs, assets)
     image_count = sum(section['images'] for section in sections.values())
@@ -156,7 +164,8 @@ def build(source, pdf=None):
     pdf_link = ''
     if pdf:
         pdf_name = '有色周报_%s.pdf' % report_date.replace('-', '')
-        shutil.copyfile(pdf, OUT / pdf_name)
+        if pdf.resolve() != (OUT / pdf_name).resolve():
+            shutil.copyfile(pdf, OUT / pdf_name)
         pdf_link = '<a href="%s" target="_blank" rel="noopener">PDF 原版 ↗</a>' % esc(pdf_name)
     metal_nav = ''.join('<a href="../%s/#sumsec">%s</a>' % (path, name) for path, name in WEEKLY.values())
     local_nav = ''.join('<a href="#%s">%s</a>' % (code, esc(section['name']))
@@ -164,10 +173,10 @@ def build(source, pdf=None):
     content = ''.join(render_section(code, section, index) for index, (code, section) in enumerate(sections.items(), 1)
                       if section['items'])
     page = '''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f2efeb"><title>有色汇总周报 · __DATE__</title><style>__CSS__</style></head><body><div class="shell">
-<header class="topbar"><div><div class="eyebrow">NONFERROUS WEEKLY · MACRO / FUNDAMENTALS / STRATEGY</div><h1>研究周报 <span>有色汇总</span></h1><div class="subtitle">核心矛盾与铜、铝、锌、铅、锡、镍六品种观点，完整收录本期原文及 __COUNT__ 处配图。</div><div class="downloads"><a href="__DOCX__" download>下载 Word 原文 ↓</a>__PDF__<a href="../index.html">返回整合研究站 →</a></div></div><div class="stamp">报告日期<b>__DATE__</b>独立汇总页 · 原文收录</div></header>
+<header class="topbar"><div><div class="eyebrow">NONFERROUS WEEKLY · MACRO / FUNDAMENTALS / STRATEGY</div><h1>研究周报 <span>有色汇总</span></h1><div class="subtitle">核心矛盾与铜、铝、锌、铅、锡、镍六品种观点，完整收录本期原文，__COUNT__ 个图位已接入自动更新数据；原稿配图折叠保留。</div><div class="downloads"><a href="__DOCX__" download>下载 Word 原文 ↓</a>__PDF__<a href="../index.html">返回整合研究站 →</a></div></div><div class="stamp">报告日期<b>__DATE__</b><span id="liveStamp">动态图表数据读取中…</span></div></header>
 <nav class="nav" aria-label="研究周报导航"><a class="active" href="./">有色汇总</a>__METAL_NAV__<a href="../arbitrage-weekly/">套利周报</a></nav><nav class="section-nav" aria-label="本期内容目录">__LOCAL_NAV__</nav><main>__CONTENT__</main>
 <footer class="footer"><span>来源：__SOURCE__ · 原文文字与图片顺序保留</span><span>研究资料，仅供内部研究参考</span></footer></div>
-<dialog id="imageDialog"><button class="dialog-close" type="button">关闭 ×</button><img id="dialogImage" alt="放大配图"></dialog><script>const dialog=document.getElementById('imageDialog'),dialogImage=document.getElementById('dialogImage');document.querySelectorAll('[data-full]').forEach(function(btn){btn.addEventListener('click',function(){dialogImage.src=btn.dataset.full;dialog.showModal()})});document.querySelector('.dialog-close').addEventListener('click',function(){dialog.close()});dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close()});</script></body></html>'''
+<dialog id="imageDialog"><button class="dialog-close" type="button">关闭 ×</button><img id="dialogImage" alt="放大配图"></dialog><script src="lib/chart.min.js"></script><script src="live.js"></script><script>const dialog=document.getElementById('imageDialog'),dialogImage=document.getElementById('dialogImage');document.querySelectorAll('[data-full]').forEach(function(btn){btn.addEventListener('click',function(){dialogImage.src=btn.dataset.full;dialog.showModal()})});document.querySelector('.dialog-close').addEventListener('click',function(){dialog.close()});dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close()});</script></body></html>'''
     replacements = {
         '__DATE__': esc(report_date), '__COUNT__': str(image_count), '__DOCX__': esc(document_name),
         '__PDF__': pdf_link, '__METAL_NAV__': metal_nav, '__LOCAL_NAV__': local_nav,
@@ -178,6 +187,8 @@ def build(source, pdf=None):
     temporary = OUT / 'index.html.tmp'
     temporary.write_text(page, encoding='utf-8')
     temporary.replace(OUT / 'index.html')
+    from build_nonferrous_live import build_live_data
+    build_live_data()
     print('有色汇总周报已构建：%s，%d 个内容分区，%d 处配图' % (report_date, len(sections), image_count))
     print(OUT / 'index.html')
 
