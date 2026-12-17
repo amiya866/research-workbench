@@ -66,6 +66,8 @@ def crop_image(item, destination):
     crop = item['crop']
     if not crop:
         destination.write_bytes(item['bytes'])
+        with Image.open(destination) as image:
+            image.save(destination.with_suffix('.webp'), format='WEBP', quality=88, method=6)
         return
     from io import BytesIO
     with Image.open(BytesIO(item['bytes'])) as image:
@@ -77,6 +79,8 @@ def crop_image(item, destination):
             raise RuntimeError('Word 图片裁切范围无效')
         result = image.crop(box)
         result.save(destination, format='PNG', optimize=True)
+    with Image.open(destination) as image:
+        image.save(destination.with_suffix('.webp'), format='WEBP', quality=88, method=6)
 
 
 def parse_content(paragraphs, assets):
@@ -108,7 +112,7 @@ def parse_content(paragraphs, assets):
                 sections[current]['images'] += 1
                 filename = '%s-%02d.png' % (current, sections[current]['images'])
                 crop_image(drawing, assets / filename)
-                group.append({'src': 'assets/' + filename,
+                group.append({'src': 'assets/' + filename.replace('.png', '.webp'),
                               'alt': sections[current]['name'] + '配图 %d' % sections[current]['images']})
             sections[current]['items'].append({'type': 'figures', 'figures': group})
     return title, report_date, sections
