@@ -78,12 +78,14 @@ def continue_rebase(paths):
             side = '--ours'
         elif (path.startswith(('reports/', 'arbitrage-weekly/', 'scripts/templates/arbitrage-weekly/',
                                'tin-weekly/', 'nickel-weekly/', 'zinc-weekly/', 'aluminum-weekly/',
-                               'copper-weekly/', 'lead-weekly/', 'nonferrous-weekly/'))
+                               'copper-weekly/', 'lead-weekly/', 'nonferrous-weekly/',
+                               'scripts/templates/nonferrous-weekly/'))
               or path.startswith(('data/tin_weekly', 'data/nickel_weekly', 'data/zinc_weekly',
                                   'data/aluminum_weekly', 'data/copper_weekly', 'data/lead_weekly',
                                   'data/tin_meeting', 'data/aluminum_meeting', 'data/arbitrage_weekly'))
               or path in ('data/news_latest.json', 'data/news_fallback.js',
-                          'scripts/build_arbitrage_weekly.py', 'scripts/build_nonferrous_weekly.py', 'scripts/build_update_health.py',
+                          'scripts/build_arbitrage_weekly.py', 'scripts/build_nonferrous_weekly.py',
+                          'scripts/build_nonferrous_live.py', 'scripts/build_update_health.py',
                           'scripts/refresh_arbitrage_weekly.py', 'scripts/register_arbitrage_weekly.ps1')):
             side = '--theirs'
         else:
