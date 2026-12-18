@@ -28,7 +28,7 @@ function draw(panel,data){
 }
 function showError(message){
   panels.forEach(function(p){p.innerHTML='<div class="live-error">'+message+'</div>'});
-  document.getElementById('liveStamp').textContent='动态数据读取失败 · 可展开原稿配图';
+  document.getElementById('liveStamp').textContent='动态数据读取失败 · 管线将在下次刷新时重试';
 }
 fetch('data/live_charts.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(data){
   if(!data.panels)throw new Error('动态图数据为空');
@@ -39,5 +39,5 @@ fetch('data/live_charts.json',{cache:'no-store'}).then(function(r){if(!r.ok)thro
     const observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){renderOne(e.target);observer.unobserve(e.target)}})},{rootMargin:'700px 0px'});
     panels.forEach(function(p){observer.observe(p)});
   }else panels.forEach(renderOne);
-}).catch(function(e){showError('实时数据读取失败（'+e.message+'），请展开下方原稿配图。')});
+}).catch(function(e){showError('实时数据读取失败（'+e.message+'），请稍后重试。')});
 })();

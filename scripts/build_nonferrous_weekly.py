@@ -7,7 +7,6 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from lxml import etree
-from PIL import Image
 
 BASE = Path(__file__).resolve().parents[1]
 OUT = BASE / 'nonferrous-weekly'
@@ -62,28 +61,7 @@ def read_document(source):
     return paragraphs
 
 
-def crop_image(item, destination):
-    crop = item['crop']
-    if not crop:
-        destination.write_bytes(item['bytes'])
-        with Image.open(destination) as image:
-            image.save(destination.with_suffix('.webp'), format='WEBP', quality=88, method=6)
-        return
-    from io import BytesIO
-    with Image.open(BytesIO(item['bytes'])) as image:
-        width, height = image.size
-        box = (round(width * crop['l'] / 100000), round(height * crop['t'] / 100000),
-               round(width * (100000 - crop['r']) / 100000),
-               round(height * (100000 - crop['b']) / 100000))
-        if box[2] <= box[0] or box[3] <= box[1]:
-            raise RuntimeError('Word 图片裁切范围无效')
-        result = image.crop(box)
-        result.save(destination, format='PNG', optimize=True)
-    with Image.open(destination) as image:
-        image.save(destination.with_suffix('.webp'), format='WEBP', quality=88, method=6)
-
-
-def parse_content(paragraphs, assets):
+def parse_content(paragraphs):
     title = next(item['text'] for item in paragraphs if item['text'])
     match = re.search(r'(20\d{2})[/-](\d{1,2})[/-](\d{1,2})', title)
     if not match:
@@ -108,11 +86,10 @@ def parse_content(paragraphs, assets):
             sections[current]['items'].append({'type': 'text', 'text': text})
         if item['drawings']:
             group = []
-            for drawing in item['drawings']:
+            for _drawing in item['drawings']:
                 sections[current]['images'] += 1
                 filename = '%s-%02d.png' % (current, sections[current]['images'])
-                crop_image(drawing, assets / filename)
-                group.append({'src': 'assets/' + filename.replace('.png', '.webp'),
+                group.append({'src': 'assets/' + filename,
                               'alt': sections[current]['name'] + '配图 %d' % sections[current]['images']})
             sections[current]['items'].append({'type': 'figures', 'figures': group})
     return title, report_date, sections
@@ -124,13 +101,7 @@ def render_figures(item):
         group = Path(figure['src']).stem
         parts.append('<div class="live-block"><div class="live-heading">自动更新图表<span>随本站数据管线刷新</span></div>'
                      '<div class="live-panel" data-live="%s"><div class="live-error">实时图表加载中…</div></div></div>'
-                     '<details class="archive"><summary>查看 2026-12-15 原稿配图</summary>'
-                     '<div class="figure-grid single"><figure class="figure">'
-                     '<button class="image-button" type="button" data-full="%s" aria-label="放大%s">'
-                     '<img src="%s" alt="%s" loading="lazy"></button><figcaption>%s · 点击放大</figcaption>'
-                     '</figure></div></details>'
-                     % (esc(group), esc(figure['src']), esc(figure['alt']), esc(figure['src']),
-                        esc(figure['alt']), esc(figure['alt'])))
+                     % esc(group))
     return ''.join(parts)
 
 
@@ -152,14 +123,12 @@ def render_section(code, section, index):
 
 def build(source, pdf=None):
     OUT.mkdir(parents=True, exist_ok=True)
-    assets = OUT / 'assets'
-    assets.mkdir(exist_ok=True)
     template = BASE / 'scripts' / 'templates' / 'nonferrous-weekly'
     shutil.copyfile(template / 'live.js', OUT / 'live.js')
     (OUT / 'lib').mkdir(exist_ok=True)
     shutil.copyfile(BASE / 'copper-weekly' / 'lib' / 'chart.min.js', OUT / 'lib' / 'chart.min.js')
     paragraphs = read_document(source)
-    title, report_date, sections = parse_content(paragraphs, assets)
+    title, report_date, sections = parse_content(paragraphs)
     image_count = sum(section['images'] for section in sections.values())
     if image_count != 20:
         raise RuntimeError('配图数量异常：%d，应为 20' % image_count)
@@ -177,10 +146,10 @@ def build(source, pdf=None):
     content = ''.join(render_section(code, section, index) for index, (code, section) in enumerate(sections.items(), 1)
                       if section['items'])
     page = '''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f2efeb"><title>有色汇总周报 · __DATE__</title><style>__CSS__</style></head><body><div class="shell">
-<header class="topbar"><div><div class="eyebrow">NONFERROUS WEEKLY · MACRO / FUNDAMENTALS / STRATEGY</div><h1>研究周报 <span>有色汇总</span></h1><div class="subtitle">核心矛盾与铜、铝、锌、铅、锡、镍六品种观点，完整收录本期原文，__COUNT__ 个图位已接入自动更新数据；原稿配图折叠保留。</div><div class="downloads"><a href="__DOCX__" download>下载 Word 原文 ↓</a>__PDF__<a href="../index.html">返回整合研究站 →</a></div></div><div class="stamp">报告日期<b>__DATE__</b><span id="liveStamp">动态图表数据读取中…</span></div></header>
+<header class="topbar"><div><div class="eyebrow">NONFERROUS WEEKLY · MACRO / FUNDAMENTALS / STRATEGY</div><h1>研究周报 <span>有色汇总</span></h1><div class="subtitle">核心矛盾与铜、铝、锌、铅、锡、镍六品种观点，完整收录本期原文，__COUNT__ 个图位已接入自动更新数据，本页为后续动态母版。</div><div class="downloads"><a href="__DOCX__" download>下载 Word 原文 ↓</a>__PDF__<a href="../index.html">返回整合研究站 →</a></div></div><div class="stamp">报告日期<b>__DATE__</b><span id="liveStamp">动态图表数据读取中…</span></div></header>
 <nav class="nav" aria-label="研究周报导航"><a class="active" href="./">有色汇总</a>__METAL_NAV__<a href="../arbitrage-weekly/">套利周报</a></nav><nav class="section-nav" aria-label="本期内容目录">__LOCAL_NAV__</nav><main>__CONTENT__</main>
-<footer class="footer"><span>来源：__SOURCE__ · 原文文字与图片顺序保留</span><span>研究资料，仅供内部研究参考</span></footer></div>
-<dialog id="imageDialog"><button class="dialog-close" type="button">关闭 ×</button><img id="dialogImage" alt="放大配图"></dialog><script src="lib/chart.min.js"></script><script src="live.js"></script><script>const dialog=document.getElementById('imageDialog'),dialogImage=document.getElementById('dialogImage');document.querySelectorAll('[data-full]').forEach(function(btn){btn.addEventListener('click',function(){dialogImage.src=btn.dataset.full;dialog.showModal()})});document.querySelector('.dialog-close').addEventListener('click',function(){dialog.close()});dialog.addEventListener('click',function(e){if(e.target===dialog)dialog.close()});</script></body></html>'''
+<footer class="footer"><span>来源：__SOURCE__ · 原文文字保留，图表由本站数据管线自动更新</span><span>研究资料，仅供内部研究参考</span></footer></div>
+<script src="lib/chart.min.js"></script><script src="live.js"></script></body></html>'''
     replacements = {
         '__DATE__': esc(report_date), '__COUNT__': str(image_count), '__DOCX__': esc(document_name),
         '__PDF__': pdf_link, '__METAL_NAV__': metal_nav, '__LOCAL_NAV__': local_nav,
