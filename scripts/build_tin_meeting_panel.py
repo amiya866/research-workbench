@@ -160,13 +160,14 @@ def main():
     manual.setdefault('values', {})
     manual.setdefault('auto_reset', [])
     supplied = [p for p in PEOPLE if manual['values'].get('opinion.' + p)]
-    if not minutes_meta.get('file') and supplied:
-        minutes_meta['status'] = f'2025-11-W4用户纪要 · 已填{len(supplied)}/{len(PEOPLE)}人'
+    if supplied:
+        source = minutes_meta.get('file') or manual['values'].get('week', '用户纪要')
+        minutes_meta['status'] = f'{source} · 已整理{len(supplied)}/{len(PEOPLE)}人'
     built = datetime.datetime.now().astimezone().isoformat(timespec='seconds')
     meta = {'asof': asof, 'built_at': built, 'minutes_status': minutes_meta['status'],
             'minutes_file': minutes_meta.get('file'), 'minutes_unassigned_lines': minutes_meta.get('unassigned', 0),
             'balance_note': '年度平衡来自永安锡周报2026-10-24预测，日／周数据用于滚动验证；社库采用Mysteel口径；LME总库存按同日注册仓单与注销仓单合成；westmetall与SMM升贴水并列展示，不混成同一序列；前20席位不等于真实盈亏。缺数不补零。',
-            'minutes_help': f'腾讯会议纪要放入 {MINUTES_DIR}（TXT / MD / VTT / SRT / DOCX）。最新文件按“标／昊／天／航／陈／文”及姓名末字识别发言人，保留原句提炼，不识别“发言人1”等匿名标签；原始纪要不进入网站目录。本期五段观点来自用户提供的2025-11-W4会议纪要，已设为线上手动默认。'}
+            'minutes_help': f'腾讯会议纪要放入 {MINUTES_DIR}（TXT / MD / VTT / SRT / DOCX）。最新文件按“标／昊／天／航／陈／文”及姓名末字识别发言人，保留原句提炼，不识别“发言人1”等匿名标签；原始纪要不进入网站目录。本期观点来自用户提供的2026-12-17元宝笔记，已人工整理为线上默认；笔记中的YH按现有六人名单归入“航”，标本期未见可归属发言。'}
     payload = {'auto': auto, 'origins': origins, 'manual': manual, 'people': PEOPLE,
                'sources': sources, 'meta': meta}
     copy_template()
