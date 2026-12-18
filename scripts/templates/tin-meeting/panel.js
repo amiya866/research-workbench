@@ -4,7 +4,7 @@ const data=window.SN_MEETING_PANEL;
 const table=document.getElementById('meetingTable');
 const strategyTable=document.getElementById('strategyTable');
 const opinionTable=document.getElementById('opinionTable');
-const storageKey='tin-meeting-panel-overrides-v1';
+const storageKey='tin-meeting-panel-overrides-v2';
 const empty={values:{},auto_reset:[]};
 let editing=false,dirty=false;
 function clean(value){return value&&typeof value==='object'?value:{}}

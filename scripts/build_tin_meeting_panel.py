@@ -136,13 +136,15 @@ def build_auto():
     return auto, origins, sources, asof
 
 
-def copy_template():
+def copy_template(version):
     OUT.mkdir(parents=True, exist_ok=True)
     for name in ('index.html', 'panel.css', 'panel.js'):
         text = (TEMPLATE / name).read_text(encoding='utf-8')
         text = text.replace('铝周会面板', '锡周会面板').replace('ALUMINUM WEEKLY MEETING', 'TIN WEEKLY MEETING')
         text = text.replace('铝研究周报', '锡研究周报').replace('window.AL_MEETING_PANEL', 'window.SN_MEETING_PANEL')
-        text = text.replace('aluminum-meeting-panel-overrides-v1', 'tin-meeting-panel-overrides-v1')
+        text = text.replace('aluminum-meeting-panel-overrides-v1', 'tin-meeting-panel-overrides-v2')
+        text = text.replace('tin-meeting-panel-overrides-v1', 'tin-meeting-panel-overrides-v2')
+        text = text.replace('__PANEL_VERSION__', version)
         text = text.replace('data/aluminum_meeting_overrides.json', 'data/tin_meeting_overrides.json')
         text = text.replace('aluminum_meeting_overrides.json', 'tin_meeting_overrides.json')
         text = text.replace('>AL</td>', '>SN</td>')
@@ -170,7 +172,7 @@ def main():
             'minutes_help': f'腾讯会议纪要放入 {MINUTES_DIR}（TXT / MD / VTT / SRT / DOCX）。最新文件按“标／昊／天／航／陈／文”及姓名末字识别发言人，保留原句提炼，不识别“发言人1”等匿名标签；原始纪要不进入网站目录。本期观点来自用户提供的2026-12-17元宝笔记，已人工整理为线上默认；笔记中的YH按现有六人名单归入“航”，标本期未见可归属发言。'}
     payload = {'auto': auto, 'origins': origins, 'manual': manual, 'people': PEOPLE,
                'sources': sources, 'meta': meta}
-    copy_template()
+    copy_template(built)
     text = 'window.SN_MEETING_PANEL=' + json.dumps(payload, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';\n'
     tmp = OUT / 'panel_data.js.tmp'
     tmp.write_text(text, encoding='utf-8')
