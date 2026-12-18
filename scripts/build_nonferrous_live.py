@@ -126,6 +126,11 @@ def clean_chart(chart, title, unit=''):
                 break
         if latest:
             break
+    if len(labels) > 120:
+        indices = sorted({round(i * (len(labels) - 1) / 119) for i in range(120)})
+        labels = [labels[i] for i in indices]
+        for dataset in datasets:
+            dataset['data'] = [dataset['data'][i] if i < len(dataset['data']) else None for i in indices]
     return {'title': title, 'unit': unit, 'labels': labels, 'datasets': datasets, 'latest': latest}
 
 
