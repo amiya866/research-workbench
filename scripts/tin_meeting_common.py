@@ -23,6 +23,36 @@ def cache_series(conn, ind_id):
         'select date,value from series_points where ind_id=? order by date', (ind_id,)) if v is not None]
 
 
+def merge_series(*series):
+    merged = {}
+    for rows in series:
+        merged.update({d: float(v) for d, v in rows if d and v is not None})
+    return sorted(merged.items())
+
+
+def excel_series(path, sheet, date_col, value_col):
+    from openpyxl import load_workbook
+    book = load_workbook(path, read_only=True, data_only=True)
+    try:
+        rows = []
+        for row in book[sheet].iter_rows(values_only=True):
+            if len(row) < max(date_col, value_col):
+                continue
+            day, value = row[date_col - 1], row[value_col - 1]
+            if isinstance(day, datetime.datetime) and isinstance(value, (int, float)):
+                rows.append((day.date().isoformat(), float(value)))
+        return sorted(rows)
+    finally:
+        book.close()
+
+
+def csv_series(path):
+    import csv
+    with Path(path).open(encoding='utf-8-sig', newline='') as file:
+        return sorted((row['date'], float(row['value'])) for row in csv.DictReader(file)
+                      if row.get('date') and row.get('value'))
+
+
 def lme03_series():
     data = read_json(LME_JSON, {}).get('SN', {})
     rows = {d: float(v[0]) - float(v[1]) for d, v in (data.get('hist') or {}).items()
