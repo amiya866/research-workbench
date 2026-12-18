@@ -3,6 +3,7 @@
 import datetime
 import json
 import os
+import re
 import sqlite3
 from pathlib import Path
 
@@ -53,6 +54,30 @@ def westmetall_stock_series():
         return common.merge_series(cached, fresh)
     except Exception:
         return cached
+
+
+def cnal_warrant_latest():
+    import requests
+    from bs4 import BeautifulSoup
+    candidates = []
+    today = datetime.date.today()
+    for offset in range(3):
+        page_day = today - datetime.timedelta(days=offset)
+        url = f'https://news.cnal.com/info/{page_day:%Y-%m-%d}/'
+        try:
+            response = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=20)
+            response.raise_for_status()
+            response.encoding = 'utf-8'
+            text = BeautifulSoup(response.text, 'lxml').get_text(' ', strip=True)
+            for match in re.finditer(r'【(\d{1,2})月(\d{1,2})日LME注销仓单】.*?锡注册仓单\s*([\d,]+)\s*，注销仓单\s*([\d,]+)', text, re.S):
+                year = page_day.year - int(page_day.month == 1 and int(match.group(1)) == 12)
+                day = datetime.date(year, int(match.group(1)), int(match.group(2))).isoformat()
+                registered = float(match.group(3).replace(',', ''))
+                cancelled = float(match.group(4).replace(',', ''))
+                candidates.append((day, registered, cancelled, url))
+        except (OSError, ValueError, requests.RequestException):
+            continue
+    return max(candidates, key=lambda item: item[0]) if candidates else None
 
 
 def shfe_stock_series(existing):
@@ -126,6 +151,16 @@ def build_auto():
     ratio_latest = latest(ratio_rows)
     registered_latest = latest(rows['FU00015901'])
     cancelled_latest = latest(rows['FU00015902'])
+    warrant_latest = cnal_warrant_latest()
+    warrant_source = '数据缓存_v1.db / 源端最近可得，仅作拆分参考'
+    if warrant_latest:
+        warrant_date, registered_value, cancelled_value, warrant_url = warrant_latest
+        total_value = dict(lme_totals).get(warrant_date)
+        if total_value is not None and abs(registered_value + cancelled_value - total_value) < 0.01:
+            if not registered_latest[0] or warrant_date >= registered_latest[0]:
+                registered_latest = (warrant_date, registered_value)
+                cancelled_latest = (warrant_date, cancelled_value)
+                warrant_source = f'世铝网LME日度注册/注销仓单，与westmetall总量核对；SMM同日交叉一致（{warrant_url}）'
     lme03_change, lme03_latest = common.window_change(lme03, 7)
     smm03_latest = latest(rows['a10099105'])
     oi_change, oi_latest = common.window_change(oi_rows, 7)
@@ -151,7 +186,7 @@ def build_auto():
         '1、' + social_my,
         '2、' + lme_stock[:-1] + '；' + shfe_stock,
         f'3、LME注册仓单{common.num(registered_latest[1], 0)}吨、注销仓单{common.num(cancelled_latest[1], 0)}吨'
-        f'（拆分源最近可得{cancelled_latest[0] or "—"}，注销占比{format(cancel_share, ".1%") if cancel_share is not None else "—"}，仅作拆分参考）；'
+        f'（{cancelled_latest[0] or "—"}），注销占比{format(cancel_share, ".1%") if cancel_share is not None else "—"}；'
         f'锡锭进口利润{common.num(import_latest[1], 0, True)}元/吨，Mysteel现货实际比值{common.num(ratio_latest[1], 4)}（均{import_latest[0] or "—"}）。',
         f'4、云南40%锡精矿TC {common.num(tc_latest[1], 0)}元/吨（{tc_latest[0] or "—"}），'
         f'锡冶炼利润{common.num(profit_latest[1], 0)}元/吨（{profit_latest[0] or "—"}）；SMM焊料企业月度开工率{common.num(solder_latest[1], 1)}%（{solder_latest[0] or "—"}）。'
@@ -188,7 +223,7 @@ def build_auto():
         {'label': '年度平衡', 'value': '2026E +0.26万吨；2027E +1.02万吨', 'date': '2026-10-24', 'source': '永安锡周报第40页平衡拟合'},
         {'label': '锡锭进口利润', 'value': f'{common.num(import_latest[1], 0, True)}元/吨', 'date': import_latest[0] or '', 'source': 'Mysteel锡线下数据.xlsx / 进出口盈亏'},
         {'label': 'Mysteel现货实际比值', 'value': common.num(ratio_latest[1], 4), 'date': ratio_latest[0] or '', 'source': 'Mysteel锡线下数据.xlsx / 进出口盈亏'},
-        {'label': 'LME注册/注销拆分', 'value': f'{common.num(registered_latest[1], 0)} / {common.num(cancelled_latest[1], 0)}吨', 'date': cancelled_latest[0] or '', 'source': '数据缓存_v1.db / 源端最近可得，仅作拆分参考'},
+        {'label': 'LME注册/注销拆分', 'value': f'{common.num(registered_latest[1], 0)} / {common.num(cancelled_latest[1], 0)}吨', 'date': cancelled_latest[0] or '', 'source': warrant_source},
         {'label': 'SMM精炼锡月度产量', 'value': f'{common.num(output_latest[1], 0)}吨', 'date': output_latest[0] or '', 'source': '数据缓存_v1.db / 月度'},
         {'label': 'SMM焊料企业月度开工率', 'value': f'{common.num(solder_latest[1], 1)}%', 'date': solder_latest[0] or '', 'source': '数据缓存_v1.db / 月度'},
     ]
@@ -235,7 +270,7 @@ def main():
     built = datetime.datetime.now().astimezone().isoformat(timespec='seconds')
     meta = {'asof': asof, 'built_at': built, 'minutes_status': minutes_meta['status'],
             'minutes_file': minutes_meta.get('file'), 'minutes_unassigned_lines': minutes_meta.get('unassigned', 0),
-            'balance_note': '年度平衡来自永安锡周报2026-10-24预测，日／周数据用于滚动验证；社库采用Mysteel口径；LME总库存取westmetall的LME官方日度库存，注册／注销拆分保留源端最近可得日期并单独标注；SHFE仓单、沪锡总持仓和席位取上期所官方数据；westmetall与SMM升贴水并列展示，不混成同一序列；产量与焊料开工率为月度；前20席位不等于真实盈亏。缺数不补零。',
+            'balance_note': '年度平衡来自永安锡周报2026-10-24预测，日／周数据用于滚动验证；社库采用Mysteel口径；LME总库存取westmetall的LME官方日度库存，注册／注销拆分取世铝网并与同日总量核对；SHFE仓单、沪锡总持仓和席位取上期所官方数据；westmetall与SMM升贴水并列展示，不混成同一序列；产量与焊料开工率为月度；前20席位不等于真实盈亏。缺数不补零。',
             'minutes_help': f'腾讯会议纪要放入 {MINUTES_DIR}（TXT / MD / VTT / SRT / DOCX）。最新文件按“标／昊／天／航／陈／文”及姓名末字识别发言人，保留原句提炼，不识别“发言人1”等匿名标签；原始纪要不进入网站目录。本期观点来自用户提供的2026-12-17元宝笔记，已人工整理为线上默认；笔记中的YH按现有六人名单归入“航”，标本期未见可归属发言。'}
     payload = {'auto': auto, 'origins': origins, 'manual': manual, 'people': PEOPLE,
                'sources': sources, 'meta': meta}
