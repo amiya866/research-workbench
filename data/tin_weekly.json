@@ -1,34 +1,34 @@
 {
   "title": "锡研究周报 · 2026-W50",
   "asof": "2026-12-11",
-  "headline": "锡价周内上探后回落，低社库与低价补库仍有支撑，但精锡产量、净进口及印尼出口恢复，叠加交易所累库和内外Back收窄，近月支撑趋弱。需求改善尚待持续成交验证，短期按震荡偏空处理，以反弹空配为主。",
+  "headline": "本周锡价先升后降，周度仍涨约1.1%。社库减少与低价采购托住下方，但11月精锡产量明显恢复，国内矿、净进口及印尼出口共同增加供应；交易所库存回升、内外Back收窄，成交改善又主要来自补库，故短期按震荡偏弱处理，中期等待反弹配置空头。",
   "metrics": [
     {
       "name": "本周价格",
-      "value": "沪锡周涨1.1%，周五收308410元/吨，周内运行于303500—329970元/吨；冲高后回落，供应恢复与近月结构转弱压制反弹。"
+      "value": "沪锡周内303500—329970元震荡，周五收308410元，周涨约1.1%；高位受供应恢复约束，低位则有社库去化和补库承接。"
     },
     {
       "name": "库存与结构",
-      "value": "12/11社库3759吨、SHFE 1700吨、LME 3480吨，两市约5180吨并小幅累库；主连-连二由6790降至4960元，LME 0-3 Back由650降至275美元/吨。"
+      "value": "12月11日社库3759吨，SHFE 1700吨、LME 3480吨；社库下降而后两者回升，主连-连二+4960元，LME 0-3 Back约275美元/吨且内外Back收窄。"
     },
     {
       "name": "需求与成交",
-      "value": "下游日均成交253吨，较上周回升，周五升至568吨，主要体现低价补库；光伏承压，SOX周跌约2.1%，终端持续改善仍待验证。"
+      "value": "下游日均成交253吨、较上周回升，周五增至568吨；采购增量仍偏低价补库，光伏承压，SOX周跌约2.1%，终端改善待验证。"
     },
     {
       "name": "本周策略",
-      "value": "反弹空配、不追空，月差正套继续减仓；若交易所库存重新持续去化且内外Back企稳，则降低空头仓位。"
+      "value": "等待反弹后空配，不在低位追空，月差正套继续减仓；若交易所库存重新持续去化且内外Back企稳，降低空头仓位并复核偏弱判断。"
     }
   ],
   "source_url": "https://gsy1005.github.io/tin-research/weekly_full.html#sumsec",
   "local_url": "tin-weekly/#sumsec",
-  "source_sha256": "32918a5adbb4caa866c36f3c37d3258d8eef3881e7c4c207bcfb9d45fe7ecae5",
+  "source_sha256": "067044b7f4bdd4f00b085c8144b282e207e350f20781e0d637e74fa1fb9ebfdb",
   "asset_count": 543,
-  "synced_at": "2026-12-13T13:47:44+08:00",
-  "sync_status": "stale",
-  "last_error": "rc=35 curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n；rc=7 curl: (7) Failed to connect to raw.githubusercontent.com:443 after 2896 ms: Could not connect to server\r\n；rc=7 curl: (7) Failed to connect to gsy1005.github.io:443 after 2833 ms: Could not connect to server\r\n",
+  "synced_at": "2026-12-18T09:44:25+08:00",
+  "sync_status": "ok",
+  "last_error": "",
   "narrative_mode": "ai-generated",
   "narrative_model": "kimi-code-cli",
   "local_summary_source": "D:\\拷贝文件\\E\\永安\\周报数据更新\\图表格式(1)\\锡周报20260709_试跑\\周报更新图\\锡周报20261212.pptx",
-  "local_summary_sha256": "175bb222d2ba10e30493a4471c30b9a42c947d657086a15718637ceaae3e1f6d"
+  "local_summary_sha256": "8d45fcae6bd09b749d8fda8a7bdb1aeefac17c36be6bd2f271ffbb0a89767c7d"
 }
