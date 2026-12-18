@@ -3,6 +3,22 @@ const KEY='nf_weekly_views_v1';
 const DIRECTIONS=['未设置','偏多','偏空','震荡','震荡偏多','震荡偏空','套利观察'];
 const grid=document.getElementById('viewGrid'),status=document.getElementById('viewStatus'),file=document.getElementById('viewFile');
 let defaults=[],timer=null;
+const CORE_KEY='nf_weekly_core_narrative_v1';
+function renderCoreNarrative(text){
+  const narrative=document.getElementById('coreNarrative');
+  if(!narrative)return;
+  narrative.innerHTML='';
+  String(text||'').split(/\n+/).filter(function(x){return x.trim()}).forEach(function(line){
+    const p=document.createElement('p');p.textContent=line.trim();narrative.appendChild(p);
+  });
+}
+function syncCoreFromViews(){
+  const view=grid.querySelector('[data-view-key="core"] [data-field="view"]');
+  const narrative=document.getElementById('coreNarrative');
+  if(!view||!narrative)return;
+  if(document.activeElement!==narrative&&narrative.innerText.trim()!==view.value.trim())renderCoreNarrative(view.value);
+  try{localStorage.setItem(CORE_KEY,view.value)}catch(e){}
+}
 function saved(){
   try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}
 }
@@ -14,6 +30,7 @@ function values(){
   });
 }
 function persist(message){
+  syncCoreFromViews();
   clearTimeout(timer);
   timer=setTimeout(function(){
     try{localStorage.setItem(KEY,JSON.stringify({report_date:document.body.dataset.reportDate||'',items:values()}));status.textContent=message||'已自动保存到本机 '+new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'});}
@@ -59,7 +76,18 @@ function merged(){
 }
 fetch('data/viewpoints.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(function(data){
   defaults=data.items||[];document.body.dataset.reportDate=data.report_date||'';
-  render(merged());status.textContent=saved()?'已载入本机编辑版，修改会自动保存':'默认观点已载入，修改会自动保存到本机';
+  render(merged());
+  const narrative=document.getElementById('coreNarrative'),coreView=grid.querySelector('[data-view-key="core"] [data-field="view"]');
+  const stored=localStorage.getItem(CORE_KEY);
+  if(stored){renderCoreNarrative(stored);coreView.value=stored}else renderCoreNarrative(coreView.value);
+  narrative.addEventListener('input',function(){
+    coreView.value=narrative.innerText.trim();persist('核心矛盾已自动保存到本机');
+  });
+  document.getElementById('resetCoreNarrative').addEventListener('click',function(){
+    const original=defaults.find(function(x){return x.key==='core'});
+    localStorage.removeItem(CORE_KEY);coreView.value=original.view;renderCoreNarrative(original.view);persist('核心矛盾已恢复原文');
+  });
+  status.textContent=saved()?'已载入本机编辑版，修改会自动保存':'默认观点已载入，修改会自动保存到本机';
 }).catch(function(e){status.textContent='观点读取失败：'+e.message});
 document.getElementById('exportViews').addEventListener('click',function(){
   const blob=new Blob([JSON.stringify({report_date:document.body.dataset.reportDate||'',exported_at:new Date().toISOString(),items:values()},null,2)],{type:'application/json;charset=utf-8'});
@@ -79,6 +107,6 @@ file.addEventListener('change',async function(){
 });
 document.getElementById('resetViews').addEventListener('click',function(){
   if(!confirm('恢复全部默认观点？本机编辑内容将被覆盖。'))return;
-  localStorage.removeItem(KEY);render(defaults);persist('全部观点已恢复默认');
+  localStorage.removeItem(KEY);localStorage.removeItem(CORE_KEY);render(defaults);persist('全部观点已恢复默认');
 });
 })();
