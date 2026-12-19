@@ -144,7 +144,7 @@ def main():
         print('rebase 冲突轮次过多，停止推送')
         sys.exit(2)
     check_report()
-    p = run(['git', '-c', 'http.proxy=%s' % PROXY, '-c', 'http.schannelCheckRevoke=false', '-c', 'http.sslBackend=schannel', '-c', 'http.version=HTTP/1.1', 'push', 'origin', 'HEAD'], env=env)
+    p = run(['git', '-c', 'http.proxy=%s' % PROXY, '-c', 'http.schannelCheckRevoke=false', '-c', 'http.sslBackend=schannel', '-c', 'http.version=HTTP/1.1', 'push', 'origin', 'HEAD:main'], env=env)
     tail = '\n'.join(((p.stdout or '') + (p.stderr or '')).strip().splitlines()[-3:])
     print('push rc=%d | %s' % (p.returncode, tail))
     sys.exit(0 if p.returncode == 0 else 1)
