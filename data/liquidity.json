@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 02:54",
+ "updated": "2026-12-19 06:32",
  "asof": "2026-12-18",
  "regime": {
   "stage": 1,
@@ -7,13 +7,13 @@
   "desc": "ON RRP仍有余量→货币基金边际融出, 利率传导相对平滑(缩表阶段1)"
  },
  "stress": {
-  "value": 41.9,
+  "value": 41.3,
   "n_comp": 1,
   "components": [
    {
     "id": "MOVE_X",
     "name": "MOVE(债市波动)",
-    "pct": 41.9
+    "pct": 41.3
    }
   ]
  },
@@ -22,8 +22,8 @@
    {
     "id": "MOVE_X",
     "name": "MOVE",
-    "z": 0.74,
-    "chg63": 11.873,
+    "z": 0.68,
+    "chg63": 10.82,
     "triggered": false
    }
   ],
@@ -45,11 +45,11 @@
   {
    "id": "move",
    "name": "MOVE美债波动率(债市)",
-   "val": 88.09,
+   "val": 87.04,
    "unit": "点",
    "date": "2026-12-18",
-   "chg": 0.25,
-   "pct": 41.9,
+   "chg": -0.8,
+   "pct": 41.3,
    "key": "MOVE_X"
   },
   {
