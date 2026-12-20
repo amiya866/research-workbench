@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 17:33",
+ "updated": "2026-12-20 02:37",
  "asof": "2026-12-18",
  "regime": {
   "stage": 1,
@@ -64,11 +64,11 @@
   }
  ],
  "fails": [
-  "SOFR",
   "SOFR99",
   "TGCRRATE",
   "IORB",
   "DFF",
+  "RRPONTSYAWARD",
   "RRPONTSYD",
   "WRESBAL",
   "WTREGEN",
