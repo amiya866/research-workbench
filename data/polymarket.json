@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-21T07:01:28.479970Z",
+ "fetched_at": "2026-12-21T21:16:45.680548Z",
  "markets": [
   {
    "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
@@ -3239,6 +3239,76 @@
    ]
   },
   {
+   "question": "Iran nuclear test before 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0075
+    },
+    {
+     "name": "No",
+     "price": 0.9925
+    }
+   ],
+   "vol24": 1470,
+   "end": "2027-01-01",
+   "slug": "iran-nuclear-test-before-2027",
+   "history": [
+    [
+     "2026-12-21",
+     0.0075
+    ]
+   ]
+  },
+  {
+   "question": "Iran Nuke before 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.005
+    },
+    {
+     "name": "No",
+     "price": 0.995
+    }
+   ],
+   "vol24": 1039,
+   "end": "2027-01-01",
+   "slug": "iran-nuke-before-2027",
+   "history": [
+    [
+     "2026-12-21",
+     0.005
+    ]
+   ]
+  },
+  {
+   "question": "US-Iran Nuclear Deal by January 31, 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0605
+    },
+    {
+     "name": "No",
+     "price": 0.9395
+    }
+   ],
+   "vol24": 376,
+   "end": "2027-02-01",
+   "slug": "us-iran-nuclear-deal-byptptpt",
+   "history": [
+    [
+     "2026-12-20",
+     0.032
+    ],
+    [
+     "2026-12-21",
+     0.0605
+    ]
+   ]
+  },
+  {
    "question": "US-Iran Final Nuclear Deal by June 30, 2026?",
    "outcomes": [
     {
@@ -3250,7 +3320,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 31846,
+   "vol24": 839,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
@@ -3261,72 +3331,112 @@
    ]
   },
   {
-   "question": "US-Iran Nuclear Deal by January 31, 2027?",
+   "question": "US announces end of Iranian blockade by July 24, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0555
+     "price": 0.0
     },
     {
      "name": "No",
-     "price": 0.9445
+     "price": 1.0
     }
    ],
-   "vol24": 9566,
-   "end": "2027-02-01",
-   "slug": "us-iran-nuclear-deal-byptptpt",
+   "vol24": 82476,
+   "end": "2026-07-25",
+   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
     [
+     "2026-07-14",
+     0.08
+    ],
+    [
+     "2026-07-15",
+     0.115
+    ],
+    [
+     "2026-07-16",
+     0.13
+    ],
+    [
+     "2026-07-17",
+     0.075
+    ],
+    [
+     "2026-07-18",
+     0.075
+    ],
+    [
+     "2026-07-19",
+     0.0355
+    ],
+    [
+     "2026-07-20",
+     0.046
+    ],
+    [
+     "2026-07-21",
+     0.05
+    ],
+    [
+     "2026-07-22",
+     0.044
+    ],
+    [
+     "2026-07-23",
+     0.0255
+    ],
+    [
+     "2026-07-24",
+     0.0225
+    ],
+    [
+     "2026-07-25",
+     0.0055
+    ],
+    [
+     "2026-12-11",
+     0.0
+    ],
+    [
+     "2026-12-12",
+     0.0
+    ],
+    [
+     "2026-12-13",
+     0.0
+    ],
+    [
+     "2026-12-14",
+     0.0
+    ],
+    [
+     "2026-12-15",
+     0.0
+    ],
+    [
+     "2026-12-16",
+     0.0
+    ],
+    [
+     "2026-12-17",
+     0.0
+    ],
+    [
+     "2026-12-18",
+     0.0
+    ],
+    [
+     "2026-12-19",
+     0.0
+    ],
+    [
      "2026-12-20",
-     0.032
+     0.0
     ],
     [
      "2026-12-21",
-     0.0555
-    ]
-   ]
-  },
-  {
-   "question": "UNSC Resolution Endorsing Final U.S.-Iran Deal by December 31?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.005
-    },
-    {
-     "name": "No",
-     "price": 0.995
-    }
-   ],
-   "vol24": 1475,
-   "end": "2027-01-01",
-   "slug": "will-the-unsc-adopt-a-resolution-endorsing-the-final-us-iran-deal-by-date",
-   "history": [
-    [
-     "2026-12-21",
-     0.005
-    ]
-   ]
-  },
-  {
-   "question": "Will a 1+ Year Enrichment Moratorium be in a US-Iran deal before 2028?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.18
-    },
-    {
-     "name": "No",
-     "price": 0.82
-    }
-   ],
-   "vol24": 473,
-   "end": "2028-01-01",
-   "slug": "what-will-be-in-a-us-iran-deal-before-2028",
-   "history": [
-    [
-     "2026-12-21",
-     0.18
+     0.0
     ]
    ]
   },
@@ -3342,7 +3452,7 @@
      "price": 0.9965
     }
    ],
-   "vol24": 85995,
+   "vol24": 17867,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -4205,7 +4315,7 @@
    ]
   },
   {
-   "question": "US announces end of Iranian blockade by July 24, 2026?",
+   "question": "Bab el-Mandeb Strait effectively closed by May 31?",
    "outcomes": [
     {
      "name": "Yes",
@@ -4216,98 +4326,10 @@
      "price": 1.0
     }
    ],
-   "vol24": 79935,
-   "end": "2026-07-25",
-   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+   "vol24": 1535,
+   "end": "2026-06-01",
+   "slug": "bab-el-mandeb-strait-effectively-closed-by",
    "history": [
-    [
-     "2026-07-14",
-     0.08
-    ],
-    [
-     "2026-07-15",
-     0.115
-    ],
-    [
-     "2026-07-16",
-     0.13
-    ],
-    [
-     "2026-07-17",
-     0.075
-    ],
-    [
-     "2026-07-18",
-     0.075
-    ],
-    [
-     "2026-07-19",
-     0.0355
-    ],
-    [
-     "2026-07-20",
-     0.046
-    ],
-    [
-     "2026-07-21",
-     0.05
-    ],
-    [
-     "2026-07-22",
-     0.044
-    ],
-    [
-     "2026-07-23",
-     0.0255
-    ],
-    [
-     "2026-07-24",
-     0.0225
-    ],
-    [
-     "2026-07-25",
-     0.0055
-    ],
-    [
-     "2026-12-11",
-     0.0
-    ],
-    [
-     "2026-12-12",
-     0.0
-    ],
-    [
-     "2026-12-13",
-     0.0
-    ],
-    [
-     "2026-12-14",
-     0.0
-    ],
-    [
-     "2026-12-15",
-     0.0
-    ],
-    [
-     "2026-12-16",
-     0.0
-    ],
-    [
-     "2026-12-17",
-     0.0
-    ],
-    [
-     "2026-12-18",
-     0.0
-    ],
-    [
-     "2026-12-19",
-     0.0
-    ],
-    [
-     "2026-12-20",
-     0.0
-    ],
     [
      "2026-12-21",
      0.0
@@ -4326,31 +4348,9 @@
      "price": 1.0
     }
    ],
-   "vol24": 1422,
+   "vol24": 1081,
    "end": "2026-12-11",
    "slug": "shipping-successfully-targeted-in-hormuz-on-december-2026",
-   "history": [
-    [
-     "2026-12-21",
-     0.0
-    ]
-   ]
-  },
-  {
-   "question": "US-Iran Hormuz Agreement by August 15?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 1189,
-   "end": "2026-08-16",
-   "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
    "history": [
     [
      "2026-12-21",
@@ -4370,7 +4370,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 240515,
+   "vol24": 165174,
    "end": "2026-07-18",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "history": [
@@ -4441,44 +4441,6 @@
    ]
   },
   {
-   "question": "Will the U.S. invade Iran before 2027?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0095
-    },
-    {
-     "name": "No",
-     "price": 0.9905
-    }
-   ],
-   "vol24": 101644,
-   "end": "2027-01-01",
-   "slug": "will-the-us-invade-iran-before-2027",
-   "history": [
-    [
-     "2026-12-17",
-     0.015
-    ],
-    [
-     "2026-12-18",
-     0.0135
-    ],
-    [
-     "2026-12-19",
-     0.0095
-    ],
-    [
-     "2026-12-20",
-     0.0105
-    ],
-    [
-     "2026-12-21",
-     0.0095
-    ]
-   ]
-  },
-  {
    "question": "US x Iran effective ceasefire continues through December 15, 2026?",
    "outcomes": [
     {
@@ -4490,7 +4452,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 81196,
+   "vol24": 163609,
    "end": "2026-12-16",
    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
    "history": [
@@ -4533,18 +4495,56 @@
    ]
   },
   {
+   "question": "Will the U.S. invade Iran before 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0085
+    },
+    {
+     "name": "No",
+     "price": 0.9915
+    }
+   ],
+   "vol24": 105615,
+   "end": "2027-01-01",
+   "slug": "will-the-us-invade-iran-before-2027",
+   "history": [
+    [
+     "2026-12-17",
+     0.015
+    ],
+    [
+     "2026-12-18",
+     0.0135
+    ],
+    [
+     "2026-12-19",
+     0.0095
+    ],
+    [
+     "2026-12-20",
+     0.0105
+    ],
+    [
+     "2026-12-21",
+     0.0085
+    ]
+   ]
+  },
+  {
    "question": "Israel x Iran ceasefire continues through January 31, 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.81
+     "price": 0.795
     },
     {
      "name": "No",
-     "price": 0.19
+     "price": 0.205
     }
    ],
-   "vol24": 28976,
+   "vol24": 34805,
    "end": "2027-02-01",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
    "history": [
@@ -4554,7 +4554,7 @@
     ],
     [
      "2026-12-21",
-     0.81
+     0.795
     ]
    ]
   },
@@ -4570,7 +4570,7 @@
      "price": 0.9795
     }
    ],
-   "vol24": 26277,
+   "vol24": 45,
    "end": "2027-02-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
    "history": [
@@ -4720,7 +4720,7 @@
      "price": 0.97
     }
    ],
-   "vol24": 2629,
+   "vol24": 40,
    "end": "2027-02-01",
    "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-in-2027",
    "history": [
@@ -4750,7 +4750,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 1,
+   "vol24": 3,
    "end": "2026-07-31",
    "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-20260702155718114",
    "history": [
@@ -8833,14 +8833,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0125
+     "price": 0.0115
     },
     {
      "name": "No",
-     "price": 0.9875
+     "price": 0.9885
     }
    ],
-   "vol24": 1633,
+   "vol24": 7154,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -10442,7 +10442,29 @@
     ],
     [
      "2026-12-21",
-     0.0125
+     0.0115
+    ]
+   ]
+  },
+  {
+   "question": "Will the Democrats sweep the House and Senate and the US enter a recession by the end of 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.2845
+    },
+    {
+     "name": "No",
+     "price": 0.7155
+    }
+   ],
+   "vol24": 352,
+   "end": "2028-02-01",
+   "slug": "dem-sweep-and-us-recession-by-end-of-2027",
+   "history": [
+    [
+     "2026-12-21",
+     0.2845
     ]
    ]
   },
@@ -10458,7 +10480,7 @@
      "price": 0.695
     }
    ],
-   "vol24": 163,
+   "vol24": 377,
    "end": "2027-12-31",
    "slug": "us-recession-by-end-of-2027-20260807185409760",
    "history": [
@@ -10493,48 +10515,6 @@
    ]
   },
   {
-   "question": "US recession in 2025?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 0,
-   "end": "2026-02-28",
-   "slug": "us-recession-in-2025",
-   "history": [
-    [
-     "2026-12-16",
-     0.0
-    ],
-    [
-     "2026-12-17",
-     0.0
-    ],
-    [
-     "2026-12-18",
-     0.0
-    ],
-    [
-     "2026-12-19",
-     0.0
-    ],
-    [
-     "2026-12-20",
-     0.0
-    ],
-    [
-     "2026-12-21",
-     0.0
-    ]
-   ]
-  },
-  {
    "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
    "outcomes": [
     {
@@ -10546,7 +10526,7 @@
      "price": 0.9945
     }
    ],
-   "vol24": 38653,
+   "vol24": 54791,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -11084,7 +11064,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 2255,
+   "vol24": 1405,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -11291,28 +11271,24 @@
    ]
   },
   {
-   "question": "Will Trump's approval rating be at least 35.0 on December 25, 2026?",
+   "question": "Will Trump's approval rating be less than 36.5 on December 25, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.976
+     "price": 0.0115
     },
     {
      "name": "No",
-     "price": 0.024
+     "price": 0.9885
     }
    ],
-   "vol24": 22,
+   "vol24": 277,
    "end": "2026-12-26",
-   "slug": "trump-approval-rating-at-least-on-december-25",
+   "slug": "trump-approval-rating-on-december-25",
    "history": [
     [
-     "2026-12-20",
-     0.9805
-    ],
-    [
      "2026-12-21",
-     0.976
+     0.0115
     ]
    ]
   },
@@ -12679,24 +12655,24 @@
    ]
   },
   {
-   "question": "Will Russia announce a new forced mobilization by September 30, 2026?",
+   "question": "Trump out as President before 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0
+     "price": 0.0045
     },
     {
      "name": "No",
-     "price": 1.0
+     "price": 0.9955
     }
    ],
-   "vol24": 433782,
-   "end": "2026-10-01",
-   "slug": "will-russia-announce-a-new-forced-mobilization-byptptpt",
+   "vol24": 429115,
+   "end": "2027-01-01",
+   "slug": "trump-out-as-president-before-2027",
    "history": [
     [
      "2026-12-21",
-     0.0
+     0.0045
     ]
    ]
   }

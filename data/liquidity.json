@@ -1,24 +1,92 @@
 {
- "updated": "2026-12-21 07:33",
- "asof": "2026-12-18",
+ "updated": "2026-12-21 21:17",
+ "asof": "2026-12-21",
  "regime": {
-  "stage": 1,
-  "onrrp_bn": null,
-  "desc": "ON RRP仍有余量→货币基金边际融出, 利率传导相对平滑(缩表阶段1)"
+  "stage": 2,
+  "onrrp_bn": 0.296,
+  "desc": "ON RRP近枯竭→银行准备金边际定价, TGCR/SOFR对供给冲击更敏感(缩表阶段2)"
  },
  "stress": {
-  "value": 41.3,
-  "n_comp": 1,
+  "value": 60.1,
+  "n_comp": 9,
   "components": [
+   {
+    "id": "SPR_SOFR_IORB",
+    "name": "SOFR-IORB利差",
+    "pct": 93.4
+   },
+   {
+    "id": "SPR_SOFR99",
+    "name": "SOFR尾部99分位差",
+    "pct": 0.1
+   },
+   {
+    "id": "SPR_CP_SOFR",
+    "name": "商票-SOFR利差",
+    "pct": 63.9
+   },
+   {
+    "id": "BAMLH0A0HYM2",
+    "name": "高收益OAS",
+    "pct": 94.8
+   },
+   {
+    "id": "VIXCLS",
+    "name": "VIX(股市波动)",
+    "pct": 45.0
+   },
    {
     "id": "MOVE_X",
     "name": "MOVE(债市波动)",
     "pct": 41.3
+   },
+   {
+    "id": "NETLIQ",
+    "name": "净流动性63日Δ(逆)",
+    "pct": 41.4
+   },
+   {
+    "id": "DTWEXBGS",
+    "name": "美元指数63日Δ",
+    "pct": 97.6
+   },
+   {
+    "id": "DFII10",
+    "name": "10Y实际利率63日Δ",
+    "pct": 63.6
    }
   ]
  },
  "signals": {
   "broad": [
+   {
+    "id": "DTWEXBGS",
+    "name": "美元指数",
+    "z": 2.44,
+    "chg63": 7.082,
+    "triggered": true
+   },
+   {
+    "id": "DFII10",
+    "name": "10Y实际利率",
+    "z": 0.43,
+    "chg63": 0.18,
+    "triggered": false
+   },
+   {
+    "id": "BAMLH0A0HYM2",
+    "name": "高收益OAS",
+    "z": 2.02,
+    "chg63": 0.97,
+    "triggered": true
+   },
+   {
+    "id": "VIXCLS",
+    "name": "VIX",
+    "z": 0.43,
+    "chg63": 3.18,
+    "triggered": false
+   },
    {
     "id": "MOVE_X",
     "name": "MOVE",
@@ -27,20 +95,132 @@
     "triggered": false
    }
   ],
-  "funding": []
+  "funding": [
+   {
+    "id": "SPR_SOFR_IORB",
+    "name": "SOFR-IORB",
+    "z": 0.29,
+    "chg20": 2.0,
+    "triggered": false
+   },
+   {
+    "id": "SPR_SOFR99",
+    "name": "SOFR尾部",
+    "z": -0.28,
+    "chg20": -1.0,
+    "triggered": false
+   },
+   {
+    "id": "SPR_CP_SOFR",
+    "name": "商票-SOFR",
+    "z": 0.17,
+    "chg20": 3.0,
+    "triggered": false
+   }
+  ]
  },
- "buy_signal": false,
+ "buy_signal": true,
  "funding_alert": false,
  "cards": [
   {
-   "id": "srf",
-   "name": "SRF常备回购用量",
-   "val": 1.0,
-   "unit": "十亿$",
+   "id": "sofr_iorb",
+   "name": "SOFR-IORB利差",
+   "val": 3.0,
+   "unit": "bp",
    "date": "2026-12-18",
    "chg": 1.0,
    "pct": 93.4,
+   "key": "SPR_SOFR_IORB"
+  },
+  {
+   "id": "sofr_tail",
+   "name": "SOFR尾部(99分位-中位)",
+   "val": 6.0,
+   "unit": "bp",
+   "date": "2026-12-18",
+   "chg": -1.0,
+   "pct": 0.1,
+   "key": "SPR_SOFR99"
+  },
+  {
+   "id": "sofr_onrrp",
+   "name": "SOFR-ONRRP利差",
+   "val": 18.0,
+   "unit": "bp",
+   "date": "2026-12-18",
+   "chg": 1.0,
+   "pct": 91.1,
+   "key": "SPR_SOFR_ONRRP"
+  },
+  {
+   "id": "cp_sofr",
+   "name": "商票-SOFR利差",
+   "val": 5.0,
+   "unit": "bp",
+   "date": "2026-12-16",
+   "chg": 6.0,
+   "pct": 63.9,
+   "key": "SPR_CP_SOFR"
+  },
+  {
+   "id": "onrrp",
+   "name": "ON RRP余额",
+   "val": 0.3,
+   "unit": "十亿$",
+   "date": "2026-12-21",
+   "chg": -0.17,
+   "pct": 13.3,
+   "key": "RRPONTSYD"
+  },
+  {
+   "id": "reserves",
+   "name": "银行准备金",
+   "val": 3.0,
+   "unit": "万亿$",
+   "date": "2026-12-16",
+   "chg": 0.0,
+   "pct": 31.7,
+   "key": "WRESBAL"
+  },
+  {
+   "id": "tga",
+   "name": "财政部TGA",
+   "val": 849.68,
+   "unit": "十亿$",
+   "date": "2026-12-16",
+   "chg": -17.84,
+   "pct": 73.8,
+   "key": "WTREGEN"
+  },
+  {
+   "id": "netliq",
+   "name": "净流动性(总资产-TGA-RRP)",
+   "val": 5.9,
+   "unit": "万亿$",
+   "date": "2026-12-21",
+   "chg": 0.0,
+   "pct": 45.7,
+   "key": "NETLIQ"
+  },
+  {
+   "id": "srf",
+   "name": "SRF常备回购用量",
+   "val": 0.0,
+   "unit": "十亿$",
+   "date": "2026-12-21",
+   "chg": -1.0,
+   "pct": 54.1,
    "key": "LIQ_SRF"
+  },
+  {
+   "id": "hy",
+   "name": "高收益债OAS",
+   "val": 3.65,
+   "unit": "%",
+   "date": "2026-12-18",
+   "chg": -0.06,
+   "pct": 94.8,
+   "key": "BAMLH0A0HYM2"
   },
   {
    "id": "move",
@@ -53,38 +233,47 @@
    "key": "MOVE_X"
   },
   {
+   "id": "vix",
+   "name": "VIX(股市)",
+   "val": 17.39,
+   "unit": "点",
+   "date": "2026-12-18",
+   "chg": -2.99,
+   "pct": 45.0,
+   "key": "VIXCLS"
+  },
+  {
+   "id": "real10y",
+   "name": "10Y实际利率",
+   "val": 2.86,
+   "unit": "%",
+   "date": "2026-12-17",
+   "chg": 0.05,
+   "pct": 98.8,
+   "key": "DFII10"
+  },
+  {
+   "id": "dxy",
+   "name": "广义美元指数",
+   "val": 125.16,
+   "unit": "点",
+   "date": "2026-12-11",
+   "chg": -0.04,
+   "pct": 92.8,
+   "key": "DTWEXBGS"
+  },
+  {
    "id": "gm2",
    "name": "全球M2同比⚙️简单平均",
-   "val": 5.55,
+   "val": 5.66,
    "unit": "%",
    "date": "2026-10-01",
-   "chg": -0.2,
-   "pct": 8.0,
+   "chg": -0.08,
+   "pct": 50.0,
    "key": "GM2_YOY"
   }
  ],
- "fails": [
-  "SOFR",
-  "SOFR99",
-  "TGCRRATE",
-  "IORB",
-  "DFF",
-  "RRPONTSYAWARD",
-  "RRPONTSYD",
-  "WRESBAL",
-  "WTREGEN",
-  "WALCL",
-  "WREPOFOR",
-  "SWPT",
-  "DCPF1M",
-  "VIXCLS",
-  "BAMLH0A0HYM2",
-  "DFII10",
-  "DTWEXBGS",
-  "M2SL",
-  "ECBASSETSW",
-  "JPNASSETS"
- ],
+ "fails": [],
  "gaps": [
   "XCCY交叉货币互换基差(需彭博)",
   "贴现窗口借款量(FRED无直读序列, H.4.1表2待解析)",
