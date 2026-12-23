@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-23T03:36:48.111052Z",
+ "fetched_at": "2026-12-23T06:58:34.534018Z",
  "markets": [
   {
    "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
@@ -3302,7 +3302,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 11460,
+   "vol24": 11512,
    "end": "2026-08-01",
    "slug": "iaea-visits-isfahan-fordow-or-natanz-nuclear-site-by-july-31-20260624040209014",
    "history": [
@@ -3324,7 +3324,7 @@
      "price": 0.9965
     }
    ],
-   "vol24": 5610,
+   "vol24": 5568,
    "end": "2027-01-01",
    "slug": "iran-nuke-before-2027",
    "history": [
@@ -3343,18 +3343,136 @@
    ]
   },
   {
+   "question": "US announces end of Iranian blockade by July 24, 2026?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 58614,
+   "end": "2026-07-25",
+   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+   "history": [
+    [
+     "2026-07-14",
+     0.08
+    ],
+    [
+     "2026-07-15",
+     0.115
+    ],
+    [
+     "2026-07-16",
+     0.13
+    ],
+    [
+     "2026-07-17",
+     0.075
+    ],
+    [
+     "2026-07-18",
+     0.075
+    ],
+    [
+     "2026-07-19",
+     0.0355
+    ],
+    [
+     "2026-07-20",
+     0.046
+    ],
+    [
+     "2026-07-21",
+     0.05
+    ],
+    [
+     "2026-07-22",
+     0.044
+    ],
+    [
+     "2026-07-23",
+     0.0255
+    ],
+    [
+     "2026-07-24",
+     0.0225
+    ],
+    [
+     "2026-07-25",
+     0.0055
+    ],
+    [
+     "2026-12-11",
+     0.0
+    ],
+    [
+     "2026-12-12",
+     0.0
+    ],
+    [
+     "2026-12-13",
+     0.0
+    ],
+    [
+     "2026-12-14",
+     0.0
+    ],
+    [
+     "2026-12-15",
+     0.0
+    ],
+    [
+     "2026-12-16",
+     0.0
+    ],
+    [
+     "2026-12-17",
+     0.0
+    ],
+    [
+     "2026-12-18",
+     0.0
+    ],
+    [
+     "2026-12-19",
+     0.0
+    ],
+    [
+     "2026-12-20",
+     0.0
+    ],
+    [
+     "2026-12-21",
+     0.0
+    ],
+    [
+     "2026-12-22",
+     0.0
+    ],
+    [
+     "2026-12-23",
+     0.0
+    ]
+   ]
+  },
+  {
    "question": "Strait of Hormuz traffic returns to normal by December 31?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0035
+     "price": 0.0025
     },
     {
      "name": "No",
-     "price": 0.9965
+     "price": 0.9975
     }
    ],
-   "vol24": 84458,
+   "vol24": 57922,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -4220,125 +4338,7 @@
     ],
     [
      "2026-12-23",
-     0.0035
-    ]
-   ]
-  },
-  {
-   "question": "US announces end of Iranian blockade by July 24, 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 59512,
-   "end": "2026-07-25",
-   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-   "history": [
-    [
-     "2026-07-14",
-     0.08
-    ],
-    [
-     "2026-07-15",
-     0.115
-    ],
-    [
-     "2026-07-16",
-     0.13
-    ],
-    [
-     "2026-07-17",
-     0.075
-    ],
-    [
-     "2026-07-18",
-     0.075
-    ],
-    [
-     "2026-07-19",
-     0.0355
-    ],
-    [
-     "2026-07-20",
-     0.046
-    ],
-    [
-     "2026-07-21",
-     0.05
-    ],
-    [
-     "2026-07-22",
-     0.044
-    ],
-    [
-     "2026-07-23",
-     0.0255
-    ],
-    [
-     "2026-07-24",
-     0.0225
-    ],
-    [
-     "2026-07-25",
-     0.0055
-    ],
-    [
-     "2026-12-11",
-     0.0
-    ],
-    [
-     "2026-12-12",
-     0.0
-    ],
-    [
-     "2026-12-13",
-     0.0
-    ],
-    [
-     "2026-12-14",
-     0.0
-    ],
-    [
-     "2026-12-15",
-     0.0
-    ],
-    [
-     "2026-12-16",
-     0.0
-    ],
-    [
-     "2026-12-17",
-     0.0
-    ],
-    [
-     "2026-12-18",
-     0.0
-    ],
-    [
-     "2026-12-19",
-     0.0
-    ],
-    [
-     "2026-12-20",
-     0.0
-    ],
-    [
-     "2026-12-21",
-     0.0
-    ],
-    [
-     "2026-12-22",
-     0.0
-    ],
-    [
-     "2026-12-23",
-     0.0
+     0.0025
     ]
    ]
   },
@@ -4354,7 +4354,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 6375,
+   "vol24": 5208,
    "end": "2026-08-16",
    "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
    "history": [
@@ -4380,7 +4380,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 845,
+   "vol24": 2126,
    "end": "2026-12-11",
    "slug": "shipping-successfully-targeted-in-hormuz-on-december-2026",
    "history": [
@@ -4406,7 +4406,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 579716,
+   "vol24": 568562,
    "end": "2026-12-16",
    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
    "history": [
@@ -4468,7 +4468,7 @@
      "price": 0.9935
     }
    ],
-   "vol24": 193907,
+   "vol24": 201131,
    "end": "2027-01-01",
    "slug": "will-the-us-invade-iran-before-2027",
    "history": [
@@ -4514,7 +4514,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 186865,
+   "vol24": 185832,
    "end": "2026-07-18",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "history": [
@@ -4604,7 +4604,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 156313,
+   "vol24": 157579,
    "end": "2026-10-01",
    "slug": "iran-leadership-change-by",
    "history": [
@@ -4626,7 +4626,7 @@
      "price": 0.98
     }
    ],
-   "vol24": 900,
+   "vol24": 4,
    "end": "2027-02-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
    "history": [
@@ -4773,15 +4773,37 @@
    ]
   },
   {
+   "question": "Will Strait of Hormuz traffic return to normal in July?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 90,
+   "end": "2026-07-31",
+   "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-20260702155718114",
+   "history": [
+    [
+     "2026-12-23",
+     0.0
+    ]
+   ]
+  },
+  {
    "question": "Will Strait of Hormuz traffic return to normal in January 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0295
+     "price": 0.029
     },
     {
      "name": "No",
-     "price": 0.9705
+     "price": 0.971
     }
    ],
    "vol24": 72,
@@ -4794,33 +4816,7 @@
     ],
     [
      "2026-12-23",
-     0.0295
-    ]
-   ]
-  },
-  {
-   "question": "Strait of Hormuz traffic returns to normal by end of June?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 0,
-   "end": "2026-06-30",
-   "slug": "strait-of-hormuz-traffic-returns-to-normal-by-end-of-june",
-   "history": [
-    [
-     "2026-12-22",
-     0.0
-    ],
-    [
-     "2026-12-23",
-     0.0
+     0.029
     ]
    ]
   },
@@ -10574,7 +10570,7 @@
      "price": 0.695
     }
    ],
-   "vol24": 25,
+   "vol24": 5,
    "end": "2027-12-31",
    "slug": "us-recession-by-end-of-2027-20260807185409760",
    "history": [
@@ -10647,14 +10643,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0055
+     "price": 0.0045
     },
     {
      "name": "No",
-     "price": 0.9945
+     "price": 0.9955
     }
    ],
-   "vol24": 71796,
+   "vol24": 70633,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -11184,7 +11180,7 @@
     ],
     [
      "2026-12-23",
-     0.0055
+     0.0045
     ]
    ]
   },
@@ -11200,7 +11196,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 389,
+   "vol24": 223,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -11419,11 +11415,11 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0045
+     "price": 0.004
     },
     {
      "name": "No",
-     "price": 0.9955
+     "price": 0.996
     }
    ],
    "vol24": 33,
@@ -11440,7 +11436,7 @@
     ],
     [
      "2026-12-23",
-     0.0045
+     0.004
     ]
    ]
   },
