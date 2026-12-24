@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-24T07:12:48.596715Z",
+ "fetched_at": "2026-12-24T19:11:25.225964Z",
  "markets": [
   {
    "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
@@ -3243,14 +3243,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0155
+     "price": 0.015
     },
     {
      "name": "No",
-     "price": 0.9845
+     "price": 0.985
     }
    ],
-   "vol24": 689,
+   "vol24": 322,
    "end": "2027-01-01",
    "slug": "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501",
    "history": [
@@ -3260,7 +3260,29 @@
     ],
     [
      "2026-12-24",
-     0.0155
+     0.015
+    ]
+   ]
+  },
+  {
+   "question": "Iran Nuke before 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0035
+    },
+    {
+     "name": "No",
+     "price": 0.9965
+    }
+   ],
+   "vol24": 2500,
+   "end": "2027-01-01",
+   "slug": "iran-nuke-before-2027",
+   "history": [
+    [
+     "2026-12-24",
+     0.0035
     ]
    ]
   },
@@ -3291,164 +3313,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0025
+     "price": 0.0055
     },
     {
      "name": "No",
-     "price": 0.9975
+     "price": 0.9945
     }
    ],
-   "vol24": 764,
+   "vol24": 1019,
    "end": "2027-01-01",
    "slug": "will-the-unsc-adopt-a-resolution-endorsing-the-final-us-iran-deal-by-date",
    "history": [
     [
      "2026-12-24",
-     0.0025
-    ]
-   ]
-  },
-  {
-   "question": "Iran Nuke before 2027?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0035
-    },
-    {
-     "name": "No",
-     "price": 0.9965
-    }
-   ],
-   "vol24": 701,
-   "end": "2027-01-01",
-   "slug": "iran-nuke-before-2027",
-   "history": [
-    [
-     "2026-12-24",
-     0.0035
-    ]
-   ]
-  },
-  {
-   "question": "US announces end of Iranian blockade by July 24, 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 86258,
-   "end": "2026-07-25",
-   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
-   "history": [
-    [
-     "2026-07-14",
-     0.08
-    ],
-    [
-     "2026-07-15",
-     0.115
-    ],
-    [
-     "2026-07-16",
-     0.13
-    ],
-    [
-     "2026-07-17",
-     0.075
-    ],
-    [
-     "2026-07-18",
-     0.075
-    ],
-    [
-     "2026-07-19",
-     0.0355
-    ],
-    [
-     "2026-07-20",
-     0.046
-    ],
-    [
-     "2026-07-21",
-     0.05
-    ],
-    [
-     "2026-07-22",
-     0.044
-    ],
-    [
-     "2026-07-23",
-     0.0255
-    ],
-    [
-     "2026-07-24",
-     0.0225
-    ],
-    [
-     "2026-07-25",
      0.0055
-    ],
-    [
-     "2026-12-11",
-     0.0
-    ],
-    [
-     "2026-12-12",
-     0.0
-    ],
-    [
-     "2026-12-13",
-     0.0
-    ],
-    [
-     "2026-12-14",
-     0.0
-    ],
-    [
-     "2026-12-15",
-     0.0
-    ],
-    [
-     "2026-12-16",
-     0.0
-    ],
-    [
-     "2026-12-17",
-     0.0
-    ],
-    [
-     "2026-12-18",
-     0.0
-    ],
-    [
-     "2026-12-19",
-     0.0
-    ],
-    [
-     "2026-12-20",
-     0.0
-    ],
-    [
-     "2026-12-21",
-     0.0
-    ],
-    [
-     "2026-12-22",
-     0.0
-    ],
-    [
-     "2026-12-23",
-     0.0
-    ],
-    [
-     "2026-12-24",
-     0.0
     ]
    ]
   },
@@ -3457,14 +3335,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0025
+     "price": 0.003
     },
     {
      "name": "No",
-     "price": 0.9975
+     "price": 0.997
     }
    ],
-   "vol24": 32081,
+   "vol24": 177019,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -4334,7 +4212,129 @@
     ],
     [
      "2026-12-24",
-     0.0025
+     0.003
+    ]
+   ]
+  },
+  {
+   "question": "US announces end of Iranian blockade by July 24, 2026?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 65077,
+   "end": "2026-07-25",
+   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
+   "history": [
+    [
+     "2026-07-14",
+     0.08
+    ],
+    [
+     "2026-07-15",
+     0.115
+    ],
+    [
+     "2026-07-16",
+     0.13
+    ],
+    [
+     "2026-07-17",
+     0.075
+    ],
+    [
+     "2026-07-18",
+     0.075
+    ],
+    [
+     "2026-07-19",
+     0.0355
+    ],
+    [
+     "2026-07-20",
+     0.046
+    ],
+    [
+     "2026-07-21",
+     0.05
+    ],
+    [
+     "2026-07-22",
+     0.044
+    ],
+    [
+     "2026-07-23",
+     0.0255
+    ],
+    [
+     "2026-07-24",
+     0.0225
+    ],
+    [
+     "2026-07-25",
+     0.0055
+    ],
+    [
+     "2026-12-11",
+     0.0
+    ],
+    [
+     "2026-12-12",
+     0.0
+    ],
+    [
+     "2026-12-13",
+     0.0
+    ],
+    [
+     "2026-12-14",
+     0.0
+    ],
+    [
+     "2026-12-15",
+     0.0
+    ],
+    [
+     "2026-12-16",
+     0.0
+    ],
+    [
+     "2026-12-17",
+     0.0
+    ],
+    [
+     "2026-12-18",
+     0.0
+    ],
+    [
+     "2026-12-19",
+     0.0
+    ],
+    [
+     "2026-12-20",
+     0.0
+    ],
+    [
+     "2026-12-21",
+     0.0
+    ],
+    [
+     "2026-12-22",
+     0.0
+    ],
+    [
+     "2026-12-23",
+     0.0
+    ],
+    [
+     "2026-12-24",
+     0.0
     ]
    ]
   },
@@ -4350,7 +4350,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 15557,
+   "vol24": 9865,
    "end": "2026-12-11",
    "slug": "shipping-successfully-targeted-in-hormuz-on-december-2026",
    "history": [
@@ -4380,7 +4380,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 3174,
+   "vol24": 4275,
    "end": "2026-08-16",
    "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
    "history": [
@@ -4391,24 +4391,24 @@
    ]
   },
   {
-   "question": "Israel x Iran ceasefire continues through January 31, 2027?",
+   "question": "Will the U.S. invade Iran before 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.835
+     "price": 0.0055
     },
     {
      "name": "No",
-     "price": 0.165
+     "price": 0.9945
     }
    ],
-   "vol24": 31624,
-   "end": "2027-02-01",
-   "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+   "vol24": 211491,
+   "end": "2027-01-01",
+   "slug": "will-the-us-invade-iran-before-2027",
    "history": [
     [
      "2026-12-24",
-     0.835
+     0.0055
     ]
    ]
   },
@@ -4424,7 +4424,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 124683,
+   "vol24": 205416,
    "end": "2026-12-16",
    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
    "history": [
@@ -4479,100 +4479,6 @@
    ]
   },
   {
-   "question": "Israel x Iran ceasefire continues through July 18?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 1.0
-    },
-    {
-     "name": "No",
-     "price": 0.0
-    }
-   ],
-   "vol24": 82984,
-   "end": "2026-07-18",
-   "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
-   "history": [
-    [
-     "2026-07-17",
-     0.5
-    ],
-    [
-     "2026-07-18",
-     0.9335
-    ],
-    [
-     "2026-07-19",
-     0.9925
-    ],
-    [
-     "2026-07-20",
-     0.992
-    ],
-    [
-     "2026-07-21",
-     0.997
-    ],
-    [
-     "2026-12-11",
-     1.0
-    ],
-    [
-     "2026-12-12",
-     1.0
-    ],
-    [
-     "2026-12-13",
-     1.0
-    ],
-    [
-     "2026-12-14",
-     1.0
-    ],
-    [
-     "2026-12-15",
-     1.0
-    ],
-    [
-     "2026-12-16",
-     1.0
-    ],
-    [
-     "2026-12-17",
-     1.0
-    ],
-    [
-     "2026-12-18",
-     1.0
-    ],
-    [
-     "2026-12-19",
-     1.0
-    ],
-    [
-     "2026-12-20",
-     1.0
-    ],
-    [
-     "2026-12-21",
-     1.0
-    ],
-    [
-     "2026-12-22",
-     1.0
-    ],
-    [
-     "2026-12-23",
-     1.0
-    ],
-    [
-     "2026-12-24",
-     1.0
-    ]
-   ]
-  },
-  {
    "question": "Iran leadership change by September 30?",
    "outcomes": [
     {
@@ -4584,13 +4490,35 @@
      "price": 1.0
     }
    ],
-   "vol24": 34174,
+   "vol24": 102272,
    "end": "2026-10-01",
    "slug": "iran-leadership-change-by",
    "history": [
     [
      "2026-12-24",
      0.0
+    ]
+   ]
+  },
+  {
+   "question": "Israel x Iran ceasefire continues through January 31, 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.835
+    },
+    {
+     "name": "No",
+     "price": 0.165
+    }
+   ],
+   "vol24": 20047,
+   "end": "2027-02-01",
+   "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+   "history": [
+    [
+     "2026-12-24",
+     0.835
     ]
    ]
   },
@@ -4606,7 +4534,7 @@
      "price": 0.9795
     }
    ],
-   "vol24": 4724,
+   "vol24": 4675,
    "end": "2027-02-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
    "history": [
@@ -8957,14 +8885,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.004
+     "price": 0.0065
     },
     {
      "name": "No",
-     "price": 0.996
+     "price": 0.9935
     }
    ],
-   "vol24": 88970,
+   "vol24": 90211,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -10566,7 +10494,7 @@
     ],
     [
      "2026-12-24",
-     0.004
+     0.0065
     ]
    ]
   },
@@ -10582,7 +10510,7 @@
      "price": 0.695
     }
    ],
-   "vol24": 51,
+   "vol24": 52,
    "end": "2027-12-31",
    "slug": "us-recession-by-end-of-2027-20260807185409760",
    "history": [
@@ -10662,7 +10590,7 @@
      "price": 0.9955
     }
    ],
-   "vol24": 119741,
+   "vol24": 63963,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -11212,7 +11140,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 2761,
+   "vol24": 20130,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -11435,14 +11363,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.003
+     "price": 0.0015
     },
     {
      "name": "No",
-     "price": 0.997
+     "price": 0.9985
     }
    ],
-   "vol24": 66,
+   "vol24": 51,
    "end": "2026-12-26",
    "slug": "trump-approval-rating-on-december-25",
    "history": [
@@ -11460,7 +11388,7 @@
     ],
     [
      "2026-12-24",
-     0.003
+     0.0015
     ]
    ]
   },
