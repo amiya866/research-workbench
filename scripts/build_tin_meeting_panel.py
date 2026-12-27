@@ -124,6 +124,7 @@ def build_auto():
     seats = seat_net_series()
     rows['ID01517441'] = common.merge_series(rows['ID01517441'], common.excel_series(MYSTEEL_XLSX, '锡锭社会库存', 1, 7))
     rows['ID01590826'] = common.merge_series(rows['ID01590826'], common.excel_series(MYSTEEL_XLSX, '进出口盈亏', 1, 10))
+    rows['ID01538256'] = common.merge_series(rows['ID01538256'], common.excel_series(MYSTEEL_XLSX, '锡精矿加工费统计', 1, 2))
     rows['ID02105841'] = common.merge_series(rows['ID02105841'], common.excel_series(MYSTEEL_XLSX, '锡冶炼利润', 1, 10))
     ratio_rows = common.excel_series(MYSTEEL_XLSX, '进出口盈亏', 1, 16)
     rows['FU00015998'] = shfe_stock_series(rows['FU00015998'])
@@ -134,11 +135,11 @@ def build_auto():
     registered = dict(rows['FU00015901'])
     cancelled = dict(rows['FU00015902'])
     lme_cached = [(d, registered[d] + cancelled[d]) for d in sorted(registered.keys() & cancelled.keys())]
-    lme_totals = common.merge_series(lme_cached, westmetall_stock_series())
+    lme_totals = common.merge_series(lme_cached, westmetall_stock_series(), common.excel_series(MYSTEEL_XLSX, 'lme库存', 1, 2))
     lme_stock, lme_source = common.stock_text('LME锡库存', lme_totals, unit='吨')
     if lme_source:
-        lme_source['source'] = 'westmetall / LME官方日度库存'
-    shfe_stock, shfe_source = common.stock_text('SHFE锡库存', rows['FU00015998'], unit='吨')
+        lme_source['source'] = 'Mysteel锡线下数据.xlsx / westmetall（LME官方日度库存）'
+    shfe_stock, shfe_source = common.stock_text('SHFE锡仓单', rows['FU00015998'], unit='吨')
     if shfe_source:
         shfe_source['source'] = '上期所仓单日报 + 数据缓存_v1.db'
     social20 = common.window_change(rows['ID01517441'], 20)[0]
@@ -244,8 +245,9 @@ def copy_template(version):
         text = (TEMPLATE / name).read_text(encoding='utf-8')
         text = text.replace('铝周会面板', '锡周会面板').replace('ALUMINUM WEEKLY MEETING', 'TIN WEEKLY MEETING')
         text = text.replace('铝研究周报', '锡研究周报').replace('window.AL_MEETING_PANEL', 'window.SN_MEETING_PANEL')
-        text = text.replace('aluminum-meeting-panel-overrides-v1', 'tin-meeting-panel-overrides-v2')
-        text = text.replace('tin-meeting-panel-overrides-v1', 'tin-meeting-panel-overrides-v2')
+        text = text.replace('aluminum-meeting-panel-overrides-v1', 'tin-meeting-panel-overrides-v3')
+        text = text.replace('tin-meeting-panel-overrides-v1', 'tin-meeting-panel-overrides-v3')
+        text = text.replace('tin-meeting-panel-overrides-v2', 'tin-meeting-panel-overrides-v3')
         text = text.replace('__PANEL_VERSION__', version)
         text = text.replace('data/aluminum_meeting_overrides.json', 'data/tin_meeting_overrides.json')
         text = text.replace('aluminum_meeting_overrides.json', 'tin_meeting_overrides.json')
@@ -265,13 +267,15 @@ def main():
     manual.setdefault('auto_reset', [])
     supplied = [p for p in PEOPLE if manual['values'].get('opinion.' + p)]
     if supplied:
-        source = minutes_meta.get('file') or manual['values'].get('week', '用户纪要')
+        source = manual.get('meta_source') or minutes_meta.get('file') or manual['values'].get('week', '用户纪要')
         minutes_meta['status'] = f'{source} · 已整理{len(supplied)}/{len(PEOPLE)}人'
+        if manual.get('meta_source'):
+            minutes_meta['file'] = manual['meta_source']
     built = datetime.datetime.now().astimezone().isoformat(timespec='seconds')
     meta = {'asof': asof, 'built_at': built, 'minutes_status': minutes_meta['status'],
             'minutes_file': minutes_meta.get('file'), 'minutes_unassigned_lines': minutes_meta.get('unassigned', 0),
             'balance_note': '年度平衡来自永安锡周报2026-10-24预测，日／周数据用于滚动验证；社库采用Mysteel口径；LME总库存取westmetall的LME官方日度库存，注册／注销拆分取世铝网并与同日总量核对；SHFE仓单、沪锡总持仓和席位取上期所官方数据；westmetall与SMM升贴水并列展示，不混成同一序列；产量与焊料开工率为月度；前20席位不等于真实盈亏。缺数不补零。',
-            'minutes_help': f'腾讯会议纪要放入 {MINUTES_DIR}（TXT / MD / VTT / SRT / DOCX）。最新文件按“标／昊／天／航／陈／文”及姓名末字识别发言人，保留原句提炼，不识别“发言人1”等匿名标签；原始纪要不进入网站目录。本期观点来自用户提供的2026-12-17元宝笔记，已人工整理为线上默认；笔记中的YH按现有六人名单归入“航”，标本期未见可归属发言。'}
+            'minutes_help': manual.get('meta_help') or f'腾讯会议纪要放入 {MINUTES_DIR}（TXT / MD / VTT / SRT / DOCX）。最新文件按“标／昊／天／航／陈／文”及姓名末字识别发言人，保留原句提炼，不识别“发言人1”等匿名标签；原始纪要不进入网站目录。'}
     payload = {'auto': auto, 'origins': origins, 'manual': manual, 'people': PEOPLE,
                'sources': sources, 'meta': meta}
     copy_template(built)
