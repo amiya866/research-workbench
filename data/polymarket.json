@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-29T04:53:22.217300Z",
+ "fetched_at": "2026-12-29T07:59:00.458232Z",
  "markets": [
   {
    "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
@@ -3250,7 +3250,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 49220,
+   "vol24": 44938,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
@@ -3273,14 +3273,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.006
+     "price": 0.0065
     },
     {
      "name": "No",
-     "price": 0.994
+     "price": 0.9935
     }
    ],
-   "vol24": 16655,
+   "vol24": 16705,
    "end": "2027-01-01",
    "slug": "iran-agrees-to-end-enrichment-of-uranium-by-december-31",
    "history": [
@@ -3290,33 +3290,7 @@
     ],
     [
      "2026-12-29",
-     0.006
-    ]
-   ]
-  },
-  {
-   "question": "Will a 1+ Year Enrichment Moratorium be in a US-Iran deal in 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0045
-    },
-    {
-     "name": "No",
-     "price": 0.9955
-    }
-   ],
-   "vol24": 4902,
-   "end": "2027-01-01",
-   "slug": "what-will-be-in-a-us-iran-deal-in-2026-20260624150226501",
-   "history": [
-    [
-     "2026-12-28",
-     0.0015
-    ],
-    [
-     "2026-12-29",
-     0.0045
+     0.0065
     ]
    ]
   },
@@ -3332,7 +3306,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 6863,
+   "vol24": 10425,
    "end": "2026-06-01",
    "slug": "iran-agrees-to-surrender-enriched-uranium-stockpile-by",
    "history": [
@@ -3343,6 +3317,28 @@
     [
      "2026-12-29",
      0.0
+    ]
+   ]
+  },
+  {
+   "question": "Iran Nuke before 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0015
+    },
+    {
+     "name": "No",
+     "price": 0.9985
+    }
+   ],
+   "vol24": 4416,
+   "end": "2027-01-01",
+   "slug": "iran-nuke-before-2027",
+   "history": [
+    [
+     "2026-12-29",
+     0.0015
     ]
    ]
   },
@@ -3358,7 +3354,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 116993,
+   "vol24": 102511,
    "end": "2026-07-25",
    "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
@@ -3500,7 +3496,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 69449,
+   "vol24": 69513,
    "end": "2026-06-01",
    "slug": "bab-el-mandeb-strait-effectively-closed-by",
    "history": [
@@ -3526,7 +3522,7 @@
      "price": 0.9975
     }
    ],
-   "vol24": 16491,
+   "vol24": 6971,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -4421,24 +4417,24 @@
    ]
   },
   {
-   "question": "US-Iran Hormuz Agreement by August 15?",
+   "question": "Trump renames Strait of Hormuz to \"Strait of Trump\" by December 31?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0
+     "price": 0.0015
     },
     {
      "name": "No",
-     "price": 1.0
+     "price": 0.9985
     }
    ],
-   "vol24": 2210,
-   "end": "2026-08-16",
-   "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
+   "vol24": 3000,
+   "end": "2027-01-01",
+   "slug": "trump-renames-strait-of-hormuz-to-strait-of-trump-by-december-31",
    "history": [
     [
      "2026-12-29",
-     0.0
+     0.0015
     ]
    ]
   },
@@ -4454,7 +4450,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 260551,
+   "vol24": 246147,
    "end": "2026-07-18",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
    "history": [
@@ -4492,7 +4488,7 @@
      "price": 0.0
     }
    ],
-   "vol24": 237223,
+   "vol24": 224897,
    "end": "2026-12-16",
    "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
    "history": [
@@ -4578,7 +4574,7 @@
      "price": 0.9965
     }
    ],
-   "vol24": 233356,
+   "vol24": 188694,
    "end": "2027-01-01",
    "slug": "will-the-us-invade-iran-before-2027",
    "history": [
@@ -4620,7 +4616,7 @@
      "price": 0.205
     }
    ],
-   "vol24": 63857,
+   "vol24": 63724,
    "end": "2027-02-01",
    "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
    "history": [
@@ -4832,7 +4828,7 @@
      "price": 0.971
     }
    ],
-   "vol24": 152,
+   "vol24": 58,
    "end": "2027-02-01",
    "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-in-2027",
    "history": [
@@ -9189,11 +9185,11 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0105
+     "price": 0.01
     },
     {
      "name": "No",
-     "price": 0.9895
+     "price": 0.99
     }
    ],
    "vol24": 2794,
@@ -10798,7 +10794,7 @@
     ],
     [
      "2026-12-29",
-     0.0105
+     0.01
     ]
    ]
   },
@@ -10807,11 +10803,11 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.285
+     "price": 0.28
     },
     {
      "name": "No",
-     "price": 0.715
+     "price": 0.72
     }
    ],
    "vol24": 943,
@@ -10876,7 +10872,7 @@
     ],
     [
      "2026-12-29",
-     0.285
+     0.28
     ]
    ]
   },
@@ -10914,7 +10910,7 @@
      "price": 0.9955
     }
    ],
-   "vol24": 227974,
+   "vol24": 226326,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -11484,7 +11480,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 2116,
+   "vol24": 2158,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
