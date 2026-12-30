@@ -1,6 +1,6 @@
 {
  "source": "Polymarket Gamma/CLOB API（GitHub Actions每日更新）",
- "fetched_at": "2026-12-30T07:45:56.891124Z",
+ "fetched_at": "2026-12-30T19:51:39.322835Z",
  "markets": [
   {
    "question": "Will the Democratic Party control the Senate after the 2026 Midterm elections?",
@@ -3250,7 +3250,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 53426,
+   "vol24": 9055,
    "end": "2026-07-01",
    "slug": "us-iran-final-nuclear-deal-by-20260621201254412",
    "history": [
@@ -3258,6 +3258,36 @@
      "2026-12-27",
      0.0
     ],
+    [
+     "2026-12-28",
+     0.0
+    ],
+    [
+     "2026-12-29",
+     0.0
+    ],
+    [
+     "2026-12-30",
+     0.0
+    ]
+   ]
+  },
+  {
+   "question": "Iran agrees to surrender enriched uranium stockpile by May 31, 2026?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 4339,
+   "end": "2026-06-01",
+   "slug": "iran-agrees-to-surrender-enriched-uranium-stockpile-by",
+   "history": [
     [
      "2026-12-28",
      0.0
@@ -3284,7 +3314,7 @@
      "price": 0.9985
     }
    ],
-   "vol24": 37823,
+   "vol24": 1834,
    "end": "2027-01-01",
    "slug": "iran-agrees-to-end-enrichment-of-uranium-by-december-31",
    "history": [
@@ -3303,158 +3333,24 @@
    ]
   },
   {
-   "question": "Iran agrees to surrender enriched uranium stockpile by May 31, 2026?",
+   "question": "Iran Nuke before 2027?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0
+     "price": 0.0025
     },
     {
      "name": "No",
-     "price": 1.0
+     "price": 0.9975
     }
    ],
-   "vol24": 8618,
-   "end": "2026-06-01",
-   "slug": "iran-agrees-to-surrender-enriched-uranium-stockpile-by",
-   "history": [
-    [
-     "2026-12-28",
-     0.0
-    ],
-    [
-     "2026-12-29",
-     0.0
-    ],
-    [
-     "2026-12-30",
-     0.0
-    ]
-   ]
-  },
-  {
-   "question": "IAEA visits Isfahan, Fordow, or Natanz nuclear site by July 31?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 1494,
-   "end": "2026-08-01",
-   "slug": "iaea-visits-isfahan-fordow-or-natanz-nuclear-site-by-july-31-20260624040209014",
-   "history": [
-    [
-     "2026-12-30",
-     0.0
-    ]
-   ]
-  },
-  {
-   "question": "Trump renames Strait of Hormuz to \"Strait of Trump\" by December 31?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0015
-    },
-    {
-     "name": "No",
-     "price": 0.9985
-    }
-   ],
-   "vol24": 336,
+   "vol24": 700,
    "end": "2027-01-01",
-   "slug": "trump-renames-strait-of-hormuz-to-strait-of-trump-by-december-31",
+   "slug": "iran-nuke-before-2027",
    "history": [
     [
-     "2026-12-29",
-     0.001
-    ],
-    [
      "2026-12-30",
-     0.0015
-    ]
-   ]
-  },
-  {
-   "question": "Will 4+ ships transit the Strait of Hormuz on any day week of December 28?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.67
-    },
-    {
-     "name": "No",
-     "price": 0.33
-    }
-   ],
-   "vol24": 1443,
-   "end": "2027-01-04",
-   "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-28",
-   "history": [
-    [
-     "2026-12-29",
-     0.815
-    ],
-    [
-     "2026-12-30",
-     0.67
-    ]
-   ]
-  },
-  {
-   "question": "Will 14+ ships transit the Strait of Hormuz week of December 28?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.75
-    },
-    {
-     "name": "No",
-     "price": 0.25
-    }
-   ],
-   "vol24": 610,
-   "end": "2027-01-04",
-   "slug": "ship-traffic-through-the-strait-of-hormuz-week-of-december-28",
-   "history": [
-    [
-     "2026-12-29",
-     0.845
-    ],
-    [
-     "2026-12-30",
-     0.75
-    ]
-   ]
-  },
-  {
-   "question": "Will Strait of Hormuz traffic return to normal in July?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 1655,
-   "end": "2026-07-31",
-   "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-20260702155718114",
-   "history": [
-    [
-     "2026-12-29",
-     0.0
-    ],
-    [
-     "2026-12-30",
-     0.0
+     0.0025
     ]
    ]
   },
@@ -3470,7 +3366,7 @@
      "price": 0.9975
     }
    ],
-   "vol24": 3282,
+   "vol24": 82895,
    "end": "2027-01-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-by-december-31",
    "history": [
@@ -4369,6 +4265,192 @@
    ]
   },
   {
+   "question": "Will 14+ ships transit the Strait of Hormuz week of December 28?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.645
+    },
+    {
+     "name": "No",
+     "price": 0.355
+    }
+   ],
+   "vol24": 1858,
+   "end": "2027-01-04",
+   "slug": "ship-traffic-through-the-strait-of-hormuz-week-of-december-28",
+   "history": [
+    [
+     "2026-12-29",
+     0.845
+    ],
+    [
+     "2026-12-30",
+     0.645
+    ]
+   ]
+  },
+  {
+   "question": "Will 4+ ships transit the Strait of Hormuz on any day week of December 28?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.645
+    },
+    {
+     "name": "No",
+     "price": 0.355
+    }
+   ],
+   "vol24": 1920,
+   "end": "2027-01-04",
+   "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-28",
+   "history": [
+    [
+     "2026-12-29",
+     0.815
+    ],
+    [
+     "2026-12-30",
+     0.645
+    ]
+   ]
+  },
+  {
+   "question": "Will Strait of Hormuz traffic return to normal in July?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 1655,
+   "end": "2026-07-31",
+   "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-20260702155718114",
+   "history": [
+    [
+     "2026-12-29",
+     0.0
+    ],
+    [
+     "2026-12-30",
+     0.0
+    ]
+   ]
+  },
+  {
+   "question": "Trump renames Strait of Hormuz to \"Strait of Trump\" by December 31?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0015
+    },
+    {
+     "name": "No",
+     "price": 0.9985
+    }
+   ],
+   "vol24": 336,
+   "end": "2027-01-01",
+   "slug": "trump-renames-strait-of-hormuz-to-strait-of-trump-by-december-31",
+   "history": [
+    [
+     "2026-12-29",
+     0.001
+    ],
+    [
+     "2026-12-30",
+     0.0015
+    ]
+   ]
+  },
+  {
+   "question": "Will the 7-day average ship traffic through the Strait of Hormuz be 2+ on December 31?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.8635
+    },
+    {
+     "name": "No",
+     "price": 0.1365
+    }
+   ],
+   "vol24": 680,
+   "end": "2027-01-01",
+   "slug": "7-day-average-ship-traffic-through-the-strait-of-hormuz-on-december-31",
+   "history": [
+    [
+     "2026-12-29",
+     0.9455
+    ],
+    [
+     "2026-12-30",
+     0.8635
+    ]
+   ]
+  },
+  {
+   "question": "Iran-Oman Hormuz Agreement by August 15?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.0
+    },
+    {
+     "name": "No",
+     "price": 1.0
+    }
+   ],
+   "vol24": 213,
+   "end": "2026-08-16",
+   "slug": "iran-oman-hormuz-management-agreement-byptptpt-20260804222725871",
+   "history": [
+    [
+     "2026-12-29",
+     0.0
+    ],
+    [
+     "2026-12-30",
+     0.0
+    ]
+   ]
+  },
+  {
+   "question": "Will Strait of Hormuz traffic return to normal in January 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.029
+    },
+    {
+     "name": "No",
+     "price": 0.971
+    }
+   ],
+   "vol24": 562,
+   "end": "2027-02-01",
+   "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-in-2027",
+   "history": [
+    [
+     "2026-12-28",
+     0.029
+    ],
+    [
+     "2026-12-29",
+     0.029
+    ],
+    [
+     "2026-12-30",
+     0.029
+    ]
+   ]
+  },
+  {
    "question": "Will at least 8 ships transit the Strait of Hormuz on any day by January 31, 2027?",
    "outcomes": [
     {
@@ -4380,7 +4462,7 @@
      "price": 0.31
     }
    ],
-   "vol24": 34,
+   "vol24": 640,
    "end": "2027-02-01",
    "slug": "will-ships-transit-the-strait-of-hormuz-on-any-day-by-january-31",
    "history": [
@@ -4395,41 +4477,15 @@
    ]
   },
   {
-   "question": "Will the 7-day average ship traffic through the Strait of Hormuz be 2+ on December 31?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.943
-    },
-    {
-     "name": "No",
-     "price": 0.057
-    }
-   ],
-   "vol24": 20,
-   "end": "2027-01-01",
-   "slug": "7-day-average-ship-traffic-through-the-strait-of-hormuz-on-december-31",
-   "history": [
-    [
-     "2026-12-29",
-     0.9455
-    ],
-    [
-     "2026-12-30",
-     0.943
-    ]
-   ]
-  },
-  {
    "question": "Will the United Kingdom send warships through the Strait of Hormuz by December 31, 2026?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.006
+     "price": 0.008
     },
     {
      "name": "No",
-     "price": 0.994
+     "price": 0.992
     }
    ],
    "vol24": 30,
@@ -4442,7 +4498,33 @@
     ],
     [
      "2026-12-30",
-     0.006
+     0.008
+    ]
+   ]
+  },
+  {
+   "question": "Will the 7-day average ship traffic through the Strait of Hormuz reach 4+ by January 31?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.9145
+    },
+    {
+     "name": "No",
+     "price": 0.0855
+    }
+   ],
+   "vol24": 341,
+   "end": "2027-02-01",
+   "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-january-31",
+   "history": [
+    [
+     "2026-12-29",
+     0.9395
+    ],
+    [
+     "2026-12-30",
+     0.9145
     ]
    ]
   },
@@ -4458,7 +4540,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 8732,
+   "vol24": 3907,
    "end": "2026-07-16",
    "slug": "iran-charges-hormuz-fees-byptptpt-20260625175035466",
    "history": [
@@ -4473,28 +4555,28 @@
    ]
   },
   {
-   "question": "Will the 7-day average ship traffic through the Strait of Hormuz reach 4+ by January 31?",
+   "question": "US-Iran Hormuz Agreement by August 15?",
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.9295
+     "price": 0.0
     },
     {
      "name": "No",
-     "price": 0.0705
+     "price": 1.0
     }
    ],
-   "vol24": 219,
-   "end": "2027-02-01",
-   "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-january-31",
+   "vol24": 2190,
+   "end": "2026-08-16",
+   "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
    "history": [
     [
      "2026-12-29",
-     0.9395
+     0.0
     ],
     [
      "2026-12-30",
-     0.9295
+     0.0
     ]
    ]
   },
@@ -4510,7 +4592,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 1998,
+   "vol24": 2410,
    "end": "2026-12-11",
    "slug": "shipping-successfully-targeted-in-hormuz-on-december-2026",
    "history": [
@@ -4536,7 +4618,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 8560,
+   "vol24": 1800,
    "end": "2026-06-01",
    "slug": "bab-el-mandeb-strait-effectively-closed-by",
    "history": [
@@ -4555,7 +4637,29 @@
    ]
   },
   {
-   "question": "US-Iran Hormuz Agreement by August 15?",
+   "question": "Shipping targeted in Hormuz on January 1, 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.79
+    },
+    {
+     "name": "No",
+     "price": 0.21
+    }
+   ],
+   "vol24": 4,
+   "end": "2027-01-02",
+   "slug": "shipping-successfully-targeted-in-hormuz-on-january-2027",
+   "history": [
+    [
+     "2026-12-30",
+     0.79
+    ]
+   ]
+  },
+  {
+   "question": "US announces end of Iranian blockade by July 24, 2026?",
    "outcomes": [
     {
      "name": "Yes",
@@ -4566,151 +4670,13 @@
      "price": 1.0
     }
    ],
-   "vol24": 1393,
-   "end": "2026-08-16",
-   "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
+   "vol24": 92918,
+   "end": "2026-07-25",
+   "slug": "us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
    "history": [
-    [
-     "2026-12-29",
-     0.0
-    ],
     [
      "2026-12-30",
      0.0
-    ]
-   ]
-  },
-  {
-   "question": "Will at least 5 ships transit the Strait of Hormuz on any day by December 31, 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 1.0
-    },
-    {
-     "name": "No",
-     "price": 0.0
-    }
-   ],
-   "vol24": 29,
-   "end": "2027-01-01",
-   "slug": "will-ships-transit-the-strait-of-hormuz-on-any-day-by-december-31",
-   "history": [
-    [
-     "2026-12-29",
-     1.0
-    ],
-    [
-     "2026-12-30",
-     1.0
-    ]
-   ]
-  },
-  {
-   "question": "Iran-Oman Hormuz Agreement by August 15?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 0,
-   "end": "2026-08-16",
-   "slug": "iran-oman-hormuz-management-agreement-byptptpt-20260804222725871",
-   "history": [
-    [
-     "2026-12-29",
-     0.0
-    ],
-    [
-     "2026-12-30",
-     0.0
-    ]
-   ]
-  },
-  {
-   "question": "Kharg Island no longer under Iranian control by July 31?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.0
-    },
-    {
-     "name": "No",
-     "price": 1.0
-    }
-   ],
-   "vol24": 18307,
-   "end": "2026-08-01",
-   "slug": "kharg-island-no-longer-under-iranian-control-by-march-31",
-   "history": [
-    [
-     "2026-12-29",
-     0.0
-    ],
-    [
-     "2026-12-30",
-     0.0
-    ]
-   ]
-  },
-  {
-   "question": "Will Strait of Hormuz traffic return to normal in January 2027?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.029
-    },
-    {
-     "name": "No",
-     "price": 0.971
-    }
-   ],
-   "vol24": 0,
-   "end": "2027-02-01",
-   "slug": "which-month-will-strait-of-hormuz-traffic-return-to-normal-in-2027",
-   "history": [
-    [
-     "2026-12-28",
-     0.029
-    ],
-    [
-     "2026-12-29",
-     0.029
-    ],
-    [
-     "2026-12-30",
-     0.029
-    ]
-   ]
-  },
-  {
-   "question": "Will the 7-day average ship traffic through the Strait of Hormuz reach 5+ by February 28?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 0.385
-    },
-    {
-     "name": "No",
-     "price": 0.615
-    }
-   ],
-   "vol24": 21,
-   "end": "2027-03-01",
-   "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-february-28",
-   "history": [
-    [
-     "2026-12-29",
-     0.4
-    ],
-    [
-     "2026-12-30",
-     0.385
     ]
    ]
   },
@@ -4719,14 +4685,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0195
+     "price": 0.0185
     },
     {
      "name": "No",
-     "price": 0.9805
+     "price": 0.9815
     }
    ],
-   "vol24": 20,
+   "vol24": 524,
    "end": "2027-02-01",
    "slug": "strait-of-hormuz-traffic-returns-to-normal-byptptpt",
    "history": [
@@ -4896,7 +4862,33 @@
     ],
     [
      "2026-12-30",
-     0.0195
+     0.0185
+    ]
+   ]
+  },
+  {
+   "question": "Will the 7-day average ship traffic through the Strait of Hormuz reach 5+ by February 28?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.375
+    },
+    {
+     "name": "No",
+     "price": 0.625
+    }
+   ],
+   "vol24": 249,
+   "end": "2027-03-01",
+   "slug": "highest-7-day-average-ship-traffic-through-the-strait-of-hormuz-by-february-28",
+   "history": [
+    [
+     "2026-12-29",
+     0.4
+    ],
+    [
+     "2026-12-30",
+     0.375
     ]
    ]
   },
@@ -4905,11 +4897,11 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.031
+     "price": 0.0305
     },
     {
      "name": "No",
-     "price": 0.969
+     "price": 0.9695
     }
    ],
    "vol24": 19,
@@ -4922,7 +4914,29 @@
     ],
     [
      "2026-12-30",
-     0.031
+     0.0305
+    ]
+   ]
+  },
+  {
+   "question": "Israel x Iran ceasefire continues through January 31, 2027?",
+   "outcomes": [
+    {
+     "name": "Yes",
+     "price": 0.725
+    },
+    {
+     "name": "No",
+     "price": 0.275
+    }
+   ],
+   "vol24": 61762,
+   "end": "2027-02-01",
+   "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
+   "history": [
+    [
+     "2026-12-30",
+     0.725
     ]
    ]
   },
@@ -4938,7 +4952,7 @@
      "price": 0.9975
     }
    ],
-   "vol24": 404070,
+   "vol24": 200601,
    "end": "2027-01-01",
    "slug": "will-the-us-invade-iran-before-2027",
    "history": [
@@ -4969,96 +4983,6 @@
     [
      "2026-12-30",
      0.0025
-    ]
-   ]
-  },
-  {
-   "question": "US x Iran effective ceasefire continues through December 15, 2026?",
-   "outcomes": [
-    {
-     "name": "Yes",
-     "price": 1.0
-    },
-    {
-     "name": "No",
-     "price": 0.0
-    }
-   ],
-   "vol24": 123979,
-   "end": "2026-12-16",
-   "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
-   "history": [
-    [
-     "2026-12-13",
-     0.87
-    ],
-    [
-     "2026-12-14",
-     0.75
-    ],
-    [
-     "2026-12-15",
-     0.925
-    ],
-    [
-     "2026-12-16",
-     0.97
-    ],
-    [
-     "2026-12-17",
-     0.9905
-    ],
-    [
-     "2026-12-18",
-     0.9945
-    ],
-    [
-     "2026-12-19",
-     1.0
-    ],
-    [
-     "2026-12-20",
-     1.0
-    ],
-    [
-     "2026-12-21",
-     1.0
-    ],
-    [
-     "2026-12-22",
-     1.0
-    ],
-    [
-     "2026-12-23",
-     1.0
-    ],
-    [
-     "2026-12-24",
-     1.0
-    ],
-    [
-     "2026-12-25",
-     1.0
-    ],
-    [
-     "2026-12-26",
-     1.0
-    ],
-    [
-     "2026-12-27",
-     1.0
-    ],
-    [
-     "2026-12-28",
-     1.0
-    ],
-    [
-     "2026-12-29",
-     1.0
-    ],
-    [
-     "2026-12-30",
-     1.0
     ]
    ]
   },
@@ -6426,7 +6350,7 @@
      "price": 0.9905
     }
    ],
-   "vol24": 2487,
+   "vol24": 4028,
    "end": "2027-01-31",
    "slug": "us-recession-by-end-of-2026",
    "history": [
@@ -8037,14 +7961,14 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.0045
+     "price": 0.0035
     },
     {
      "name": "No",
-     "price": 0.9955
+     "price": 0.9965
     }
    ],
-   "vol24": 79325,
+   "vol24": 282491,
    "end": "2027-01-28",
    "slug": "fed-decision-in-january-20260729233815502",
    "history": [
@@ -8602,7 +8526,7 @@
     ],
     [
      "2026-12-30",
-     0.0045
+     0.0035
     ]
    ]
   },
@@ -8618,7 +8542,7 @@
      "price": 1.0
     }
    ],
-   "vol24": 291,
+   "vol24": 110,
    "end": "2026-12-13",
    "slug": "government-shutdown-by",
    "history": [
@@ -8865,20 +8789,20 @@
    "outcomes": [
     {
      "name": "Yes",
-     "price": 0.006
+     "price": 0.0135
     },
     {
      "name": "No",
-     "price": 0.994
+     "price": 0.9865
     }
    ],
-   "vol24": 83,
+   "vol24": 146,
    "end": "2027-01-02",
    "slug": "trump-approval-rating-on-january-1",
    "history": [
     [
      "2026-12-30",
-     0.006
+     0.0135
     ]
    ]
   },
@@ -9376,7 +9300,7 @@
      "price": 0.9995
     }
    ],
-   "vol24": 1000,
+   "vol24": 13480,
    "end": "2026-11-04",
    "slug": "next-senate-majority-leader-485",
    "history": [
